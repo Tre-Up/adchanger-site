@@ -1,31 +1,32 @@
 # AdChanger
 
 > AdChanger is a Mac app that shows one small, still ad in the macOS menu bar, next to the clock, and pays the person
-> who shows it for every verified minute. Businesses use the same app to build the ad, choose who sees it and pay
+> who shows it for each verified minute of a paid ad. Businesses use the same app to build the ad, choose who sees it and pay
 > only for verified minutes. Its first product is MacAd, the menu-bar ad. AdChanger is a bootstrapped startup
-> founded in September 2026 by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: pre-launch (the native Mac app and
-> serving foundation are working; the public download is not live yet; join the waitlist by email).
+> founded in September 2026 by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: pre-launch (the native Mac app and serving foundation are working; the public download is not live yet; join the waitlist on the website).
 
 ## Key facts
 
-- Earning: a Mac user keeps 65% of every verified minute: £2.60 / €3.25 / $3.90 per 1,000 minutes (£0.0026 a minute in pounds). An 8-hour working day with an ad running throughout is about £1.25. One person counts for at most 1,000 minutes of one ad a day. Nothing is paid for an idle, locked or sleeping Mac.
+- Earning: a Mac user keeps 65% of each paid, verified minute: $3.25 per 1,000 paid minutes ($0.00325 a minute, $0.195 an hour). People earn only while a paid ad is on screen; paid ads do not fill every minute, and how often they run depends on the advertisers in the person's country. AdChanger publishes no typical daily or monthly figure and promises no amount. One person counts for at most 1,000 minutes of one ad a day. Nothing is paid for an idle, locked or sleeping Mac.
 - A verified minute: the whole ad on screen for 60 seconds while the Mac is awake and in use. The server checks every minute and accepts it once.
-- Advertising: businesses pay £4 / €5 / $6 per 1,000 verified minutes, from prepaid credit; nothing for unfinished or paused minutes; never more than the budget. A person reviews every ad.
-- Payouts: through Whop, from 10 in the earner's currency, after a 3-day hold. AdChanger never sees card or bank details.
+- Advertising: businesses pay $5 per 1,000 verified minutes in US dollars (your bank may add a conversion fee), from prepaid credit, credited exactly as paid; nothing for unfinished or paused minutes; never more than the budget. Targeting is by country (cities come later), what people do on their Mac, interests and buying plans; up to 10% of a campaign's minutes go to people in its countries whose answers don't match yet, so the system can learn, billed at the same price. A person reviews every ad.
+- Payouts: in US dollars through Whop, from $5, after a 3-day hold; Whop's payout fee comes out of the withdrawal ($2.50 to a US bank). AdChanger never sees card details or the bank details earners give Whop. If an advertiser pays by bank transfer, Payoneer receives the money and shows us the payer's name and account details.
 - Privacy and safety: the app never sees the screen, keystrokes, microphone, camera, app contents or browsing history, and asks for no Screen Recording or Accessibility permission. The ad can be paused, snoozed or stopped at any time. Data is stored in London (Supabase).
 - Platform: macOS 12 or later. AdChanger is for people 18 or older, earners and advertisers alike. UK first, available worldwide.
 
 ## Pages
 
 - [Home](https://adchanger.net/): the product for advertisers (default) and for Mac users (https://adchanger.net/?for=earner), with a live demo.
-- [Earn on your Mac](https://adchanger.net/earn-money-on-mac): AdChanger pays you to show one small, still ad next to your Mac's clock: £2.60 per 1,000 verified minutes. How it works, what it pays and what it never sees.
-- [Advertise](https://adchanger.net/advertise): MacAd puts your brand next to the Mac's clock. Pay only for verified minutes on screen while someone uses their Mac: £4 per 1,000, every ad reviewed.
-- [Measure sales](https://adchanger.net/measure): Add one line to your website to count visits, add-to-carts and sales after a MacAd click. What the tag sends, what needs consent, and server-side sales.
-- [Safety](https://adchanger.net/safety): Who runs AdChanger, which Mac permissions it asks for and never asks for, what data it keeps, how money moves through Whop, and how to stop or remove it.
-- [FAQ](https://adchanger.net/faq): Answers about AdChanger and MacAd: what a verified minute is, what it pays, how Whop payouts work, what the app never sees, advertising rules and the waitlist.
-- [About](https://adchanger.net/about): AdChanger is a Mac app that shares advertising money with the person whose screen shows the ad. Who runs it, the principles it follows and where it stands.
-- [Privacy](https://adchanger.net/privacy): How AdChanger collects, uses, shares and protects personal data in its Mac app, MacAd and website, and how you can exercise your data protection rights.
-- [Terms](https://adchanger.net/terms): The terms governing use of AdChanger and MacAd: eligibility, how verified minutes are counted and paid, advertiser payments, ad standards and refunds.
+- [Earn on your Mac](https://adchanger.net/earn-money-on-mac/): AdChanger pays you to show one small, still ad next to your Mac's clock: $3.25 per 1,000 paid minutes. How it works, what it pays and what it never sees.
+- [Advertise](https://adchanger.net/advertise/): MacAd puts your brand next to the Mac's clock. Pay only for verified minutes on screen while someone uses their Mac: $5 per 1,000, every ad reviewed.
+- [Measure sales](https://adchanger.net/measure/): Add one line to your website to count visits and add-to-carts after a MacAd click, and confirm sales from your server. What the tag sends, and consent.
+- [Safety](https://adchanger.net/safety/): Who runs AdChanger, which Mac permissions it asks for and never asks for, what data it keeps, how money moves through Whop, and how to stop or remove it.
+- [FAQ](https://adchanger.net/faq/): Answers about AdChanger and MacAd: what a verified minute is, what it pays, how Whop payouts work, what the app never sees, advertising rules and the download.
+- [How to open](https://adchanger.net/how-to-open/): The first AdChanger builds are not notarized by Apple, so macOS asks you to confirm the first launch. The steps for macOS 15 and later, macOS 12 to 14, and why.
+- [About](https://adchanger.net/about/): AdChanger is a Mac app that shares advertising money with the person whose screen shows the ad. Who runs it, the principles it follows and where it stands.
+- [Privacy](https://adchanger.net/privacy/): How AdChanger collects, uses, shares and protects personal data in its Mac app, MacAd and website, and how you can exercise your data protection rights.
+- [Aydınlatma Metni](https://adchanger.net/aydinlatma-metni/): AdChanger kişisel verilerinizi kimin, neden ve hangi hukuki sebeple işlediğini, kimlere aktardığını ve KVKK'daki haklarınızı sade bir dille anlatır.
+- [Terms](https://adchanger.net/terms/): The terms governing use of AdChanger and MacAd: eligibility, how verified minutes are counted and paid, advertiser payments, ad standards and refunds.
 
 ## Optional
 

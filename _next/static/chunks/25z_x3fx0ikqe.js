@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,7292,e=>{"use strict";var t=e.i(71645);e.s(["PageLanguage",0,function({lang:e}){return(0,t.useEffect)(()=>{let t=document.documentElement,n=t.lang;return t.lang=e,()=>{t.lang=n}},[e]),null}])}]);
