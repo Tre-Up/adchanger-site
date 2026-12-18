@@ -7,16 +7,16 @@
 
 ## Key facts
 
-- Earning: a Mac user keeps 65% of each paid, verified minute: $3.25 per 1,000 paid minutes ($0.00325 a minute, $0.195 an hour). People earn only while a paid ad is on screen; paid ads do not fill every minute, and how often they run depends on the advertisers in the person's country. AdChanger publishes no typical daily or monthly figure and promises no amount. One person counts for at most 1,000 minutes of one ad a day. Nothing is paid for an idle, locked or sleeping Mac.
-- A verified minute: the whole ad on screen for 60 seconds while the Mac is awake and in use. The server checks every minute and accepts it once.
-- Advertising: businesses pay $5 per 1,000 verified minutes in US dollars (your bank may add a conversion fee), from prepaid credit, credited exactly as paid; nothing for unfinished or paused minutes; never more than the budget. Targeting is by country (cities come later), what people do on their Mac, interests and buying plans; up to 10% of a campaign's minutes go to people in its countries whose answers don't match yet, so the system can learn, billed at the same price. A person reviews every ad.
-- Payouts: in US dollars through Whop, from $5, after a 3-day hold; Whop's payout fee comes out of the withdrawal ($2.50 to a US bank). AdChanger never sees card details or the bank details earners give Whop. If an advertiser pays by bank transfer, Payoneer receives the money and shows us the payer's name and account details.
+- Earning: a Mac user keeps 65% of each paid, verified minute: $3.25 per 1,000 paid minutes ($0.00325 a minute, $0.195 an hour). People earn only while a paid ad is on screen; paid ads do not fill every minute, and how often they run depends on the advertisers in the person's country. AdChanger publishes no typical daily or monthly figure and promises no amount. One person counts for at most 1,000 minutes of one ad a day. Nothing is paid for an idle (5 minutes without mouse or keyboard input), locked or sleeping Mac.
+- A verified minute: the ad on screen for 60 seconds while the Mac is awake and in use. A window hiding a tenth or more of the bar stops the count. The server checks every minute and accepts it once.
+- Advertising: businesses pay $5 per 1,000 verified minutes in US dollars (your bank may add a conversion fee), from prepaid credit, credited exactly as paid; nothing for unfinished or paused minutes; never more than the budget. Targeting is by country (cities come later), what people do on their Mac, interests and buying plans; up to 10% of a campaign's minutes each day go to people in its countries whose answers do not match, and people who have not answered yet may also see it when nothing that fits is left for them; all of it is billed at the same price. A person reviews every ad.
+- Payouts: in US dollars through Whop, from $5, after a usual 3-day hold (Money from a brand-new advertiser can take up to 30 days, and your first payout is checked by hand.); Whop's payout fee comes out of the withdrawal ($2.50 to a US bank). AdChanger never sees card details or the bank details earners give Whop. If an advertiser pays by bank transfer, Payoneer receives the money and shows us the payer's name and account details.
 - Privacy and safety: the app never sees the screen, keystrokes, microphone, camera, app contents or browsing history, and asks for no Screen Recording or Accessibility permission. The ad can be paused, snoozed or stopped at any time. Data is stored in London (Supabase).
 - Platform: macOS 12 or later. AdChanger is for people 18 or older, earners and advertisers alike. UK first, available worldwide.
 
 # Earn money from your Mac with one small ad in the menu bar
 
-Source: https://adchanger.net/earn-money-on-mac/ (updated 2026-11-12)
+Source: https://adchanger.net/earn-money-on-mac/ (updated 2026-12-17)
 
 AdChanger is a Mac app that shows one small, still ad in your menu bar, next to the clock. You earn for each minute a paid ad is on screen while you use your Mac. Advertisers pay $5 per 1,000 verified minutes and you keep 65%: $3.25 per 1,000 paid minutes.
 
@@ -24,15 +24,15 @@ AdChanger is a Mac app that shows one small, still ad in your menu bar, next to 
 
 MacAd, the product inside the AdChanger app, puts one ad in your menu bar. There are no pop-ups, no sound and no window to keep open.
 
-- Step 1: Install AdChanger on a Mac running macOS 12 or later ([first launch](https://adchanger.net/how-to-open/)) and sign in with an email link, Google or GitHub.
-- Step 2: Tell the app your age band and, if you wish, what you do on your Mac, your interests and what you plan to buy. These answers are optional.
+- Step 1: Install AdChanger on a Mac running macOS 12 or later ([first launch](https://adchanger.net/how-to-open/)) and sign in with Google, GitHub, or an email with a link and a 6-digit code.
+- Step 2: Confirm you are 18 or over and accept the Terms. Then choose “Show me ads that fit”, after picking what you do on your Mac, or “Show me any ads”. You can change this in Settings.
 - Step 3: The bar appears in your menu bar, next to the clock, and shows one ad at a time.
-- Step 4: Each time a paid ad has been fully on screen for 60 seconds while your Mac is awake and in use, AdChanger's server counts one verified minute.
-- Step 5: Your share of each minute is added to your balance, waits 3 days, and can then be withdrawn through Whop.
+- Step 4: Each time a paid ad has been on screen for 60 seconds while your Mac is awake and in use, AdChanger's server counts one verified minute.
+- Step 5: Your share of each minute is added to your balance, usually waits 3 days, and can then be withdrawn through Whop.
 
-If you are away from your Mac for 8 minutes, the clock waits. If the Mac locks, sleeps or shuts down, or you pause, snooze or stop the bar, the unfinished minute does not count.
+If you are away from your Mac for 5 minutes, the clock waits. If the Mac locks, sleeps or shuts down, or you pause, snooze or stop the bar, the unfinished minute does not count.
 
-Paid ads do not fill every minute. When no paid ad is available for you, or during a short break between paid stretches, the bar shows AdChanger's own message instead. Those minutes earn nothing.
+Paid ads do not fill every minute. When no paid ad is available for you, or while an ad rests so others can show, the bar shows AdChanger's own message instead. Those minutes earn nothing.
 
 ## What a minute is worth
 
@@ -40,7 +40,7 @@ The price is $5 per 1,000 verified minutes, in US dollars. You keep 65% of it; A
 
 The advertiser pays $0.005 a minute ($5 per 1,000 verified minutes). You keep $0.00325 for each paid minute, which is $0.195 for each paid hour and $3.25 per 1,000 paid minutes.
 
-If you add someone's affiliate code, you keep 70% instead ($3.50 per 1,000 paid minutes). The price the advertiser pays does not change.
+If you add someone's affiliate code, you keep 70% instead ($3.50 per 1,000 paid minutes). The price the advertiser pays does not change. You can add a code in your first 14 days, before your first paid minute.
 
 An ad only shows in the countries its advertiser chose, so what is on offer depends on where you are.
 
@@ -50,7 +50,7 @@ We can't tell you yet how much you will earn in a day or a month, and we won't g
 
 - You earn only for minutes a paid ad is on screen. Minutes with AdChanger's own message pay nothing.
 - How often a paid ad runs for you depends on how many advertisers are running ads in your country. Today, paid ads do not fill every minute, and some days may have none.
-- It also depends on how long your Mac is awake and in use. AdChanger does not pay for a Mac that is idle, locked, asleep or left unattended.
+- It also depends on how long your Mac is awake and in use. AdChanger does not pay once your Mac has sat idle for 5 minutes, or while it is locked or asleep.
 
 One person is counted for at most 1,000 minutes of the same ad a day. Across all ads, an account is paid for at most 8 h of verified minutes a day, which is at most $1.56; anything above that is held for review. That is a limit, not a typical day.
 
@@ -58,7 +58,7 @@ AdChanger promises no fixed amount. Your Dashboard shows exactly what you earned
 
 ## Getting paid
 
-- Each minute's earnings wait 3 days so invalid activity can be checked, then become available.
+- Each minute's earnings usually wait 3 days so invalid activity can be checked, then become available. Money from a brand-new advertiser can take up to 30 days, and your first payout is checked by hand.
 - You are paid in US dollars. You can withdraw available earnings from $5 upwards, one withdrawal at a time.
 - Whop's payout fee comes out of your withdrawal: $2.50 to a US bank account.
 - Payouts go through Whop. You link a Whop account once, and Whop checks your ID before it pays out.
@@ -77,7 +77,7 @@ Withdrawals are not open yet. Your earnings are recorded and kept in your balanc
 - You must be 18 or over.
 - One account per person. Only one of your Macs earns at a time.
 
-Using your answers to pick ads is your choice. It stays off unless you pick what you do on your Mac and press the button under it. You can skip that, and you can switch it off in Settings at any time. While it is off, you still see paid ads and earn for them; they are just not picked from your answers.
+When you start, you choose: “Show me ads that fit” or “Show me any ads”. Nothing is picked for you, and you can change it in Settings at any time. With any ads, you earn the same for each minute; the ads are just not picked from your answers. We ask separately before we use what you buy to choose your ads.
 
 ## What it never does
 
@@ -89,7 +89,7 @@ To count a minute, the app only checks that the ad is on screen and that your Ma
 - what is inside your apps, documents or messages;
 - your browsing or search history.
 
-To pick a fitting ad, it checks which app is in front, such as a coding or design tool. The name of that app never leaves your Mac, and you can switch this off in Settings.
+If you chose ads that fit, your Mac can look at which app is in front, such as a coding or design tool, to pick one. The app's name and your kind of work never leave your Mac, though the ad you see can hint at it. In the EEA, the UK and Switzerland we ask you first; elsewhere it is on, and you can switch it off in Settings. When no advertiser fits, another sponsor or our own message shows.
 
 The full details are on [Is AdChanger safe?](https://adchanger.net/safety/) and in the [privacy notice](https://adchanger.net/privacy/).
 
@@ -130,7 +130,7 @@ We can't say yet, and we won't guess. You earn only while a paid ad is on screen
 
 ### Does AdChanger pay when my Mac is idle?
 
-No. A minute only counts while the Mac is awake and in use. If you are away for 8 minutes the clock waits, and if the Mac locks or sleeps the unfinished minute does not count.
+No. A minute only counts while the Mac is awake and in use. If you are away for 5 minutes the clock waits, and if the Mac locks or sleeps the unfinished minute does not count.
 
 ### Is AdChanger a scam?
 
@@ -152,16 +152,16 @@ Yes. Control-click (or right-click) the bar to pause, snooze (for 1 hour, 3 hour
 
 # Advertise in the Mac menu bar
 
-Source: https://adchanger.net/advertise/ (updated 2026-11-12)
+Source: https://adchanger.net/advertise/ (updated 2026-12-17)
 
-MacAd puts your brand in the Mac menu bar, next to the clock, and you pay only for verified minutes: $5 per 1,000. A minute counts only after your whole ad has been on screen for 60 seconds while someone is using their Mac.
+MacAd puts your brand in the Mac menu bar, next to the clock, and you pay only for verified minutes: $5 per 1,000. A minute counts only after your ad has been on screen for 60 seconds while someone is using their Mac.
 
 ## The placement
 
 MacAd is one ad per Mac, in the menu bar, beside the clock and the system icons. It sits outside the windows people work in, so it never covers what they are doing.
 
 - Size on screen: 180 × 34 points, a rounded rectangle.
-- File: a still PNG at 720 × 136 pixels (or 360 × 68), up to 10 MB. No animation.
+- Image: PNG, JPEG, WebP or HEIC in any shape, up to 50 MB. The app fits it to the bar; a PNG of exactly 720 × 136 pixels (or 360 × 68) is used as it is. No animation.
 - Text: a brand name of up to 12 characters and a short line of up to 42, matching the words in the image.
 - Link: a secure https:// page of your choice, opened when someone clicks the bar.
 - It is shown on light and dark menu bars, and the app previews both before you submit.
@@ -170,7 +170,7 @@ The people who see it chose to install AdChanger and are paid for the minutes yo
 
 ## How you pay
 
-You pay per verified minute, and for nothing else. The price is published and the same for every advertiser:
+You pay per verified minute, and for nothing else. The price is published and the same for every advertiser, apart from the one starter offer below:
 
 $0.005 per verified minute, $5 per 1,000 verified minutes. Billed in US dollars; your bank may add a conversion fee.
 
@@ -179,18 +179,20 @@ Of every minute, 65% goes to the person whose Mac shows your ad and 35% to AdCha
 - You add credit through Whop before a campaign runs, in US dollars, in payments of $10 to $10,000. Whop takes the card; AdChanger never sees it.
 - Adding $500 or more? You can pay by bank transfer. You get the full amount as credit when it arrives.
 - You get exactly the credit you pay for: $5 buys 1,000 verified minutes.
-- A campaign's budget is set aside from your credit in full before it starts and is spent one verified minute at a time.
-- When the budget runs out, the bar stops. You are never charged more than your budget.
-- You pay nothing for unfinished minutes, idle or locked screens, or while a person has paused, snoozed or stopped the bar.
-- Up to 10% of a campaign's minutes each day may go to exploring (see Targeting). Those minutes are verified and billed like any other.
-- Budget you do not spend returns to your credit for the next campaign. Credit is not paid back in cash; the one exception is a payment for an ad that was rejected before a single minute ran.
+- Starter offer: with a code we give you, your first purchase of $20 gets 5,000 verified minutes, once for each business. Ask us if you would like one.
+- A campaign starts with the credit you have, up to its budget, and is spent one verified minute at a time.
+- When the money runs out, the bar stops until you add more. You are never charged more than your budget.
+- You can cancel a campaign at any time. You pay only for the minutes shown. The rest returns to your credit, a small part of it up to a day later.
+- You pay nothing for unfinished minutes, locked screens, time after a Mac has sat idle for 5 minutes, or while a person has paused, snoozed or stopped the bar.
+- Up to 10% of a campaign's minutes each day may go to people whose answers do not match, and people who have not answered yet may also see it when nothing that fits is left for them (see Targeting); all of it is verified and billed like any other.
+- Budget you do not spend returns to your credit for the next campaign. If you want the money on your card instead, write to us: the payment company keeps its fee on a refund, so we take that fee off, and we tell you the exact amount before we send it. Free credit cannot be paid out. If we reject your ad before a minute is shown, you get the full payment back.
 
 ## Targeting
 
 MacAd's targeting is built on what people choose to tell AdChanger and on what they are doing at that moment, not on tracking them across apps or websites.
 
 - Places: any country in the world, regions or worldwide. Cities come later, once we can check where a Mac is.
-- The moment: the app in front of the person right now, such as Xcode or Figma. The app's name never leaves their Mac; only a general category such as "design" is used to check the fit, and it is not kept.
+- The moment: the app in front of the person right now, such as Xcode or Figma. Their own Mac uses it to put an ad that fits first. The app's name and the kind of work never leave that Mac, so your results don't show them. It works only for people who chose ads that fit; in the EEA, the UK and Switzerland we ask them first, and anyone can switch it off. When no advertiser fits that moment, another sponsor or our own message shows.
 - What they do on their Mac: code, design, music and video, writing, running a business, money, study or games, and what they need, such as "first customers" or "exams".
 - Interests: topics people picked themselves.
 - Buying plans and life moments: a new Mac, moving house, a new job. Plans count less after 60 days and stop counting after 120.
@@ -199,9 +201,9 @@ While you plan a campaign, the app shows a rounded estimate of how many people f
 
 Targeting is only as precise as people's answers, and answers are optional. Your bar goes to people whose answers fit what you aimed at, always within your countries, and never to someone who ruled out your subject or marked your bar “Not for me”.
 
-Exploring: up to 10% of a campaign's minutes each day may go to people in your countries whose answers do not match your aim yet. That is how the system learns who else responds to your bar, beyond the answers you picked. These minutes are billed at the normal price, and your results include them.
+Exploring: up to 10% of a campaign's minutes each day may go to people in your countries whose answers do not match your aim, and people who have not answered yet may also see your bar when nothing that fits is left for them. That is how the system learns who else responds to your bar, beyond the answers you picked. These minutes are billed at the normal price, and your results include them.
 
-One bar shows a person for at most 15 minutes in a row, then gives way to others, so attention stays fresh.
+After its turn, a bar rests for that person while other suitable bars show: a little longer once it has been shown for an hour, and shorter if they opened or clicked it and chose ads that fit. That keeps attention fresh.
 
 ## Measurement
 
@@ -216,7 +218,7 @@ To report those steps, add the AdChanger tag to your website, or send sales from
 
 A sale counts for your ad when it happens within 7 days of a click on it. If your bar carries a discount code, the app copies it for the person when they open the bar, and you must honour it.
 
-Results by place and time are grouped: any group of fewer than 5 people is merged into "other". You never receive a list of people, names or emails.
+Results by place and time are grouped: any group with only a few people is merged into "other". You never receive a list of people, names or emails.
 
 ## Review and rules
 
@@ -244,7 +246,7 @@ You build the ad inside the AdChanger app, with a live preview at real size. You
 
 No designer is needed. The app gives you instructions to copy into an image-making AI, together with your logo and photos. The AI's image is usually wider than the bar; the app trims the empty border and cuts the bar from its middle at the exact size.
 
-The advertiser pages in the app open only after Touch ID or your Mac's password, and each member of your team can be given their own role.
+The advertiser pages in the app open only after Touch ID or your Mac's password.
 
 ## Getting started
 
@@ -262,15 +264,15 @@ You set the budget. MacAd charges $5 per 1,000 verified minutes and stops when t
 
 ### What counts as a verified minute for advertisers?
 
-A minute counts after your whole ad has been on screen for 60 seconds while the Mac is awake and in use. Idle, locked and sleeping Macs are never billed, and AdChanger's server accepts each minute once.
+A minute counts after your ad has been on screen for 60 seconds while the Mac is awake and in use. A window hiding a tenth or more of the bar stops the count. Locked and sleeping Macs are never billed, the clock waits once a Mac has sat idle for 5 minutes, and AdChanger's server accepts each minute once.
 
 ### Can I get a refund on MacAd credit?
 
-Unspent budget returns to your credit for your next campaign, but credit is not paid back in cash. If AdChanger rejects your ad and not one minute of it ran, that payment is refunded. Your rights under law are not affected.
+You can cancel at any time and pay only for the minutes that were shown. The rest goes back to your AdChanger credit for your next ad; a small part can take up to a day. For the money on your card, write to us: the payment company keeps its fee when a payment is refunded, so we take that fee off the amount we send back and add nothing of our own. We tell you the fee and the exact amount first, and send it only after you say yes. Free credit is only for ads and cannot be paid out. If we reject your ad before a single minute is shown, you get the full payment back. The rules are the same for everyone, whatever the amount, and your rights under law are not affected.
 
 ### What size is a MacAd image?
 
-A still PNG of 720 × 136 pixels (or 360 × 68), up to 10 MB, shown at 180 × 34 points in the menu bar. If you make it with an image AI, the app cuts the bar from a wider image for you.
+Any shape: drop in a PNG, JPEG, WebP or HEIC and the app cuts the bar from it. The bar is 720 × 136 pixels (or 360 × 68), shown at 180 × 34 points in the menu bar, and always a still image.
 
 ### Can I target a city with MacAd?
 
@@ -278,7 +280,7 @@ Not yet; cities come later. A city would come from each Mac's own guess, which w
 
 ### Do I pay for minutes shown to people outside my target?
 
-Sometimes, and within a limit. Up to 10% of a campaign's minutes each day may go to people in your chosen countries whose answers do not match your aim yet, so the system can learn who else responds. Those minutes are verified and billed at the normal price.
+Sometimes, and within a limit. Up to 10% of a campaign's minutes each day may go to people in your chosen countries whose answers do not match your aim, and people who have not answered yet may also see your bar when nothing that fits is left for them. Those minutes are verified and billed at the normal price.
 
 ### How long does MacAd count a sale after a click?
 
@@ -433,7 +435,7 @@ In the app you see totals only, never individual visitors. How AdChanger handles
 
 # Is AdChanger safe?
 
-Source: https://adchanger.net/safety/ (updated 2026-11-12)
+Source: https://adchanger.net/safety/ (updated 2026-12-17)
 
 Yes: AdChanger is built to see as little as possible. It asks for no Screen Recording or Accessibility permission, never sees your screen, keystrokes, microphone, camera, app contents or browsing history, and never sees card details or the bank details earners give Whop, which stay with Whop. (An advertiser's bank transfer is the one exception: Payoneer shows us the payer's name and account details.)
 
@@ -470,7 +472,7 @@ On macOS 13 or later, AdChanger adds itself once to the apps that open at login,
 
 To count a minute, the app only checks that the ad is on screen and that your Mac is awake and in use.
 
-It collects your account details (email, age band, country), a random ID for each Mac, the minutes each ad ran, clicks, and your optional answers about what you do and what you plan to buy. Words you type in your own answers stay on your Mac.
+It collects your account details (email, your confirmation that you are 18 or over, country), a random ID for each Mac, the minutes each ad ran, clicks, and your optional answers about what you do and what you plan to buy. Words you type in your own answers stay on your Mac.
 
 It never collects your screen, keystrokes, microphone or camera, what is inside your apps, your browsing or search history, your contacts, your exact location, a list of your installed apps, or what is on your clipboard.
 
@@ -483,7 +485,7 @@ The full list, with the legal reason for each item and how long it is kept, is i
 ## How money is handled
 
 - Whop takes advertisers' card payments and sends earners' payouts. AdChanger never sees or stores card details or the bank details earners give Whop. For an advertiser's bank transfer, Payoneer receives the money and shows us the payer's name and account details.
-- Advertisers pay before a campaign runs. Their budget is set aside in full and spent one verified minute at a time, and they are never charged more than their budget.
+- Advertisers pay before a campaign runs. A campaign starts with the credit they have, up to its budget, and stops when it runs out. It is spent one verified minute at a time, and they are never charged more than their budget. An advertiser can cancel at any time and pays only for the minutes shown. The rest returns to their credit, a small part up to a day later.
 - AdChanger's server checks every minute and accepts each one once. Its count is the one that pays, so the same minute cannot be paid twice.
 - During the pilot, an account is paid for at most 8 hours of verified minutes a day, and an account's first payout is checked by hand before it is sent.
 - An earner's share of each minute waits 3 days so invalid activity can be checked, then becomes available to withdraw through Whop.
@@ -506,19 +508,21 @@ Every ad is a still image with a secure https:// link: no animation, no sound an
 - Pause: Control-click (or right-click) the bar, then Pause. It stays paused until you start it again.
 - Snooze: for 1 hour, 3 hours or until tomorrow; the bar comes back on its own.
 - Stop: turns the ads off. No minutes count while the bar is paused, snoozed or stopped.
-- Your answers: change or clear them in Settings at any time, and switch off "Match the bar to what I'm doing".
+- Your answers: change or clear them in Settings at any time.
+- Matching to the app in front: in the EEA, the UK and Switzerland it starts only after your yes. Elsewhere, switch off "Match the bar to what I'm doing" in Settings.
+- What you buy after clicking an ad: it helps choose your ads only if you say yes, and you can change that in Settings.
 
-Quitting the AdChanger window does not remove the bar: like Wi-Fi, the icon stays in the menu bar while you are logged in. To turn the ads off, press Stop.
+Closing the AdChanger window (the red button) does not remove the bar: like Wi-Fi, the icon stays in the menu bar while you are logged in. Quitting AdChanger (Command-Q) removes the bar until you open the app again. To turn the ads off while it runs, press Stop.
 
-To remove AdChanger completely: press Stop, turn off Open at login (in the app's Settings or in System Settings, General, Login Items), log out or restart so the app is no longer running, then move AdChanger from Applications to the Bin.
+To remove AdChanger completely: press Stop, turn off Open at login (in the app's Settings or in System Settings, General, Login Items), quit AdChanger (Command-Q) so the app is no longer running, then move AdChanger from Applications to the Bin.
 
-To close your account, withdraw any available earnings first, then write to yigit@adchanger.net from your account's email address.
+To close your account, use Settings, Delete my account, in the app. Withdrawals are not open yet, so a balance cannot be taken out before you delete your account. A balance you have when you delete it stays in our records and cannot be withdrawn in the app after that.
 
 ## Security practices
 
 - Each person can read only their own records, and each advertiser only their own business's.
 - Money, minutes and clicks can only be written by AdChanger's server, never by the app directly.
-- AdChanger holds no passwords: you sign in with an email link, Google or GitHub.
+- AdChanger holds no passwords: you sign in with Google, GitHub, or an email with a link and a 6-digit code.
 - The advertiser pages in the app open only after Touch ID or your Mac's password.
 - Staff actions are logged.
 - Fake activity (scripts, bots, virtual machines, several accounts) is against the terms, and minutes from it are not paid.
@@ -551,17 +555,17 @@ Advertisers pay for verified minutes, and earners keep their share. Payouts go t
 
 ### Can I remove AdChanger completely?
 
-Yes. Press Stop, turn off Open at login, log out or restart so the app is no longer running, then move AdChanger from Applications to the Bin. To delete your account as well, use Settings, Delete my account, in the app, or email yigit@adchanger.net from your account's address.
+Yes. Press Stop, turn off Open at login, quit AdChanger (Command-Q) so the app is no longer running, then move AdChanger from Applications to the Bin. To delete your account as well, use Settings, Delete my account, in the app.
 
 ### Does AdChanger sell my data?
 
-No. AdChanger does not sell data or share it with ad networks or data brokers. Advertisers see only totals, and any group of fewer than 5 people is merged so no one is singled out.
+No. AdChanger does not sell data or share it with ad networks or data brokers. Advertisers see only totals, and any group with only a few people is merged so no one is singled out.
 
 ---
 
 # Frequently asked questions
 
-Source: https://adchanger.net/faq/ (updated 2026-11-12)
+Source: https://adchanger.net/faq/ (updated 2026-12-17)
 
 AdChanger is a Mac app that shows one small ad in the menu bar and pays the person who shows it for each minute a paid ad is on screen. Advertisers pay $5 per 1,000 verified minutes, in US dollars; the person showing the ad keeps 65%.
 
@@ -577,7 +581,7 @@ MacAd is the product inside the AdChanger app: one small, still ad in the Mac me
 
 ### What is a verified minute?
 
-A verified minute is counted after the whole ad has been on screen for 60 seconds while the Mac is awake and in use. AdChanger's server checks every minute and accepts each one once. Advertisers pay for verified minutes and nothing else.
+A verified minute is counted after the ad has been on screen for 60 seconds while the Mac is awake and in use. A window hiding a tenth or more of the bar stops the count. AdChanger's server checks every minute and accepts each one once. Advertisers pay for verified minutes and nothing else.
 
 ### Who runs AdChanger?
 
@@ -607,15 +611,15 @@ Yes. One person is counted for at most 1,000 minutes of the same ad a day, and a
 
 ### Does AdChanger pay when my Mac is idle or locked?
 
-No. If you are away for 8 minutes, the clock waits. If the Mac locks, sleeps or shuts down, the unfinished minute does not count. AdChanger only pays for time the Mac is awake and in use.
+No. If you are away for 5 minutes, the clock waits. If the Mac locks, sleeps or shuts down, the unfinished minute does not count. AdChanger only pays for time the Mac is awake and in use.
 
 ### Do I earn every minute the bar is showing?
 
-No. You earn only for minutes a paid ad is on screen. When no paid ad is available for you, or during a short break between paid stretches, the bar shows AdChanger's own message, and those minutes earn nothing. How often a paid ad runs depends on the advertisers in your country.
+No. You earn only for minutes a paid ad is on screen. When no paid ad is available for you, or while an ad rests so others can show, the bar shows AdChanger's own message, and those minutes earn nothing. How often a paid ad runs depends on the advertisers in your country.
 
 ### How does the AdChanger affiliate code work?
 
-If you add someone's affiliate code, you keep 70% instead of 65%, the code's owner gets 5% and AdChanger keeps 25%. The price the advertiser pays does not change. You can add a code once. The code's owner sees only how many people use it and what it earned them, never who you are.
+If you add someone's affiliate code, you keep 70% instead of 65%, the code's owner gets 5% and AdChanger keeps 25%. The price the advertiser pays does not change. You can add one code, in your first 14 days and before your first paid minute. The code's owner sees only how many people use it and what it earned them, never who you are.
 
 ### Can I turn AdChanger off?
 
@@ -623,21 +627,17 @@ Always. Control-click (or right-click) the bar to pause it, snooze it for 1 hour
 
 ### How do I uninstall AdChanger?
 
-Three steps. In AdChanger, open Settings and click Quit. In System Settings, go to General, then Login Items, and switch AdChanger off. Then drag AdChanger from Applications to the Bin. To close your account too, click Delete my account under Settings, Account before you remove the app, or email yigit@adchanger.net. Its settings stay on your Mac in the folder Library/Containers/net.adchanger.AdChanger until you delete it.
-
-### Can I swap AdChanger earnings for a gift code?
-
-Where a brand offers it, adults can swap part of their available earnings for that brand's gift code, worth more than they give. The code can only be used with that brand.
+Three steps. In AdChanger, open Settings and click Quit. In System Settings, go to General, then Login Items, and switch AdChanger off. Then drag AdChanger from Applications to the Bin. To close your account too, click Delete my account under Settings, Account before you remove the app. Its settings stay on your Mac in the folder Library/Containers/net.adchanger.AdChanger until you delete it.
 
 ## Payments and payouts
 
 ### How do I get paid by AdChanger?
 
-Through Whop. Each minute's earnings wait 3 days, then you can withdraw from $5 in US dollars, one withdrawal at a time. Whop's payout fee comes out of your withdrawal: $2.50 to a US bank account. Whop checks your ID once and holds your bank details; AdChanger never sees them. Withdrawals are not open yet. Your earnings are recorded and kept in your balance, and the app will tell you when you can withdraw.
+Through Whop. Each minute's earnings usually wait 3 days. Money from a brand-new advertiser can take up to 30 days, and your first payout is checked by hand. After that you can withdraw from $5 in US dollars, one withdrawal at a time. Whop's payout fee comes out of your withdrawal: $2.50 to a US bank account. Whop checks your ID once and holds your bank details; AdChanger never sees them. Withdrawals are not open yet. Your earnings are recorded and kept in your balance, and the app will tell you when you can withdraw.
 
 ### Why are AdChanger earnings held for a few days?
 
-Each minute's earnings wait 3 days so invalid activity, such as scripts or fake accounts, can be checked before money is paid out. After that they become available to withdraw.
+Each minute's earnings usually wait 3 days so invalid activity, such as scripts or fake accounts, can be checked before money is paid out. Money from a brand-new advertiser can take up to 30 days, and your first payout is checked by hand. After that they become available to withdraw.
 
 ### Are there fees on AdChanger payouts?
 
@@ -671,11 +671,11 @@ Your screen, what you type, your microphone or camera, what is inside your apps,
 
 ### How does AdChanger choose which ad I see?
 
-From your optional answers (what you do on your Mac, your interests, what you plan to buy) and the app in front of you right now. The name of that app never leaves your Mac, and you can switch this matching off in Settings. Each night the server also scores which bars suit you from your clicks, long hovers, “Not for me” and sales advertisers confirm after your click ([details](https://adchanger.net/privacy/)).
+You decide. With “Show me ads that fit”, from your answers (what you do on your Mac, your interests, what you plan to buy) and the app in front of you right now. Your Mac does that last part itself: the app's name and your kind of work never leave it, though the ad you see can hint at it. In the EEA, the UK and Switzerland we ask you before matching to the app; elsewhere you can switch it off in Settings. Each night the server also scores which bars suit you from your clicks, long hovers and “Not for me”, and from what you buy after a click only if you say yes to that. With “Show me any ads”, none of this picks your ads, and you earn the same for each minute ([details](https://adchanger.net/privacy/)).
 
 ### What do advertisers learn about me from AdChanger?
 
-Nothing that identifies you. Advertisers see totals only, and any group of fewer than 5 people is merged so no one is singled out. They never get your name, email, Mac or answers.
+Nothing that identifies you. Advertisers see totals only, and any group with only a few people is merged so no one is singled out. They never get your name, email, Mac or answers.
 
 ### Does the AdChanger website use cookies?
 
@@ -689,7 +689,7 @@ No. AdChanger is for people 18 and over, and Whop checks your ID before your fir
 
 ### How much does it cost to advertise with MacAd?
 
-$5 per 1,000 verified minutes, billed in US dollars (your bank may add a conversion fee). You pay nothing for unfinished minutes or idle screens. More on [Advertise](https://adchanger.net/advertise/).
+$5 per 1,000 verified minutes, billed in US dollars (your bank may add a conversion fee). You pay nothing for unfinished minutes or for time after a Mac has sat idle for 5 minutes. More on [Advertise](https://adchanger.net/advertise/).
 
 ### How do advertisers pay AdChanger?
 
@@ -697,11 +697,11 @@ Through Whop, before a campaign runs: each payment is between $10 and $10,000, b
 
 ### Who sees a MacAd bar?
 
-People whose Mac fits the campaign: the countries chosen, what they do on their Mac, their interests and buying plans, and the app in front of them at that moment. Up to 10% of a campaign's minutes go to people in its countries whose answers don't match yet, so the system can learn who else responds; those minutes are billed like any other.
+People whose Mac fits the campaign: the countries chosen, what they do on their Mac, their interests and buying plans, and the app in front of them at that moment, where they allow it. If no advertiser fits, another sponsor or our own message shows. Up to 10% of a campaign's minutes each day go to people in its countries whose answers don't match, and people who have not answered yet may also see it when nothing that fits is left for them; all of it is billed like any other minute.
 
 ### What do advertisers see in their results?
 
-Verified minutes and spend, then how many people saw the bar, noticed it, clicked it, reached the advertiser's page and became customers. A sale counts when it happens within 7 days of a click, and groups of fewer than 5 people are merged.
+Verified minutes and spend, then how many people saw the bar, noticed it, clicked it, reached the advertiser's page and became customers. A sale counts when it happens within 7 days of a click, and groups with only a few people are merged.
 
 ### Is every ad allowed on AdChanger?
 
@@ -773,7 +773,7 @@ Not notarized means Apple has not checked this build. It does not mean the app i
 
 # About AdChanger
 
-Source: https://adchanger.net/about/ (updated 2026-11-12)
+Source: https://adchanger.net/about/ (updated 2026-12-17)
 
 AdChanger is a bootstrapped advertising startup founded in September 2026 by Yiğit Ali Kurt. Its working pre-launch native macOS app creates a new menu-bar advertising surface, with the UK as its first market.
 
@@ -789,11 +789,11 @@ People's attention already pays for advertising. Every ad someone sees is paid f
 
 AdChanger shares it. An advertiser pays $5 per 1,000 verified minutes, and the person whose Mac shows the ad keeps 65% of every paid minute. AdChanger keeps 35%.
 
-For businesses, the same rule means paying only for minutes an ad was really on screen in front of someone using their Mac, never for an idle screen.
+For businesses, the same rule means paying only for minutes an ad was really on screen in front of someone using their Mac, never for time after a Mac has sat idle for 5 minutes.
 
 ## Principles
 
-- Pay per verified minute: a minute counts after 60 seconds fully on screen while the Mac is awake and in use, and the server accepts each minute once.
+- Pay per verified minute: a minute counts after 60 seconds on screen while the Mac is awake and in use, and the server accepts each minute once.
 - See almost nothing: the app never sees the screen, keystrokes, microphone, camera, app contents or browsing history, and asks for no Screen Recording or Accessibility permission.
 - People in control: the bar can be paused, snoozed or stopped at any time, and answers about yourself are optional.
 - Every ad reviewed: a person checks every ad, its link and its page before it runs.
@@ -821,7 +821,7 @@ yigit@adchanger.net is the one address for everything: the waitlist, advertising
 
 # Privacy Notice
 
-Source: https://adchanger.net/privacy/ (updated 2026-11-24)
+Source: https://adchanger.net/privacy/ (updated 2026-12-18)
 
 This Privacy Notice explains what personal data AdChanger collects, why it is collected, with whom it is shared, how long it is kept and the rights available to you.
 
@@ -848,8 +848,9 @@ The Service is designed to process as little personal data as possible. In summa
 - The app never accesses your screen, your keystrokes, your microphone or camera, the contents of your applications or your browsing history.
 - To count a minute, the app checks only that the advertisement is on screen and that your Mac is awake and in use.
 - Information you provide about yourself is optional. It is stored as fixed choices from a predefined list; the app keeps any words you type yourself on your Mac and does not send them to us.
-- Your answers are used to pick advertisements only if you say yes. Nothing is chosen for you: you say yes by picking what you do on your Mac and pressing the button under it, or with a switch in Settings, and you can skip. With it off, you still see paid advertisements and earn for them. One exception: the subjects you said you never want advertisements about are still used with it off, only to keep advertisements on those subjects away from you.
-- While your answers are in use, our server also scores each night which bars are likely to suit you, from how you respond to bars and from purchases an Advertiser confirms after your click (section 5.9).
+- Your answers are used to pick advertisements only if you say yes. When you start, the app asks you to press one of two equal buttons: “Show me ads that fit” (yes) or “Show me any ads” (no). Nothing is picked or pressed for you, and you can change your choice in Settings at any time. If you say no, you still see paid advertisements and earn the same for each minute. One exception: the subjects you said you never want advertisements about are still used, only to keep advertisements on those subjects away from you.
+- The application in front of you can help your Mac choose an advertisement that fits. That takes place on your Mac: neither the application’s name nor your kind of work is sent to us. The advertisement you are shown can still hint at what you were doing. In the European Economic Area, the United Kingdom and Switzerland, or when the app cannot tell your country, it asks you first; elsewhere this is on and you can switch it off (section 5.7).
+- While your answers are in use, our server also scores each night which bars are likely to suit you, from how you respond to bars. What you buy after a click counts in your scores only if you say yes to a separate question (section 5.9).
 - Advertisers receive aggregated totals only. They never receive your name, your email address or a list of individuals.
 - We do not sell personal data, and we do not share it with advertising networks or data brokers.
 - Our website sets no cookies and runs no analytics. Advertisers who use the AdChanger tag on their own websites may, with your consent, set one cookie there that holds only a click identifier for 7 days (section 5.5).
@@ -873,29 +874,31 @@ For each category of personal data below, we set out the purpose for which we us
 
 ### 5.1 Account information
 
-Your email address and, if you sign in with Google or GitHub, the basic profile information that service provides, such as your name. We also record that you confirmed you are 18 or over, the date you joined and your country. Your country is derived from the network connection your Mac uses or, where that is not available, from your Mac’s region setting. Our sign-in provider, Supabase, records the internet (IP) address and browser or app details of each sign-in to keep accounts safe, and may keep them in its sign-in logs. We do not use them to choose advertisements and never give them to Advertisers.
+Your email address and, if you sign in with Google or GitHub, the basic profile information that service provides, such as your name. We also record that you confirmed you are 18 or over, which version of our Terms and this notice you accepted and when, the date you joined and your country. Your country is derived from the network connection your Mac uses or, where the network gives us no answer at all, from your Mac’s region setting. When a connection hides its country, as Tor does, we do not use that setting. To check it, the app tells our server which time zone your Mac’s clock is set to, and we compare that with the country of your connection. The app also says whether your connection runs through a VPN (yes or no, never which one), and we compare your internet address with public lists of VPN and hosting networks. Our sign-in provider, Supabase, records the internet (IP) address and browser or app details of each sign-in to keep accounts safe, and may keep them in its sign-in logs. It also keeps ordinary request logs for a short time for security, which include the IP address of every request the app sends. We do not use them to choose advertisements and never give them to Advertisers.
 
-Purpose: to operate your account, protect your earnings and apply the age rules described in section 12. Legal basis: performance of our contract with you.
+Purpose: to operate your account, protect your earnings and apply the age rules described in section 13. Legal basis: performance of our contract with you. For the country check: to show advertisements in the countries their Advertisers chose and to prevent fraud, based on our legitimate interests.
 
 ### 5.2 Device information
 
-A randomly generated identifier for each Mac on which you use AdChanger, the app version and the macOS version, plus a one-way fingerprint of the Mac (a SHA-256 hash of its hardware ID, which cannot be turned back into the ID, though it is still linked to your account) so one Mac cannot run many earning accounts. We need this to stop one person earning on many accounts, which is part of the service you asked for. We collect no other information about your hardware.
+A randomly generated identifier for each Mac on which you use AdChanger, the app version and the macOS version, when you added that Mac, when it last contacted us and when you removed it, plus a one-way fingerprint of the Mac (a SHA-256 hash of its hardware ID, which cannot be turned back into the ID, though it is still linked to your account) so one Mac cannot run many earning accounts. We need this to stop one person earning on many accounts, which is part of the service you asked for. Apart from the crash note in section 5.12, we collect no other information about your hardware.
 
 Purpose: to identify which Mac is earning (only one Mac per person may earn at a time) and to diagnose problems. Legal basis: performance of our contract with you, and our legitimate interest in preventing fraud.
 
 ### 5.3 Minutes and use of the bar
 
-For each minute an advertisement is displayed: which advertisement it was, when the minute started and ended, and how many times your pointer rested on the bar (which we refer to as “noticed”). We also record when you start, pause, snooze or stop the bar, when you open its window, when the bar is covered or has no room in the menu bar, how long the pointer rested on it, and actions such as selecting “Not for me”.
+For each minute an advertisement is displayed: which advertisement it was, when the minute started and ended, and how many times your pointer rested on the bar (which we refer to as “noticed”). We also record when you start, pause, snooze or stop the bar, when you open its window and which of its two designs it had, when the bar is covered or has no room in the menu bar, how long the pointer rested on it, and actions such as selecting “Not for me”. For each day, our server also notes in how many quarter-hours your Mac asked us for advertisements, which was the last, and whether your connection gave us a country.
 
-Purpose: to count verified minutes, pay Earners, charge Advertisers correctly, detect invalid activity and provide Advertisers with accurate totals. Legal basis: performance of our contract with you, and our legitimate interests in preventing fraud and measuring results.
+After its turn, an advertisement rests before it comes back. While your answers are in use, one you opened or clicked can come back sooner. If you chose any ads, opening or clicking one does not change when it comes back. For everyone, an advertisement that has been shown for an hour can wait up to 5 minutes longer; while your answers are in use, that hour starts again when you open or click it. How many minutes of an advertisement you have already had today and this week also affects its turn.
 
-Each night we check the day’s minutes for patterns that suggest a script rather than a person, such as minutes every hour of the day, or many hours with no pointer on the bar and no click. A match is a note for a person at AdChanger to look at before a first payout. It never stops or reduces your pay by itself. The note holds only counts (for example, minutes, hours, or how many accounts used the same Mac, never which ones) and is deleted after 180 days.
+Purpose: to count verified minutes, pay Earners, charge Advertisers correctly, detect invalid activity, provide Advertisers with accurate totals and estimate how many people a Campaign can reach. Legal basis: performance of our contract with you, and our legitimate interests in preventing fraud and measuring results.
 
-Inside the ad window (the window that opens when you select the bar), the app also notes, for each opening, which coarse zone of that window your pointer was in: the advertisement, the Visit button, other buttons, the earnings line, the tips line, or away from all of them. Nothing is noted about where the pointer is on the bar itself. It sends the order of the zones, the time spent in each rounded to half a second, whether you reached the Visit button, whether you clicked, and how the window was closed. When the advertisement itself opens the Advertiser’s link, the pointer on it counts as on the Visit button. It sends no positions or coordinates, only these zones. It only looks while the ad window is open; it does not watch your pointer anywhere else on your Mac or in any other app. Until you have seen the in-app notice described in section 5.7, it sends none of this. We keep these values, linked to your account, for 14 days, and they are in your data download. Advertisers never see them per person: they see only totals, such as how many people opened the window or reached the Visit button without clicking and which zone people looked at longest, and only for groups of at least 5 people.
+Each night we check the day’s minutes for patterns that suggest a script rather than a person, such as minutes every hour of the day, or many hours with no pointer on the bar and no click. A match is a note for a person at AdChanger to look at before a first payout. It never stops or reduces your pay by itself. The note holds only counts (for example, minutes, hours, or how many accounts used the same Mac, never which ones) and is deleted after 180 days. A second nightly check can pause pay by itself: when an account has far more minutes in a day than one person would, or many hours of them without a break, its earnings wait until a person at AdChanger has looked. If we find nothing wrong, they are released. You can write to us about it at any time.
+
+Inside the ad window (the window that opens when you select the bar), the app also notes, for each opening, which coarse zone of that window your pointer was in: the advertisement, the Visit button, other buttons, the earnings line, the tips line, or away from all of them. Nothing is noted about where the pointer is on the bar itself. It sends the order of the zones, the time spent in each rounded to half a second, whether you reached the Visit button, whether you clicked, and how the window was closed. When the advertisement itself opens the Advertiser’s link, the pointer on it counts as on the Visit button. It sends no positions or coordinates, only these zones. It only looks while the ad window is open; it does not watch your pointer anywhere else on your Mac or in any other app. Until you have made your choice on the in-app notice described in section 5.7, it sends none of this. We keep these values, linked to your account, for 14 days, and they are in your data download. Advertisers never see them per person: they see only totals, such as how many people opened the window or reached the Visit button without clicking and which zone people looked at longest, and only for groups of at least 5 people.
 
 ### 5.4 Clicks
 
-When you click a bar, we record the click and assign it a random identifier. The Advertiser’s link then opens with that identifier added (as the parameter mac=) so that a sale can be matched to the bar. For as long as the Campaign runs, the link also carries three standard tracking tags (utm_source=adchanger, utm_medium=menubar and utm_campaign, a short code for the Campaign) so the Advertiser’s own analytics can tell the visit came from the bar; these tags hold nothing about you, and a utm_ tag the Advertiser’s own link already has is left as it is. Any processing on the Advertiser’s own website is governed by that Advertiser’s privacy notice.
+When you click through to an Advertiser’s site, your Mac gives the click a random identifier, opens the Advertiser’s link at once and sends us the click: which advertisement it was and when. If it cannot reach us, it keeps the click on your Mac and tries again for up to 7 days. The link carries a second identifier made from the first (as the parameter mac=), so that a sale can be matched to the bar. For as long as the Campaign runs, the link also carries three standard tracking tags (utm_source=adchanger, utm_medium=menubar and utm_campaign, a short code for the Campaign) so the Advertiser’s own analytics can tell the visit came from the bar; these tags hold nothing about you, and a utm_ tag the Advertiser’s own link already has is left as it is. Any processing on the Advertiser’s own website is governed by that Advertiser’s privacy notice.
 
 Purpose: to allow Advertisers to pay for results they can verify, and to show you the advertisements you have clicked. Legal basis: performance of our contract with you, and our legitimate interests.
 
@@ -905,7 +908,7 @@ An Advertiser may add the AdChanger tag to its own website. If you arrive there 
 
 The tag stores nothing on your device unless the Advertiser’s website has obtained your consent. Only then does it set one first-party cookie, named _adchanger_mac, on the Advertiser’s website. It holds the click identifier and nothing else, expires after 7 days and is deleted if you withdraw your consent. The tag does not use local storage, fingerprinting or third-party cookies, and it never sends your name, email address, postal address, payment details, the contents or addresses of the pages you view, or anything you type.
 
-An Advertiser may also report a sale to us from its own systems, identified by the click identifier or by the discount code shown in its bar, together with the order value and currency.
+An Advertiser may also report a sale to us from its own systems, identified by the click identifier or by the discount code shown in its bar, together with the order value and currency. It may also type in how many orders used its discount code in a week and what they were worth: totals only, with nothing about who ordered.
 
 Purpose: to tell an Advertiser how many clicks on its bar led to visits and sales, within 7 days of the click. Legal basis: our legitimate interest, and that of Advertisers, in measuring the results of advertising. Consent for the cookie is collected by the Advertiser’s website, and the Advertiser’s own privacy notice also applies there. Advertisers see these results only as totals.
 
@@ -915,15 +918,43 @@ Information you choose to provide about what you do on your Mac, your interests,
 
 Purpose: to show you advertisements that are relevant to you. Legal basis: your consent (in Türkiye, your explicit consent under KVKK article 5(1)). Providing answers is optional, and you may change or clear them in Settings at any time.
 
-Using your answers needs your yes. The app asks with its own question, “What do you mostly do on your Mac?”, apart from the Terms. Nothing is picked for you: picking an answer and pressing the button under it, “Use my answers and start” (or “Use my answers” when the app asks again later), is your yes, and “Skip, show me any ads” is your way to say no for now. Settings has the same choice as a switch, “Use my answers to pick my ads”. Our server records each yes or no you give, when you gave it and the version of this notice it refers to. We keep these records for 3 years after you close your account, to show what you agreed to.
+Using your answers needs your yes. The app asks with its own question, “What do you mostly do on your Mac?”, apart from the Terms. Nothing is picked for you. Picking at least one answer and pressing “Show me ads that fit” is your yes. Pressing “Show me any ads” is your no. The two buttons look the same, and you press one of them to go on. After a no, the app does not ask again. Settings has the same choice as a switch, “Use my answers to pick my ads”. Our server records each yes or no you give, when you gave it and the version of the question. We keep these records for 3 years after you close your account, to show what you agreed to.
 
-You may switch the use of your answers off in Settings at any time; this does not affect what was done while it was on. Switching it off does not stop you earning: you are still shown paid advertisements and earn for them, but they are not chosen from your answers. The subjects you said you never want advertisements about stay in use even then, only to keep those advertisements away from you.
+You may switch the use of your answers off in Settings at any time; this does not affect what was done while it was on. Switching it off does not stop you earning: you are still shown paid advertisements and earn for them, but they are not chosen from your answers. An advertisement you opened or clicked comes back sooner only while your answers are in use (section 5.3). An advertisement you marked “Not for me” is still kept away. The subjects you said you never want advertisements about stay in use even then, only to keep those advertisements away from you.
 
 ### 5.7 The application in use (the “moment”)
 
-On your Mac, the app checks which application you are currently using, for example a coding tool or a design tool, so that it can select a bar that fits. Our server receives a few yes-or-no values: whether the moment was used to choose the bar, whether the bar fit it, and whether it matched. While “Match the bar to what I’m doing” is on, your Mac also sends the general kind of work you were doing (for example “coding” or “design”, one of a short fixed list) with each paid minute and each click. It never sends the application’s name, its id, the window title, or anything shown on screen. With each paid minute it also sends whether the pointer rested on the bar for 1.5 seconds or more and whether you opened the bar’s menu, and with each paid minute and click it sends the part of the day (morning, afternoon, evening or night) and roughly how long ago you last switched app (under 2 minutes, 2 to 5, over 5), never the exact time. It may also send, with a paid minute, whether you used the keyboard or pointer at some point in the last 60 seconds and whether the bar was on screen for 30 seconds or more of that minute (today this is yes for every paid minute, because a paid minute only counts while the bar is on screen, so “likely seen” below rests on your use of the keyboard or pointer), and, with a click, whether you clicked less than 1 second after the bar appeared; it never sends what you typed or where the pointer was. When you open the bar’s window, it may send one summary of where the pointer stayed in that window (the advertisement, the Visit button, other buttons, the earnings line, the tips line, or away from them; section 5.3), in steps of half a second. If you switch matching off, the kind of work and the time since you last switched app are sent as “none”. The app first shows you a short notice, once for each account, about the kind of work, the rests and menu opens, the use of the keyboard or pointer in the last minute, whether the bar was on screen, quick clicks and the pointer zones in the bar’s window; until you have seen it, it sends the kind of work and the time since you last switched app as “none”, and no rests, menu opens or the facts above. Our server records which version of that notice you saw, when, and whether you kept matching on. We keep these values, linked to your account, for 14 days, and then delete them; they are in your data download. Advertisers never see them per person: they see only totals, and only for groups of at least 5 people. To build those totals, we also keep, for 35 days and linked to your account, a short summary for each campaign and day: which groups you counted in (a country, a city, a part of the day, the kind of work, the time since an app switch and the version of the bar), whether you were shown a paid minute, yes or no for whether you rested on the bar, opened its window, opened it without clicking and likely saw it (you had used the keyboard or pointer in the last minute while it was showing), whether you clicked its bar, and which steps followed a click (such as a quick click, a visit to the Advertiser’s site or a sign-up). It is in your data download. After 35 days only counts without a person remain. Advertisers see these only as totals; we hide small groups (fewer than 5 people). Each time the pointer rests on the bar for half a second or more, the app also sends that as an event; after 30 days we keep only a daily count of rests per account (how many, how many of 1.5 seconds or more, and the seconds in all), and delete that after 90 days or when you close your account. Your Mac also remembers, on your Mac only, how long you usually stay in each kind of app and which bars you passed over, so it can pick better moments; this never leaves your Mac. One selection in five deliberately leaves the moment out, so that we can measure whether it improves relevance.
+On your Mac, the app checks which application is in front, for example a coding tool or a design tool. While your answers are in use and “Match the bar to what I’m doing” is on, your Mac uses this to put an advertisement that fits first. The choice is made on your Mac. The application’s name, its id, its window title, what it shows on screen and the kind of work it stands for are not sent to us. A version of the app from before 17 December 2026 still sends the kind of work; our server does not use it and does not keep it.
 
-Purpose: to select a bar suited to what you are doing, to measure whether doing so helps, and to show advertisers in totals how their bar did (for example by kind of work or part of the day). We also use these values, only as totals for groups of at least 5 people and never linked to you, to build simulated users that test how bars are chosen. Legal basis: our legitimate interest in showing relevant advertisements. You may switch this off in Settings under “Match the bar to what I’m doing”.
+We do know which advertisement your Mac asked for and showed, and when. One that fits what you are doing is more likely to be chosen, and your Mac may ask for a new one soon after you move to another application. So the advertisement and its time can hint at what you were doing. We do not use them to work that out. Advertisements aimed at sensitive subjects are never matched in this way.
+
+With its request your Mac also sends how well the advertisement fits you (a score) and, for some, a mark that it was a second choice. Neither counts what you are doing. But when your Mac asks first for an advertisement marked as a second choice, that can hint that it fits what you were doing. Our server uses the mark to check that the advertisement may be shown. We keep the score and the mark in our record of why a bar was chosen for you, for 6 months, and do not use them to work out what you were doing.
+
+After each bar is shown, your Mac also sends where that bar stood in a list made without taking what you were doing into account, how many bars were in that list, the part of the day, and roughly how long ago you last switched application. That place can hint that what you were doing moved a bar up, but never what it was. Your Mac sends this only after you have made your choice on the short notice, and only while matching is on. We keep it for 6 months, use it only to improve how bars are ordered, never sell it or give it to other companies, and delete it when you close your account. Only our database host, Supabase, stores it for us.
+
+For about one in ten people, your Mac puts bars in an order that does not use your answers or what you are doing, so we can check that using them helps. It is the same bars and the same pay.
+
+In the European Economic Area, the United Kingdom and Switzerland, and when the app cannot tell which country you are in, the application in front plays no part in choosing your advertisements until you say yes. While your answers are in use, the app asks with its own question, “Match ads to what you’re doing?”. The buttons for yes and no look the same, and after a no the app does not ask again. Elsewhere, matching is on unless you switch it off. Everywhere, you can change it in Settings under “Match the bar to what I’m doing”, and your bar runs and pays the same either way. To tell where you are, the app looks at your Mac’s region setting, its time zone and the country our server last used for your advertisements.
+
+Your Mac sends these facts with paid minutes and clicks:
+
+- With each paid minute and each click: the part of the day (morning, afternoon, evening or night), and which half of a small test your Mac is in (whether the bar shows a light shine).
+- With each paid minute and each click, while matching is on: roughly how long ago you last switched application (under 2 minutes, 2 to 5, or over 5), never which one. While matching is off, this is sent as “none”. While matching is on, some requests for an advertisement also say whether you switched application in the last 2 minutes, yes or no.
+- With each paid minute: whether the pointer rested on the bar for 1.5 seconds or more, whether you opened the bar’s menu, whether you used the keyboard or pointer at some point in the last 60 seconds, and whether the bar was on screen for 30 seconds or more of that minute. Today the last one is yes for every paid minute, because a paid minute only counts while the bar is on screen. The app never sends what you typed or where the pointer was.
+- With a click: whether you clicked less than 1 second after the bar appeared.
+- When you open the bar’s window: one summary of where the pointer stayed in that window, in steps of half a second (section 5.3).
+
+The app first shows you a short notice about these facts, once for each account. Until you have made your choice on it (“OK” or, where matching is on, “Turn off matching”), the time since you last switched application is sent as “none”, and the facts in the last three points above are not sent. A bar is still chosen and shown, and it pays the same. The part of the day, the half of the test and the events described in section 5.3 (such as each rest on the bar and each opening of its window) are sent either way. Our server records which version of that notice you saw, when, and whether you kept matching on. It also records each yes or no you give about matching, and when.
+
+We keep these facts, linked to your account, for 14 days, and then delete them; they are in your data download. Our record of why a bar was chosen for you, kept for 6 months, may also say that it was shown in the 2 minutes after an application switch. Advertisers never see any of this per person: they see only totals, and only for groups of at least 5 people.
+
+To build those totals, we also keep, for 35 days and linked to your account, a short summary for each campaign and day: which groups you counted in (a country, a city, a part of the day, the time since an application switch and the version of the bar), whether you were shown a paid minute, yes or no for whether you rested on the bar, opened its window, opened it without clicking and likely saw it (you had used the keyboard or pointer in the last minute while it was showing), whether you clicked its bar, and which steps followed a click (such as a quick click, a visit to the Advertiser’s site or a sign-up). It is in your data download. After 35 days only counts without a person remain. Advertisers see these only as totals; we hide small groups (fewer than 5 people).
+
+Each time the pointer rests on the bar for half a second or more, the app also sends that as an event; after 30 days we keep only a daily count of rests per account (how many, how many of 1.5 seconds or more, and the seconds in all), and delete that after 90 days or when you close your account. The record of your minutes also holds how many times you rested on the bar, for 13 months (section 10).
+
+While matching is on, your Mac also remembers how long you usually stay in the applications it recognises, so that it changes the bar at a better moment. This never leaves your Mac, and it is erased when you clear your answers.
+
+Purpose: to select a bar suited to what you are doing, to learn at which times a bar works best, and to show Advertisers in totals how their bar did (for example by part of the day). We also use the facts your Mac sends, only as totals for groups of at least 5 people and never linked to you, to build simulated users that test how bars are chosen. Legal basis: where the app asks you first, your consent for matching and for the time since you last switched application; for matching elsewhere, and for the other facts everywhere, our legitimate interest in showing relevant advertisements and measuring their results. You may withdraw your consent, or switch matching off, in Settings at any time.
 
 ### 5.8 Learning on your Mac
 
@@ -933,15 +964,19 @@ Purpose: to refine which bars are shown to you. Legal basis: this processing tak
 
 ### 5.9 Learning on our server
 
-While your answers are in use, our server works out each night, for you and each Campaign, how likely that Campaign’s bar is to suit you. It uses the last 28 days of: the bars you clicked; the 15-minute periods in which your pointer rested on a bar for at least 1.5 seconds; bars you marked “Not for me”; and purchases that an Advertiser’s own server reported to us and that followed your click on its bar (section 5.5). This means a purchase you make on an Advertiser’s website after clicking its bar can be linked to your account for this purpose. Your activity is compared with that of other people who gave the same answers, as a group that excludes you.
+While your answers are in use, our server works out each night, for you and each Campaign, how likely that Campaign’s bar is to suit you. It uses the last 28 days of: the bars you clicked; the bars whose window you opened (counted for less than a click); the 15-minute periods in which your pointer rested on a bar for at least 1.5 seconds; and bars you marked “Not for me”. Your activity is compared with that of other people who gave the same answers, as a group that excludes you.
+
+Purchases need their own yes. If you say yes, your scores, and those of people who gave the same answers, also count purchases that an Advertiser’s own server reported to us and that followed your click on its bar (section 5.5). This means a purchase you make on an Advertiser’s website after clicking its bar is linked to your account for this purpose. The app asks with its own question, “Use what you buy to choose better ads?”, only after you have clicked an advertisement and only while your answers are in use. The buttons for yes and no look the same, and after a no the app does not ask again. You can change this in Settings under “Use what I buy to choose my ads”. If you say no later, we delete your scores at once, and the next night’s are made without your purchases. Our server records each yes or no and when you gave it.
+
+Whatever you choose, Advertisers still see the sales they report, only as totals (section 5.5). The totals of a whole Campaign, such as its clicks and how many of them led to a sale, also help decide how often its bar is chosen for everyone. Those totals hold nothing about you as a person.
 
 Each night’s scores replace the previous night’s. They are used only to choose which bars you are shown, are never shown to Advertisers or anyone outside AdChanger, and are deleted at once when you switch off your answers or close your account. While we check that these scores make advertisements more relevant, they may not yet be used for everyone. No decision with legal or similarly significant effects is made from them.
 
-Purpose: to show you bars that suit you better. Legal basis: your consent, given with your answers (section 5.6); this processing takes place only while your answers are in use.
+Purpose: to show you bars that suit you better. Legal basis: your consent, given with your answers (section 5.6) and, for purchases, given separately; this processing takes place only while your answers are in use.
 
 ### 5.10 Earnings and payouts
 
-The amount you earned each minute, the amounts pending and available, your withdrawals and the identifier of your Whop account. We do not see or store the bank or card details you give Whop; Whop holds them.
+The amount you earned each minute, the amounts pending and available, your withdrawals and the identifier of your Whop account. When you open your payout account, our server sends Whop your email address and your AdChanger account ID, so that Whop can open it for you. We do not see or store the bank or card details you give Whop; Whop holds them.
 
 Affiliate codes: if you create a code, we keep the code, when it was created and which Accounts added it, so that its share can be paid to you. In the app you see only how many people use your code and the total it has earned, never who they are. If you add someone else’s code, we record which code and when; its owner never learns who you are.
 
@@ -949,13 +984,17 @@ Purpose: to pay you the correct amount, exactly once. Legal basis: performance o
 
 ### 5.11 Advertiser information
 
-The business name, website and billing country; the permissions of each member of the Advertiser’s team; Campaigns, bar images, links, discount codes, budgets and review decisions; and the amount and reference of each payment. For a card payment, the card details go to Whop and never to us. For a bank transfer, your bank sends the payer’s name, bank and account details to Payoneer, which receives the money for us, and we can see them there; we use them to match the payment to your request. Our database keeps only Payoneer’s transaction reference, the amount received and the fee. If an Advertiser offers gift codes to Earners, we keep those codes confidential until an Earner exchanges earnings for one.
+The business name, website and billing country; the permissions of each member of the Advertiser’s team; Campaigns, bar images, links, discount codes, budgets and review decisions; and the amount and reference of each payment. For a card payment, the card details go to Whop and never to us. For a bank transfer, your bank sends the payer’s name, bank and account details to Payoneer, which receives the money for us, and we can see them there; we use them to match the payment to your request. Our database keeps only Payoneer’s transaction reference, the amount received and the fee. Before paying, the person agrees to our refund policy. For each payment started, we keep who agreed, for which business, to which version, when, the way of paying and the amount, to show what was agreed.
+
+We also note the country an Advertiser connects from when it sets up its business, gives its billing country or sends a Campaign for review, and whether that was through a VPN or hosting network. It is a note for the person who reviews the Campaign and refuses nothing by itself. We keep only the latest of each, without the internet address, for as long as we keep the business’s record. Purpose: to prevent fraud. Legal basis: our legitimate interest in keeping the service honest.
 
 Starter pack: when an Advertiser uses a starter code we gave it, we note which business used which code and which payment the pack came with, so that each code works once and each business gets one pack. We keep only a one-way fingerprint of each code, its last four characters and our own short note on whom we gave it to. Purpose: to operate Advertiser accounts and Campaigns and to record payments. Legal basis: performance of our contract with the Advertiser, and our legal obligation to keep financial records.
 
 ### 5.12 Bug reports and correspondence
 
 If you submit a bug report from the app, we receive what you write and any screenshots or videos you choose to attach. If you email us, we receive your message and your email address.
+
+When you write to us in Message us, we keep your message, the topic if you pick one, the time, when we dealt with it, our answers and when you opened them, linked to your account. Our staff see them with your email address and the name of your business, if you have one here. They are in your data download. We delete each message 12 months after it was written, and all of them when you delete your account.
 
 If the app crashes or freezes, it sends us Apple’s technical note of which part of the app failed, with the app and macOS version and whether your Mac uses Apple silicon or Intel. The note carries no account, Mac identifier or anything you typed, we keep it for 12 months, and you can switch it off in Settings under “Send crash reports”. Once a day the app also asks adchanger.net, which GitHub hosts, whether a newer version exists. That request is a plain web request for a small public file: it carries the app’s name and version (the update tool, Sparkle, adds nothing else), and GitHub sees your IP address as it would for any page. The crash note goes to our server (Supabase), which, like any host, logs the sender’s IP address for a short time for security; the note itself holds no IP address.
 
@@ -972,7 +1011,7 @@ We delete the list when the download opens and we have written to everyone on it
 ## 7. What Advertisers can see
 
 - Aggregated totals: verified minutes, spend, and the number of people who saw, noticed and clicked the bar, reached the Advertiser’s page and became customers.
-- Results by location, time, part of the day and kind of work (for example “coding”, never an application’s name) are grouped. Any group of fewer than 5 people is merged into “other”, so that no individual can be singled out.
+- Results by location, time, part of the day, time since an application switch and version of the bar are grouped. They never show your kind of work or an application’s name. Any group of fewer than 5 people is merged into “other”, so that no individual can be singled out.
 - Audience estimates shown while an Advertiser plans a Campaign are rounded and are not shown at all below 10 people.
 - Advertisers never see your name, email address, Mac, answers or any list of individuals.
 
@@ -981,7 +1020,7 @@ We delete the list when the download opens and we have written to everyone on it
 We use a limited number of service providers to operate the Service. Each receives only the personal data it needs to perform its function.
 
 - Supabase: our database, sign-in, file storage and server code. Our database is located in London. Supabase’s main company is in Singapore, and its support team in the United States may access the data.
-- Whop: Advertiser card payments, Earner payouts and the identity check Whop requires before it makes a payout. Whop’s own privacy policy applies to information you provide to Whop directly.
+- Whop: Advertiser card payments, Earner payouts and the identity check Whop requires before it makes a payout. To open an Earner’s payout account, we send it the Earner’s email address and AdChanger account ID. Whop’s own privacy policy applies to information you provide to Whop directly.
 - Google and GitHub: only if you choose to sign in with either of them.
 - Google Workspace: our email, including messages you send to us.
 - Payoneer: receives Advertisers’ bank transfers. When an Advertiser pays by bank transfer, its bank sends the payer’s name, bank and account details to Payoneer, and we see them there. Payoneer decides for itself how it handles what it holds; its own privacy policy applies.
@@ -1004,27 +1043,33 @@ You may ask us for a copy of these safeguards, and which providers have signed t
 
 - Your answers are kept until you change or clear them or close your account. Purchase plans are deleted after 120 days. If you say no to using your answers, we delete them, and any words you typed, after 12 months, unless you say yes again.
 - What the app learns on your Mac carries half as much weight every 30 days and is erased when you clear your answers or delete your account.
-- What our server learns (section 5.9) is rebuilt every night from the last 28 days, replaces the previous night’s scores, and is deleted when you switch off your answers or close your account.
+- What our server learns (section 5.9) is rebuilt every night from the last 28 days, replaces the previous night’s scores, and is deleted when you switch off your answers, say no to using what you buy, or close your account.
 - Each verified minute is kept in full detail for 14 days. After that, a nightly job replaces the minutes of each day with one record per day that still proves every amount paid and charged. After 13 months, that record no longer says which Mac, which city or how often you hovered. It is kept with our financial records for 10 years after the end of its year.
-- Records of payments, earnings, withdrawals and balance swaps are not altered once written, so that all amounts reconcile. We keep them for 10 years after the end of the year they belong to, because the law requires us to keep accounting and tax records.
+- Records of payments, earnings, withdrawals and balance swaps are not altered once written, so that all amounts reconcile. We keep them for 10 years after the end of the year they belong to, because the law requires us to keep accounting and tax records. The record that someone agreed to our refund policy before a payment is never altered either, and we keep it with them for the same time, even if the payment was not completed.
 - Clicks and the events the AdChanger tag reports: 13 months, then deleted. Reported sales: after 13 months we remove the link to the click, discount code and order, and keep only the amount, campaign and date.
-- App events (such as pauses, hovers and “Not for me”): after 90 days they are no longer linked to you or your Mac; after 13 months they are deleted. Records of why a bar was chosen for you: 6 months. The kind of work, rests of 1.5 seconds or more, menu opens, part of the day and time since an app switch (section 5.7), the use of the keyboard or pointer in the last minute, whether the bar was on screen, quick clicks, and the pointer zones in the ad window (section 5.3): 14 days. The per-campaign summary used to build advertisers’ totals (section 5.7: the groups you counted in, such as country, city, part of the day, kind of work and time since an app switch, yes or no for rests, menu opens, opening without clicking, likely seen and being shown a paid minute, whether you clicked, and the steps after a click): 35 days, then only counts without a person remain. Each rest of the pointer on the bar: 30 days, then only a daily count per account, deleted after 90 days.
+- App events (such as pauses, hovers and “Not for me”): after 90 days they are no longer linked to you or your Mac; after 13 months they are deleted. Records of why a bar was chosen for you, and where each shown bar stood in a list made without what you were doing: 6 months. Rests of 1.5 seconds or more, menu opens, part of the day, time since an app switch and the half of the shine test (section 5.7), the use of the keyboard or pointer in the last minute, whether the bar was on screen, quick clicks, and the pointer zones in the ad window (section 5.3): 14 days. The per-campaign summary used to build advertisers’ totals (section 5.7: the groups you counted in, such as country, city, part of the day and time since an app switch, yes or no for rests, menu opens, opening without clicking, likely seen and being shown a paid minute, whether you clicked, and the steps after a click): 35 days, then only counts without a person remain. Each rest of the pointer on the bar: 30 days, then only a daily count per account, deleted after 90 days.
+- The daily note of how long your Mac asked for advertisements (section 5.3): 35 days.
 - Notes from the nightly check for minutes that look scripted (section 5.3): 180 days.
 - The fingerprint of your Mac: deleted 12 months after you remove your last Mac or close your account.
-- Bug reports: deleted 12 months after the issue is closed, and at once when you delete your account.
-- Sign-in logs: 90 days. The record of what an AI assistant did with an access key for an Advertiser you work for (which tool, when, done or refused, and who it acted as): 90 days; when you close your account, your name is removed from it.
-- Records of your yes or no to using your answers, and of the in-app notices you have seen: while your account is open, and 3 years after you close it.
-- When you delete your account, we delete your answers, any words you typed and anything derived from them, your bug reports and your sign-in profile (such as your name and picture from Google), disconnect your Macs and remove your name and city. If your account never earned or spent money, we also delete the account itself and your email address. If it did, we keep your email address with the financial records for the 10 years the law requires, and use it for nothing else.
+- Bug reports: deleted 12 months after the issue is closed, and at once when you delete your account. Messages in Message us, yours and our answers: 12 months after each was written, and at once when you delete your account.
+- The country check keeps neither the time zone, nor the VPN answer, nor your internet address. It keeps your confirmed country, when it changed and the last day it was confirmed while your account is open, the days on which the checks agreed for 14 days, and the result of each day for 45 days.
+- Sign-in logs: 90 days. The record of what an AI assistant did for an Advertiser you work for, with an access key or a connection you allowed (which tool, when, done or refused, and who it acted as), and of what it asked you and your answer: 90 days. When you close your account, your assistants stop at once and your name is removed from this record. A yes to spending is kept with the campaign, without your name once you close your account.
+- Records of the Terms you accepted, of your yes or no to using your answers, to matching and to using what you buy, and of the in-app notices you have seen: while your account is open, and 3 years after you close it.
+- When you delete your account, we delete your answers, any words you typed and anything derived from them, your bug reports, your messages in Message us with our answers, and your sign-in profile (such as your name and picture from Google), disconnect your Macs and remove your name and city. We also remove the app and macOS versions of your Macs.
+- If neither you nor a business you belonged to here ever earned or spent money, we also delete your email address, your country and your age confirmation when you delete your account. If nothing else refers to the account, the account itself goes too. If a bar was ever reserved for you, or you clicked one, made an invite code, set up a business or started a payment, a closed account with only random numbers (its own and your Macs’) and dates (when you joined and left, and when each Mac was added, last used and removed), plus the identifier of a payout account if you linked one, stays, because those records refer to it: which bar, when, and in which country (the city goes after 13 months).
+- If you did earn or spend money, a bank transfer is still on its way, or you or your business started a card payment in the 7 days before, we keep these with the financial records for the 10 years the law requires, and use them for nothing else. Withdrawals are not open yet, so a balance cannot be taken out before you delete your account. A balance you have when you delete it stays in our records and cannot be withdrawn in the app after that. What we keep: your email address, your country, your age confirmation, the dates you joined and left, the identifier of your payout account, and for each Mac its random identifier and the dates you added it, last used it and removed it.
+- If nobody else with an open account is left in a business you belonged to, and it never spent money and has no payment on its way, we also delete its name, its website, and the names and drafts of its campaigns. Its random number, its country and its dates stay, and so does anything you had already sent us for review, such as a bar image and its link, because those records never change. If others are still in the business, or it did spend money, its details stay.
+- When an account is deleted, we write one line in our log: the account’s random number, when it was deleted, whether you or we did it, and whether it was kept for financial records. It holds no name or email address, and we keep it, without an end date, to show that the deletion was done.
 
 ## 11. Your rights
 
 Under the UK GDPR and the EU GDPR, you have the right to request access to the personal data we hold about you and a copy of it; to have it corrected; to have it erased; to restrict or object to its use; and to have it transferred to another service. Where we rely on your consent, you may withdraw it at any time. Where we rely on legitimate interests, you may object to that processing.
 
-To exercise any of these rights, please write to yigit@adchanger.net from the email address associated with your account. We will respond within one month. Some actions are available to you directly in the app: you may download a copy of your data (Settings, Download my data), change or clear your answers, switch off matching to the application in use, pause, snooze or stop the bar, and delete your account (Settings, Delete my account). You may also ask us by email to delete your account.
+To exercise any of these rights, please write to yigit@adchanger.net from the email address associated with your account. We will respond within one month. Some actions are available to you directly in the app: you may download a copy of your data (Settings, Download my data), change or clear your answers, switch off matching to the application in use, switch off the use of what you buy, pause, snooze or stop the bar, and delete your account (Settings, Delete my account). To have your account erased, use Settings, Delete my account.
 
 If you are dissatisfied with how we handle your personal data, you have the right to lodge a complaint with the Information Commissioner’s Office (ico.org.uk) in the United Kingdom, or with the data protection authority in your country of residence in the European Union. We would, however, welcome the opportunity to address your concerns first.
 
-If you live in Türkiye, section 11 sets out your rights under KVKK.
+If you live in Türkiye, section 12 sets out your rights under KVKK.
 
 ## 12. If you live in Türkiye (KVKK)
 
@@ -1032,9 +1077,9 @@ Turkish data protection law (KVKK, Law No. 6698) applies to everything in this n
 
 - Your account, minutes, earnings and payouts rely on our contract with you (KVKK article 5(2)(c)).
 - Keeping financial and tax records is a legal duty (article 5(2)(ç)).
-- Fraud checks, fixing problems, measuring results and matching the bar to the application in use rely on our legitimate interest (article 5(2)(f)).
-- Using your answers, and what our server learns from them, rely on your explicit consent (article 5(1)). You give it with its own active choice, apart from the Terms, and may withdraw it in Settings at any time. You still earn without it.
-- Personal data goes abroad to the providers in section 7, as section 8 explains.
+- Fraud checks, fixing problems, measuring results and matching the bar to the application in use rely on our legitimate interest (article 5(2)(f)). Where the app asks you before matching (section 5.7), matching relies on your explicit consent.
+- Using your answers, what our server learns from them, and using what you buy to choose advertisements rely on your explicit consent (article 5(1)). You give it with its own active choice for each, apart from the Terms, and may withdraw it in Settings at any time. You still earn without it.
+- Personal data goes abroad to the providers in section 8, as section 9 explains.
 
 Your rights under KVKK article 11: to learn whether we process your personal data and, if so, to ask for information about it; to learn why we process it and whether we use it for that purpose; to know who receives it, in Türkiye or abroad; to ask us to correct it if it is incomplete or wrong, or to delete it; to ask that those who received it are told of a correction or deletion; to object to a result that goes against you and comes only from automated analysis; and to claim compensation for damage caused by unlawful processing.
 
@@ -1047,7 +1092,7 @@ To use these rights, write to yigit@adchanger.net from the email address associa
 
 ## 14. Security
 
-Each person can access only their own records, and each Advertiser only the records of its own business. Money, minutes and clicks can be written only by our server, never directly by the app. We hold no passwords: you sign in with an email link, Google or GitHub. The Advertiser sections of the app open only after Touch ID or your Mac’s password. Actions taken by staff are logged.
+Each person can access only their own records, and each Advertiser only the records of its own business. Money, minutes and clicks can be written only by our server, never directly by the app. We hold no passwords: you sign in with Google, GitHub, or an email with a link and a 6-digit code. The Advertiser sections of the app open only after Touch ID or your Mac’s password. Actions taken by staff are logged.
 
 Further information is available on our [security and safety page](https://adchanger.net/safety/).
 
@@ -1069,7 +1114,7 @@ Questions, requests and complaints about this notice may be sent to yigit@adchan
 
 # Kişisel Verilerin Korunması Aydınlatma Metni
 
-Source: https://adchanger.net/aydinlatma-metni/ (updated 2026-11-24)
+Source: https://adchanger.net/aydinlatma-metni/ (updated 2026-12-18)
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesine göre hazırlandı. AdChanger'ı kullandığınızda verilerinizi kimin, neden ve nasıl işlediğini, kimlere aktardığını ve haklarınızı anlatır.
 
@@ -1083,24 +1128,41 @@ Ayrıntıların tamamı İngilizce [Gizlilik Bildirimi](https://adchanger.net/pr
 
 ## 2. Hangi verileri işliyoruz
 
-- Hesap: e-posta adresiniz; Google ya da GitHub ile girerseniz adınız gibi temel profil bilgileri; 18 yaşında ya da daha büyük olduğunuzu onayladığınız bilgisi; katıldığınız tarih ve ülkeniz.
-- Giriş kayıtları: giriş sağlayıcımız Supabase, hesabınızı korumak için her girişin IP adresini ve tarayıcı ya da uygulama bilgisini kaydeder. Bunları reklam seçmek için kullanmayız.
-- Cihaz: her Mac için rastgele bir kimlik, uygulama ve macOS sürümü, Mac'in donanım kimliğinden tek yönlü üretilen bir özet.
-- Reklam dakikaları ve kullanım: hangi reklamın ne zaman gösterildiği, imlecin çubukta durması, durdurma, erteleme, “Not for me” gibi işlemler ve tıklamalar.
-- Sahte dakika kontrolü: her gece günün dakikalarına bakarız. Bir insandan çok otomatik bir programa benzeyen bir düzen ararız; örneğin günün her saatinde dakika olması ya da saatlerce imlecin çubuğa hiç gelmemesi ve hiç tıklanmaması. Böyle bir düzen bulunursa, ilk ödemeden önce AdChanger'dan birinin bakması için not düşülür. Not tek başına ödemenizi durdurmaz ya da azaltmaz. Notta yalnızca sayılar (dakika, saat ya da aynı Mac'i kaç hesabın kullandığı gibi; hangi hesaplar olduğu değil) tutulur ve 180 gün sonra silinir.
-- Satışlar: bir reklama tıkladıktan sonra o reklamverenin sitesindeki ziyaret ve satışlar (siteye gelmeniz, sayfada tıklamanız ya da bir alana yazmanız, sayfadan ayrılmanız, sepete ekleme, kayıt olma ya da deneme başlatma ve satın alma; kayıt ya da deneme yalnızca reklamverenin sayfası etiketten isterse, tıklama başına bir kez ve değer olmadan bildirilir; ne zaman olduğu ve ne kadar sürdüğü). Yazdığınız şeyin kendisi gönderilmez. Bunlar reklamverenin sitesindeki AdChanger etiketi ya da kendi sunucusu tarafından bize bildirilebilir. Etiketin isteğinde, her web isteğinde olduğu gibi, ziyaretçinin IP adresi ve tarayıcısı sunucularımıza (Supabase) görünür; etiket bunun dışında bir şey eklemez.
-- Kazanç ve ödeme: kazançlarınız, çekimleriniz ve Whop hesap kimliğiniz. Whop'a verdiğiniz banka ve kart bilgilerini görmeyiz; onları Whop tutar.
-- Reklamveren bilgileri: işletme adı, sitesi, fatura ülkesi, ekip üyeleri, kampanyalar, ödemelerin tutarı ve referansı. Kartla ödemede kart bilgisi Whop'a gider, bize hiç gelmez. Banka havalesinde havaleyi yapanın adı, bankası ve hesap bilgileri bankası aracılığıyla Payoneer'e gider ve biz de Payoneer'de görürüz; ödemeyi talebinize eşleştirmek için kullanırız. Veritabanımızda yalnızca Payoneer işlem numarası, gelen tutar ve ücret kalır.
+- Hesap: e-posta adresiniz; Google ya da GitHub ile girerseniz adınız gibi temel profil bilgileri; 18 yaşında ya da daha büyük olduğunuzu onayladığınız bilgisi; Kullanım Koşulları'nın ve Gizlilik Bildirimi'nin hangi sürümünü ne zaman kabul ettiğiniz; katıldığınız tarih ve ülkeniz.
+- Ülke kontrolü: uygulama, Mac'inizin saatinin hangi saat dilimine ayarlı olduğunu sunucumuza bildirir; biz de bunu bağlantınızın ülkesiyle karşılaştırırız. Uygulama ayrıca bağlantınızın bir VPN'den geçip geçmediğini söyler (yalnızca evet ya da hayır, hangisi olduğunu asla); biz de internet adresinizi VPN ve barındırma ağlarının herkese açık listeleriyle karşılaştırırız.
+- Ülkenizin bulunması: ülkeniz önce Mac'inizin kullandığı ağ bağlantısından bulunur; ağ hiçbir cevap vermezse Mac'inizin bölge ayarından. Bağlantı ülkesini gizliyorsa (Tor gibi) bu ayar kullanılmaz.
+- Giriş kayıtları: giriş sağlayıcımız Supabase, hesabınızı korumak için her girişin IP adresini ve tarayıcı ya da uygulama bilgisini kaydeder. Ayrıca uygulamanın gönderdiği her isteğin IP adresini içeren sıradan istek kayıtlarını güvenlik için kısa süre tutar. Bunları reklam seçmek için kullanmayız.
+- Cihaz: her Mac için rastgele bir kimlik, uygulama ve macOS sürümü, Mac'i eklediğiniz, son kullandığınız ve çıkardığınız tarih, Mac'in donanım kimliğinden tek yönlü üretilen bir özet.
+- Reklam dakikaları ve kullanım: hangi reklamın ne zaman gösterildiği, imlecin çubukta durması, reklam penceresini açmanız ve pencerenin iki tasarımından hangisinin açıldığı, durdurma, erteleme, “Not for me” gibi işlemler ve tıklamalar. Sunucumuz ayrıca her gün için, Mac'inizin kaç çeyrek saatte bizden reklam istediğini, bunların sonuncusunu ve bağlantınızın bize bir ülke bildirip bildirmediğini not eder. Bunu bir kampanyanın kaç kişiye ulaşabileceğini tahmin etmek için kullanırız.
+- Reklamın geri gelme süresi: sırası biten reklam bir süre dinlenir, sonra geri gelir. Cevaplarınız kullanılıyorsa, açtığınız ya da tıkladığınız reklam daha erken gelebilir. “Show me any ads” (herhangi bir reklam) dediyseniz, reklamı açmanız ya da tıklamanız bu süreyi değiştirmez. Herkes için geçerli olan şudur: bir saat gösterilen reklam en fazla 5 dakika daha geç gelebilir. Cevaplarınız kullanılıyorsa bu bir saat, reklamı açtığınızda ya da tıkladığınızda yeniden başlar. Bir reklamı bugün ve bu hafta kaç dakika gördüğünüz de sırasını etkiler.
+- Sahte dakika kontrolü: her gece günün dakikalarına bakarız. Bir insandan çok otomatik bir programa benzeyen bir düzen ararız; örneğin günün her saatinde dakika olması ya da saatlerce imlecin çubuğa hiç gelmemesi ve hiç tıklanmaması. Böyle bir düzen bulunursa, ilk ödemeden önce AdChanger'dan birinin bakması için not düşülür. Not tek başına ödemenizi durdurmaz ya da azaltmaz. Notta yalnızca sayılar (dakika, saat ya da aynı Mac'i kaç hesabın kullandığı gibi; hangi hesaplar olduğu değil) tutulur ve 180 gün sonra silinir. İkinci bir gece kontrolü ise ödemeyi kendiliğinden bekletebilir: bir hesapta bir günde bir insandan beklenenden çok daha fazla dakika ya da hiç ara vermeden saatlerce dakika varsa, kazancı AdChanger'dan biri bakana kadar bekler. Sorun bulunmazsa serbest bırakılır. Bu konuda bize her zaman yazabilirsiniz.
+- Satışlar: bir reklama tıkladıktan sonra o reklamverenin sitesindeki ziyaret ve satışlar (siteye gelmeniz, sayfada tıklamanız ya da bir alana yazmanız, sayfadan ayrılmanız, sepete ekleme, kayıt olma ya da deneme başlatma ve satın alma; kayıt ya da deneme yalnızca reklamverenin sayfası etiketten isterse, tıklama başına bir kez ve değer olmadan bildirilir; ne zaman olduğu ve ne kadar sürdüğü). Yazdığınız şeyin kendisi gönderilmez. Bunlar reklamverenin sitesindeki AdChanger etiketi ya da kendi sunucusu tarafından bize bildirilebilir. Etiketin isteğinde, her web isteğinde olduğu gibi, ziyaretçinin IP adresi ve tarayıcısı sunucularımıza (Supabase) görünür; etiket bunun dışında bir şey eklemez. Reklamveren, indirim kodunun bir haftada kaç siparişte kullanıldığını ve toplam tutarını elle de yazabilir; bunlar yalnızca toplamdır, kimin sipariş verdiğini içermez.
+- Satın aldıklarınıza göre reklam seçme: reklama tıkladıktan sonra yaptığınız ve reklamverenin sunucusunun bize bildirdiği satın alımları, size reklam seçmekte yalnızca ayrı bir soruya (“Use what you buy to choose better ads?”) evet derseniz kullanırız. Bir kampanyanın toplamları (ör. tıklamaları ve bunların ne kadarının satışa döndüğü) ise herkes için o çubuğun ne sıklıkta seçileceğini etkiler; bu toplamlarda kişi olarak siz yoksunuz.
+- Kazanç ve ödeme: kazançlarınız, çekimleriniz ve Whop hesap kimliğiniz. Ödeme hesabınızı açarken sunucumuz Whop'a e-posta adresinizi ve AdChanger hesap kimliğinizi gönderir. Whop'a verdiğiniz banka ve kart bilgilerini görmeyiz; onları Whop tutar.
+- Davet kodları: bir kod oluşturursanız kodu, ne zaman oluşturulduğunu ve hangi hesapların eklediğini, payınızı size ödeyebilmek için tutarız. Uygulamada yalnızca kodunuzu kaç kişinin kullandığını ve kodun toplam kazancını görürsünüz, kim olduklarını asla. Başkasının kodunu eklerseniz hangi kod olduğunu ve ne zaman eklediğinizi kaydederiz; kodun sahibi kim olduğunuzu öğrenmez.
+- Sunucuda öğrenme: cevaplarınız kullanılırken sunucumuz her gece, sizin ve her kampanya için, o kampanyanın çubuğunun size ne kadar uyabileceğini hesaplar. Son 28 günün şunlarını kullanır: tıkladığınız çubuklar, penceresini açtığınız çubuklar (tıklamadan daha az sayılır), imlecin bir çubukta en az 1,5 saniye durduğu 15 dakikalık dönemler ve “Not for me” dediğiniz çubuklar. Etkinliğiniz, aynı cevapları veren diğer insanların etkinliğiyle (sizi dışarıda bırakan bir grup olarak) karşılaştırılır. Satın aldıklarınız ancak ayrı soruya evet derseniz sayılır. Puanlar yalnızca size hangi çubukların gösterileceğini seçmekte kullanılır; reklamverenlere ya da AdChanger dışında kimseye gösterilmez.
+- Reklamveren bilgileri: işletme adı, sitesi, fatura ülkesi, ekip üyeleri, kampanyalar, ödemelerin tutarı ve referansı. Kartla ödemede kart bilgisi Whop'a gider, bize hiç gelmez. Banka havalesinde havaleyi yapanın adı, bankası ve hesap bilgileri bankası aracılığıyla Payoneer'e gider ve biz de Payoneer'de görürüz; ödemeyi talebinize eşleştirmek için kullanırız. Veritabanımızda yalnızca Payoneer işlem numarası, gelen tutar ve ücret kalır. Ödemeyi yapan kişi önce iade kurallarımızı kabul eder. Başlatılan her ödeme için kimin, hangi işletme için, hangi sürümü, ne zaman kabul ettiğini, nasıl ödediğini ve tutarı saklarız.
 - Cevaplarınız (isteğe bağlı): Mac'te ne yaptığınız, ilgi alanlarınız, satın alma planlarınız. Sabit seçenekler olarak saklanır. Kendi yazdığınız kelimeleri uygulama Mac'inizde tutar ve bize göndermez. Veritabanımızda bu kelimeler için uygulamanın kullanmadığı bir yer var; oraya bir şey yazılsaydı cevaplarınızla aynı süreyle ve hesabınızla birlikte silinir, veri indirmenize de girerdi.
 - Hata bildirimleri ve bize yazdığınız e-postalar.
+- Message us (bize yazın) mesajları: mesajınızı, seçtiyseniz konusunu, zamanını, ne zaman ilgilendiğimizi, cevaplarımızı ve onları ne zaman açtığınızı hesabınıza bağlı olarak saklarız. Çalışanlarımız bunları e-posta adresinizle ve varsa işletmenizin adıyla görür. Veri indirmenizde yer alırlar. Her mesajı yazıldıktan 12 ay sonra, hesabınızı silerseniz hepsini hemen sileriz.
 - Çökme ve donma bildirimleri: uygulama çöker ya da donarsa, Apple'ın MetricKit özetinden hangi parçanın çöktüğü, uygulama ve macOS sürümü, Mac'inizin Apple silikon ya da Intel olduğu bize gider. Hesap, Mac kimliği ya da yazdığınız bir şey yoktur. 12 ay saklanır; Ayarlar'da “Send crash reports” ile kapatabilirsiniz. Supabase, her web isteği gibi bu isteğin de IP adresini güvenlik için kısa süre kaydeder; bildirimin kendisinde IP adresi yoktur.
 - Güncelleme denetimi: uygulama günde bir kez adchanger.net'ten (GitHub Pages) küçük, herkese açık bir dosya ister (Sparkle güncelleme aracı). İstek uygulamanın adını ve sürümünü taşır, başka bir şey eklemez; GitHub, her sayfada olduğu gibi IP adresinizi görür.
 - Pano: indirim kodlu bir çubuğu açtığınızda uygulama o kodu panonuza kopyalar; panonuzun içeriğini hiç okumaz.
-- Çubukla ilgili sinyaller: her ücretli dakika ve tıklamayla Mac'iniz günün bölümünü (sabah, öğleden sonra, akşam, gece) ve son uygulama değişiminden bu yana kabaca ne kadar geçtiğini gönderir. Her ücretli dakikayla ayrıca imlecin çubukta 1,5 saniye ya da daha uzun durup durmadığını ve çubuğun menüsünü açıp açmadığınızı gönderir. Ayrıca her ücretli dakikayla, dakikanın bir anında son 60 saniyede klavye ya da imleç kullanıp kullanmadığınızı ve çubuğun dakikanın 30 saniyesi ya da daha fazlasında ekranda olup olmadığını (bugün bu her ücretli dakikada evettir, çünkü ücretli dakika yalnızca çubuk ekrandayken sayılır; bu yüzden aşağıdaki “muhtemelen gördü” bilgisi klavye ya da imleç kullanımınıza dayanır); her tıklamayla da çubuk belirdikten 1 saniyeden kısa sürede tıklayıp tıklamadığınızı gönderebilir. Yazdığınız şeyi ya da imlecin yerini asla göndermez. Çubuğun penceresini açtığınızda, imlecin o pencerede nerede durduğuna dair (reklam, Ziyaret düğmesi, diğer düğmeler, kazanç satırı, ipucu satırı ya da bunların dışı; aşağıdaki “Reklam penceresinde imleç” maddesi) yarım saniyelik adımlarla tek bir özet gönderebilir. “Match the bar to what I'm doing” açıksa yaptığınız işin genel türünü de gönderir (ör. “kodlama”, “tasarım”; kısa, sabit bir listeden); kapalıysa tür ve son uygulama değişiminden geçen süre “none” olarak gider. Uygulama, işin türünü, durmaları ve menü açmayı, son dakikada klavye ya da imleç kullanımını, çubuğun ekranda olup olmadığını, hızlı tıklamaları ve çubuğun penceresindeki imleç bölgelerini anlatan kısa bir bildirimi her hesaba önce bir kez gösterir; siz görene kadar türü ve son uygulama değişiminden geçen süreyi “none” olarak gönderir, durmaları, menü açmayı ve yukarıdaki bilgileri hiç göndermez. Bildirimin hangi sürümünü ne zaman gördüğünüzü ve eşleştirmeyi açık bırakıp bırakmadığınızı sunucumuz kaydeder. Uygulamanın adı, kimliği ve pencere başlığı Mac'inizden asla çıkmaz. Bu değerler hesabınıza bağlı 14 gün saklanır, sonra silinir; veri indirmenizde de yer alır. Reklamverenler bunları kişi kişi görmez, yalnızca en az 5 kişilik grupların toplamlarını görür. Bu toplamları oluşturmak için, her kampanya ve gün için kısa bir özeti hesabınıza bağlı olarak 35 gün saklarız: hangi gruplara dahil olduğunuz (ülke, şehir, günün bölümü, işin türü, son uygulama değişiminden geçen süre ve çubuğun sürümü), size ücretli bir dakika gösterilip gösterilmediği; çubukta durup durmadığınız, penceresini açıp açmadığınız, açıp tıklamadan kapatıp kapatmadığınız ve reklamı muhtemelen görüp görmediğiniz (reklam görünürken son dakikada klavye ya da imleç kullandıysanız) için evet ya da hayır; çubuğa tıklayıp tıklamadığınız ve bir tıklamadan sonra hangi adımların geldiği (ör. hızlı tıklama, reklamverenin sitesine gelme ya da kayıt olma). Veri indirmenizde yer alır. 35 gün sonra kişisiz yalnızca sayılar kalır. Reklamverenler bunları yalnızca toplam olarak görür; küçük grupları (5 kişiden az) gizleriz. Bu değerleri ayrıca, yalnızca en az 5 kişilik grupların toplamları olarak ve size bağlanmadan, çubukların nasıl seçildiğini deneyen sanal kullanıcılar oluşturmak için kullanırız.
-- Reklam penceresinde imleç: çubuğu seçince açılan reklam penceresinde, her açılış için imlecin o pencerenin hangi kaba bölgesinde olduğu not edilir: reklam, Ziyaret düğmesi, diğer düğmeler, kazanç satırı, ipucu satırı ya da bunların dışı. Bölgelerin sırası, her birinde geçen süre (yarım saniyeye yuvarlanmış), Ziyaret düğmesine gelip gelmediğiniz, tıklayıp tıklamadığınız ve pencerenin nasıl kapandığı gönderilir. Reklamın kendisi reklamverenin bağlantısını açıyorsa, imlecin reklam üzerinde olması Ziyaret düğmesinde sayılır. Konum ya da koordinat gönderilmez, yalnızca bu bölgeler; imlecin çubuğun kendisi üzerinde nerede olduğu not edilmez. Uygulama yalnızca reklam penceresi açıkken bakar; siz uygulamadaki bildirimi görene kadar bunların hiçbirini göndermez; Mac'inizin başka yerlerinde ya da başka uygulamalarda imlecinizi izlemez. Bu değerler hesabınıza bağlı 14 gün saklanır, sonra silinir; veri indirmenizde de yer alır. Reklamverenler bunları kişi kişi görmez; yalnızca pencereyi kaç kişinin açtığı, Ziyaret düğmesine gelip tıklamayanların sayısı ve en uzun bakılan bölge gibi toplamları, yalnızca en az 5 kişilik gruplar için görür.
+- Öndeki uygulamaya göre reklam seçme: cevaplarınız kullanılırken ve “Match the bar to what I’m doing” açıkken, Mac’iniz o an önde olan uygulamaya bakar ve ona uyan reklamı öne alır. Bu seçim Mac’inizde yapılır. Uygulamanın adı, kimliği, pencere başlığı, ekranda gösterdiği şey ve yaptığınız işin türü bize gönderilmez. Uygulamanın 17 Aralık 2026’dan önceki sürümleri işin türünü hâlâ gönderir; sunucumuz bunu kullanmaz ve saklamaz.
+- Gösterilen reklam ipucu verebilir: Mac’inizin hangi reklamı ne zaman istediğini ve gösterdiğini biliriz. Yaptığınız işe uyan reklamın seçilme ihtimali daha yüksektir. Başka bir uygulamaya geçmenizden kısa süre sonra Mac’iniz yeni bir reklam da isteyebilir. Bu yüzden gösterilen reklam ve zamanı, o sırada ne yaptığınız hakkında ipucu verebilir. Bunu ne yaptığınızı çıkarmak için kullanmayız. Hassas konulardaki reklamlar hiçbir zaman bu yolla seçilmez.
+- Mac’iniz reklam isterken reklamın size ne kadar uyduğunu (bir puan) ve bazılarında reklamın ikinci tercih olduğunu belirten bir işaret de gönderir. İkisi de o sırada ne yaptığınızı hesaba katmaz. Ancak Mac’iniz ikinci tercih işaretli bir reklamı ilk sırada isterse, bu, reklamın yaptığınız işe uyduğu hakkında ipucu verebilir. Sunucumuz bu işareti, reklamın gösterilip gösterilemeyeceğini denetlemek için kullanır. Puanı ve işareti, reklamın size neden seçildiğinin kaydında 6 ay tutarız; ne yaptığınızı çıkarmak için kullanmayız.
+- Her çubuk gösterildikten sonra Mac’iniz ayrıca şunları gönderir: o çubuğun, ne yaptığınız hesaba katılmadan hazırlanan bir listede kaçıncı sırada durduğu, listede kaç çubuk olduğu, günün bölümü ve en son uygulama değiştirmenizin üzerinden kabaca ne kadar geçtiği. Bu sıra, yaptığınız işin bir çubuğu öne çıkarmış olabileceği konusunda ipucu verebilir; ama o işin ne olduğunu asla söylemez. Mac’iniz bunu yalnızca kısa bildirimde seçiminizi yaptıktan sonra ve yalnızca eşleştirme açıkken gönderir. Kaydı 6 ay tutarız, yalnızca çubukların sıralamasını iyileştirmek için kullanırız, asla satmaz ve başka şirketlere vermeyiz; hesabınızı kapattığınızda sileriz. Bunu bizim için yalnızca veritabanı barındırıcımız Supabase saklar.
+- Yaklaşık on kişiden biri için Mac’iniz çubukları cevaplarınızı ve o an ne yaptığınızı kullanmayan bir sırayla koyar; böylece bunları kullanmanın işe yarayıp yaramadığını denetleyebiliriz. Çubuklar ve ödeme aynıdır.
+- Bu eşleştirme Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de ya da uygulama ülkenizi anlayamadığında, siz evet diyene kadar çalışmaz; uygulama bunu ayrı bir soruyla sorar (“Match ads to what you’re doing?”). Türkiye dahil diğer ülkelerde açık gelir. Her yerde Ayarlar’dan değiştirebilirsiniz; çubuğunuz iki durumda da çalışır ve aynı parayı kazandırır. Uygulama nerede olduğunuzu anlamak için Mac’inizin bölge ayarına, saat dilimine ve sunucumuzun size en son hangi ülke için reklam verdiğine bakar.
+- Çubukla ilgili sinyaller: Mac’iniz her ücretli dakika ve tıklamayla günün bölümünü (sabah, öğleden sonra, akşam, gece) ve küçük bir denemenin hangi yarısında olduğunu (çubukta ışık parlaması var ya da yok) gönderir. Eşleştirme açıksa son uygulama değişiminden bu yana kabaca ne kadar geçtiğini de gönderir (2 dakikadan az, 2-5, 5’ten çok; hangi uygulama olduğunu asla); kapalıysa bu “none” olarak gider. Eşleştirme açıkken bazı reklam istekleri, son 2 dakikada uygulama değiştirip değiştirmediğinizi de söyler (evet ya da hayır). Her ücretli dakikayla ayrıca şunları gönderir: imlecin çubukta 1,5 saniye ya da daha uzun durup durmadığı, çubuğun menüsünü açıp açmadığınız, son 60 saniyede klavye ya da imleç kullanıp kullanmadığınız ve çubuğun dakikanın 30 saniyesi ya da daha fazlasında ekranda olup olmadığı. Sonuncusu bugün her ücretli dakikada evettir, çünkü ücretli dakika yalnızca çubuk ekrandayken sayılır. Her tıklamayla, çubuk belirdikten sonra 1 saniye geçmeden tıklayıp tıklamadığınızı gönderir. Yazdığınız şeyi ya da imlecin yerini asla göndermez. Çubuğun penceresini açtığınızda, imlecin o pencerede nerede durduğuna dair yarım saniyelik adımlarla tek bir özet gönderir (aşağıdaki “Reklam penceresinde imleç” maddesi).
+- Bu sinyallerden önceki bildirim: uygulama bunları anlatan kısa bir bildirimi her hesaba bir kez gösterir. Siz seçiminizi yapana kadar (“OK” ya da eşleştirme açıksa “Turn off matching”) son uygulama değişiminden geçen süre “none” olarak gider; durmalar, menü açma, klavye ya da imleç kullanımı, çubuğun ekranda olup olmadığı, hızlı tıklama ve pencere özeti hiç gönderilmez. Çubuk yine seçilir, gösterilir ve aynı parayı kazandırır. Günün bölümü, denemenin yarısı, çubuktaki her durma ve pencerenin her açılışı (“Reklam dakikaları ve kullanım” maddesi) her durumda gönderilir. Bildirimin hangi sürümünü ne zaman gördüğünüzü ve eşleştirmeyi açık bırakıp bırakmadığınızı sunucumuz kaydeder.
+- Sinyallerin saklanması: bu değerler hesabınıza bağlı 14 gün saklanır, sonra silinir; veri indirmenizde yer alır. Reklamverenler bunları kişi kişi görmez, yalnızca en az 5 kişilik grupların toplamlarını görür. Bu toplamları oluşturmak için her kampanya ve gün için kısa bir özeti hesabınıza bağlı olarak 35 gün saklarız. Özette şunlar vardır: hangi gruplara dahil olduğunuz (ülke, şehir, günün bölümü, son uygulama değişiminden geçen süre ve çubuğun sürümü); size ücretli bir dakika gösterilip gösterilmediği; çubukta durup durmadığınız, penceresini açıp açmadığınız, açıp tıklamadan kapatıp kapatmadığınız ve reklamı muhtemelen görüp görmediğiniz (reklam görünürken son dakikada klavye ya da imleç kullandıysanız) için evet ya da hayır; çubuğa tıklayıp tıklamadığınız ve tıklamadan sonra gelen adımlar (ör. hızlı tıklama, reklamverenin sitesine gelme ya da kayıt olma). Özet veri indirmenizde yer alır. 35 gün sonra kişisiz yalnızca sayılar kalır. 5 kişiden küçük grupları gizleriz. Bu değerleri ayrıca, yalnızca en az 5 kişilik grupların toplamları olarak ve size bağlanmadan, çubukların nasıl seçildiğini deneyen sanal kullanıcılar oluşturmak için kullanırız.
+- Yalnızca Mac’inizde kalanlar: eşleştirme açıkken Mac’iniz, tanıdığı uygulamalarda genelde ne kadar kaldığınızı hatırlar; böylece çubuğu daha uygun bir anda değiştirir. Bu bilgi Mac’inizden çıkmaz, her 30 günde yarı ağırlıkla sayılır ve cevaplarınızı ya da hesabınızı sildiğinizde silinir.
+- Reklam penceresinde imleç: çubuğu seçince açılan reklam penceresinde, her açılış için imlecin o pencerenin hangi kaba bölgesinde olduğu not edilir: reklam, Ziyaret düğmesi, diğer düğmeler, kazanç satırı, ipucu satırı ya da bunların dışı. Bölgelerin sırası, her birinde geçen süre (yarım saniyeye yuvarlanmış), Ziyaret düğmesine gelip gelmediğiniz, tıklayıp tıklamadığınız ve pencerenin nasıl kapandığı gönderilir. Reklamın kendisi reklamverenin bağlantısını açıyorsa, imlecin reklam üzerinde olması Ziyaret düğmesinde sayılır. Konum ya da koordinat gönderilmez, yalnızca bu bölgeler; imlecin çubuğun kendisi üzerinde nerede olduğu not edilmez. Uygulama yalnızca reklam penceresi açıkken bakar; siz uygulamadaki bildirimde seçiminizi yapana kadar bunların hiçbirini göndermez; Mac'inizin başka yerlerinde ya da başka uygulamalarda imlecinizi izlemez. Bu değerler hesabınıza bağlı 14 gün saklanır, sonra silinir; veri indirmenizde de yer alır. Reklamverenler bunları kişi kişi görmez; yalnızca pencereyi kaç kişinin açtığı, Ziyaret düğmesine gelip tıklamayanların sayısı ve en uzun bakılan bölge gibi toplamları, yalnızca en az 5 kişilik gruplar için görür.
+- Tıklama: bir reklamverenin sitesine geçtiğinizde Mac'iniz tıklamaya rastgele bir kimlik verir, siteyi hemen açar ve tıklamayı (hangi reklam, ne zaman) bize gönderir. Bize ulaşamazsa tıklamayı Mac'inizde tutar ve en fazla 7 gün boyunca yeniden dener. Bağlantı, bu kimlikten üretilen ikinci bir kimlik taşır (mac=); satış çubukla böyle eşleştirilir.
 - Tıklama bağlantısı: kampanya sürdüğü sürece reklamın bağlantısına üç standart takip etiketi eklenir (utm_source=adchanger, utm_medium=menubar ve kampanyanın kısa kodu olan utm_campaign); reklamverenin kendi analizi ziyaretin çubuktan geldiğini görsün diye. Etiketler sizinle ilgili bir şey taşımaz; reklamverenin bağlantısında zaten bir utm_ etiketi varsa ona dokunulmaz.
+- Reklamverenin bağlandığı ülke: reklamveren işletmesini kurarken, fatura ülkesini yazarken ya da incelemeye kampanya gönderirken hangi ülkeden bağlandığını ve bunun bir VPN ya da barındırma ağı üzerinden olup olmadığını da not ederiz. Bu, kampanyayı inceleyen kişi için bir nottur; tek başına hiçbir şeyi reddetmez. Her birinin yalnızca sonuncusu, internet adresi olmadan, işletmenin kaydını tuttuğumuz sürece saklanır. Amaç sahteciliği önlemektir; hukuki sebep meşru menfaatimizdir (m.5/2-f).
 - Başlangıç paketi (reklamveren): bir reklamveren bizim verdiğimiz bir başlangıç kodunu kullandığında, her kod bir kez çalışsın ve her işletme bir paket alsın diye hangi işletmenin hangi kodu kullandığı ve paketin hangi ödemeyle geldiği not edilir. Kodun yalnızca tek yönlü özetini, son dört karakterini ve kimin için verdiğimize dair kendi kısa notumuzu saklarız.
-- Ölçüm grubu: seçimlerin beşte birinde çubuk, o an kullandığınız uygulamaya uydurulmaz; böylece uydurmanın işe yarayıp yaramadığını ölçeriz. Sunucumuza yalnızca bu seçimin uydurulup uydurulmadığı gider.
 
 Ekranınızı, yazdıklarınızı, mikrofonunuzu, kameranızı, uygulamalarınızın içini ve tarama geçmişinizi hiç görmeyiz. Sağlık, din, siyasi görüş gibi özel nitelikli kişisel verileri sormayız.
 
@@ -1108,18 +1170,18 @@ Ekranınızı, yazdıklarınızı, mikrofonunuzu, kameranızı, uygulamalarını
 
 - Hesabınızı açmak, reklam dakikalarını saymak ve kazancınızı ödemek için: sözleşmenin kurulması ve ifası (KVKK m.5/2-c).
 - Mali ve vergi kayıtlarını saklamak için: hukuki yükümlülüğümüz (m.5/2-ç).
-- Sahteciliği önlemek, hataları gidermek, reklam sonuçlarını ölçmek ve çubuğu o an kullandığınız uygulamaya uydurmak için: meşru menfaatimiz (m.5/2-f). Uygulamaya uydurmayı Ayarlar'dan kapatabilirsiniz.
-- Cevaplarınızı ve reklamlara nasıl tepki verdiğinizi (tıklamalar ve bağlı satın alımlar, bir çubuğun ne kadar gösterildiği ya da geçildiği, “Not for me”, imlecin çubukta durması ve reklam penceresini açmanız) reklam seçmekte kullanmak ve sunucumuzun bunlardan öğrenmesi için: açık rızanız (m.5/1).
+- Sahteciliği önlemek, reklamı reklamverenin seçtiği ülkede göstermek, hataları gidermek, reklam sonuçlarını ölçmek ve çubuğu o an kullandığınız uygulamaya uydurmak için: meşru menfaatimiz (m.5/2-f). Uygulamaya uydurmayı Ayarlar'dan kapatabilirsiniz. Uygulama bunu size önceden soruyorsa (ör. bölge ayarınız bir Avrupa ülkesiyse) hukuki sebep açık rızanızdır (m.5/1).
+- Cevaplarınızı ve reklamlara nasıl tepki verdiğinizi (tıklamalar, bir çubuğun ne kadar gösterildiği ya da geçildiği, “Not for me”, imlecin çubukta durması ve reklam penceresini açmanız) reklam seçmekte kullanmak ve sunucumuzun bunlardan öğrenmesi için: açık rızanız (m.5/1). Tıklamadan sonra satın aldıklarınızı reklam seçmekte kullanmak için: ayrı bir soruyla aldığımız açık rızanız (m.5/1).
 
-Açık rızanızı bu metinden ayrı olarak, uygulamadaki “What do you mostly do on your Mac?” sorusuyla verirsiniz. Sizin yerinize hiçbir şey seçilmez: bir yanıt seçip altındaki “Use my answers and start” (uygulama daha sonra yeniden sorarsa “Use my answers”) düğmesine basmanız rızanızdır; “Skip, show me any ads” ile rıza vermeden geçebilirsiniz. Ayarlar'daki “Use my answers to pick my ads” anahtarı da aynı seçimdir. Verdiğiniz evet ya da hayır, tarihi ve bu metnin sürümüyle sunucumuzda kaydedilir. Rızanızı Ayarlar'dan istediğiniz an geri alabilirsiniz.
+Açık rızanızı bu metinden ayrı olarak, uygulamadaki “What do you mostly do on your Mac?” sorusuyla verirsiniz. Sizin yerinize hiçbir şey seçilmez. En az bir yanıt seçip “Show me ads that fit” (bana uyan reklamları göster) düğmesine basmanız rızanızdır. “Show me any ads” (herhangi bir reklam göster) düğmesi hayır demektir. İki düğme aynı görünür ve devam etmek için birine basarsınız. Hayır derseniz uygulama bir daha sormaz. Ayarlar'daki “Use my answers to pick my ads” anahtarı da aynı seçimdir. Satın aldıklarınız için soru ayrıdır: uygulama onu yalnızca cevaplarınız kullanılırken ve bir reklama tıkladıktan sonra sorar; Ayarlar'daki anahtarı “Use what I buy to choose my ads”tir. Verdiğiniz her evet ya da hayır, tarihi ve sorunun sürümüyle sunucumuzda kaydedilir. Rızanızı Ayarlar'dan istediğiniz an geri alabilirsiniz.
 
-Rıza vermeseniz de ücretli reklam görür ve para kazanırsınız. Tek fark: reklamlar cevaplarınıza göre seçilmez. Bir istisna var: “asla” dediğiniz konular, rıza kapalıyken de kullanılır; amaç yalnızca o konulardaki reklamları sizden uzak tutmaktır.
+Rıza vermeseniz de ücretli reklam görür ve dakika başına aynı parayı kazanırsınız. Fark şudur: reklamlar cevaplarınıza, tepkilerinize ya da satın aldıklarınıza göre seçilmez. “Not for me” dediğiniz reklam yine sizden uzak tutulur. Bir istisna var: “asla” dediğiniz konular, rıza kapalıyken de kullanılır; amaç yalnızca o konulardaki reklamları sizden uzak tutmaktır.
 
 ## 4. Kimlere aktarıyoruz
 
 - Supabase: veritabanı, giriş ve dosya saklama. Veritabanı Londra'da (Birleşik Krallık). Şirketin merkezi Singapur'da; destek ekibi ABD'den erişebilir.
 - Resend (ABD): bekleme listesine katıldığınızda size onay e-postasını, bize de bildirim e-postasını gönderir (adres, seçtiğiniz kapı ve zaman).
-- Whop (ABD): reklamveren kart ödemeleri, kazanç ödemeleri ve ödeme öncesi kimlik doğrulaması.
+- Whop (ABD): reklamveren kart ödemeleri, kazanç ödemeleri ve ödeme öncesi kimlik doğrulaması. Ödeme hesabınızı açmak için ona e-posta adresinizi ve AdChanger hesap kimliğinizi göndeririz.
 - Payoneer (ABD; başka ülkelerde de işlem yapar): reklamverenlerin banka havalelerini alır. Reklamverenin bankası havaleyi yapanın adını, bankasını ve hesap bilgilerini Payoneer'e iletir; biz de Payoneer'de görürüz. Payoneer elindeki veriyi kendi başına yönetir; kendi gizlilik politikası geçerlidir.
 - Google ve GitHub (ABD): yalnızca bunlarla giriş yaparsanız. Ayrıca e-postamız Google Workspace'te, web sitemiz GitHub Pages'te durur.
 - Reklamverenler: yalnızca toplamları görür. 5 kişiden küçük gruplar birleştirilir. Adınızı, e-postanızı, Mac'inizi ve cevaplarınızı asla görmezler.
@@ -1140,22 +1202,29 @@ Amaç: adresinizi onaylamanız için bir bağlantı göndermek, sonra indirme ha
 
 ## 6. Verileri nasıl topluyoruz
 
-Verileri elektronik ortamda, otomatik yollarla topluyoruz: Mac uygulamasından, giriş sağlayıcınızdan (e-posta bağlantısı, Google ya da GitHub), tıkladığınız reklamın sitesindeki AdChanger etiketinden ya da reklamverenin sunucusundan, Whop'tan, Payoneer'den, bekleme listesi formundan ve bize yazdığınız e-postalardan.
+Verileri elektronik ortamda, otomatik yollarla topluyoruz: Mac uygulamasından, giriş sağlayıcınızdan (bağlantı ve 6 haneli kod içeren bir e-posta, Google ya da GitHub), tıkladığınız reklamın sitesindeki AdChanger etiketinden ya da reklamverenin sunucusundan, Whop'tan, Payoneer'den, bekleme listesi formundan, uygulamadaki Message us sayfasından ve bize yazdığınız e-postalardan.
 
 ## 7. Ne kadar saklıyoruz
 
 - Cevaplarınız: siz değiştirene, silene ya da hesabınızı kapatana kadar. Satın alma planları 120 gün sonra silinir. Cevaplarınızın kullanılmasına hayır derseniz, 12 ay sonra cevaplarınızı (varsa yazdığınız kelimeleri de) sileriz.
 - Reklam dakikaları: 14 gün ayrıntılı. Sonra her gün tek bir kayda dönüşür; bu kayıt ödenen ve alınan her kuruşu kanıtlar. 13 ay sonra hangi Mac, hangi şehir ve imleç bilgisi de silinir.
-- Ödeme, kazanç, çekim ve takas kayıtları: ait oldukları yılın sonundan itibaren 10 yıl. Muhasebe ve vergi için kanun bunu ister.
+- Ödeme, kazanç, çekim ve takas kayıtları: ait oldukları yılın sonundan itibaren 10 yıl. Muhasebe ve vergi için kanun bunu ister. Bir ödemeden önce iade kurallarının kabul edildiğine dair kayıt da, ödeme tamamlanmasa bile, bunlarla birlikte aynı süre saklanır.
 - Tıklamalar ve AdChanger etiketinin bildirdikleri: 13 ay, sonra silinir. Bildirilen satışlarda 13 ay sonra tıklama, indirim kodu ve sipariş bağlantısı silinir; yalnızca tutar, kampanya ve tarih kalır.
-- Uygulama olayları (durdurma, imleç, “Not for me” gibi): 90 gün sonra sizinle ve Mac'inizle bağı kesilir, 13 ay sonra silinir. Bir reklamın size neden seçildiğinin kaydı: 6 ay.
-- İşin türü, 1,5 saniyelik durmalar, menü açma, günün bölümü, son uygulama değişiminden geçen süre, son dakikada klavye ya da imleç kullanımı, çubuğun ekranda olup olmadığı, hızlı tıklamalar ve reklam penceresindeki imleç bölgeleri: 14 gün. Reklamverenlere toplam çıkarmak için tutulan kampanya özeti (dahil olduğunuz gruplar: ülke, şehir, günün bölümü, işin türü, son uygulama değişiminden geçen süre gibi; durma, menü açma, tıklamadan kapatma, muhtemelen görme ve ücretli dakika gösterilmesi için evet ya da hayır; tıklayıp tıklamadığınız ve tıklamadan sonraki adımlar): 35 gün, sonra kişisiz yalnızca sayılar kalır. İmlecin çubukta her durması: 30 gün; sonra hesap başına yalnızca günlük sayı kalır, o da 90 gün sonra silinir.
+- Uygulama olayları (durdurma, imleç, “Not for me” gibi): 90 gün sonra sizinle ve Mac'inizle bağı kesilir, 13 ay sonra silinir. Bir reklamın size neden seçildiğinin kaydı ve her gösterilen çubuğun, yaptığınız iş hesaba katılmadan hazırlanan listedeki sırası: 6 ay; bu kayıt, reklamın bir uygulama değişiminden sonraki 2 dakikada gösterildiğini de söyleyebilir.
+- 1,5 saniyelik durmalar, menü açma, günün bölümü, son uygulama değişiminden geçen süre, parlama denemesinin yarısı, son dakikada klavye ya da imleç kullanımı, çubuğun ekranda olup olmadığı, hızlı tıklamalar ve reklam penceresindeki imleç bölgeleri: 14 gün. Reklamverenlere toplam çıkarmak için tutulan kampanya özeti (dahil olduğunuz gruplar: ülke, şehir, günün bölümü, son uygulama değişiminden geçen süre gibi; durma, menü açma, tıklamadan kapatma, muhtemelen görme ve ücretli dakika gösterilmesi için evet ya da hayır; tıklayıp tıklamadığınız ve tıklamadan sonraki adımlar): 35 gün, sonra kişisiz yalnızca sayılar kalır. İmlecin çubukta her durması: 30 gün; sonra hesap başına yalnızca günlük sayı kalır, o da 90 gün sonra silinir.
+- Sunucunun öğrendikleri: her gece son 28 günden yeniden kurulur, önceki gecenin puanlarının yerini alır; cevaplarınızı kapatırsanız, satın aldıklarınızın kullanılmasına hayır derseniz ya da hesabınızı kapatırsanız hemen silinir.
+- Mac'inizin her gün ne kadar süre reklam istediğinin notu: 35 gün.
 - Sahte dakika kontrolünün notları: 180 gün.
 - Mac'inizin özeti: son Mac'inizi kaldırdıktan ya da hesabı kapattıktan 12 ay sonra silinir.
-- Hata bildirimleri: sorun kapandıktan 12 ay sonra; hesabı silerseniz hemen.
-- Giriş kayıtları: 90 gün. Çalıştığınız reklamveren için bir yapay zekâ asistanının erişim anahtarıyla yaptıklarının kaydı (hangi araç, ne zaman, yapıldı mı, kimin adına): 90 gün; hesabınızı kapatınca adınız bu kayıttan çıkarılır.
-- Rıza kayıtlarınız ve gördüğünüz uygulama içi bildirimlerin kayıtları: hesabınız açık kaldıkça ve kapattıktan sonra 3 yıl. Neye ne zaman izin verdiğinizi gösterebilmek için.
-- Hesabınızı silerseniz: cevaplarınız, varsa yazdığınız kelimeler, bunlardan çıkarılanlar, hata bildirimleriniz ve giriş profiliniz (Google'dan gelen ad ve resim gibi) silinir; Mac'leriniz çıkarılır; adınız ve şehriniz silinir. Hesabınız hiç para kazanmadı ya da harcamadıysa hesabın kendisi ve e-posta adresiniz de silinir. Para kaydı varsa e-postanız yalnızca o kayıtlarla 10 yıl saklanır ve başka hiçbir şey için kullanılmaz.
+- Hata bildirimleri: sorun kapandıktan 12 ay sonra; hesabı silerseniz hemen. Message us mesajları ve cevaplarımız: her biri yazıldıktan 12 ay sonra; hesabı silerseniz hemen.
+- Ülke kontrolü saat dilimini, VPN cevabını ve internet adresinizi saklamaz. Doğrulanan ülkenizi, ne zaman değiştiğini ve en son hangi gün doğrulandığını hesabınız açık kaldıkça, kontrollerin uyuştuğu günleri 14 gün, her günün sonucunu 45 gün saklar.
+- Giriş kayıtları: 90 gün. Çalıştığınız reklamveren için bir yapay zekâ asistanının erişim anahtarıyla ya da izin verdiğiniz bağlantıyla yaptıklarının (hangi araç, ne zaman, yapıldı mı, kimin adına), size sorduklarının ve yanıtınızın kaydı: 90 gün. Hesabınızı kapatınca asistanlarınız hemen durur ve adınız bu kayıttan çıkarılır. Harcamaya verdiğiniz onay kampanyayla birlikte saklanır; hesabınızı kapatınca adınız ondan da çıkarılır.
+- Kabul ettiğiniz Kullanım Koşulları'nın ve rızalarınızın (cevaplarınız, eşleştirme ve satın aldıklarınız için evet ya da hayır) kayıtları ile gördüğünüz uygulama içi bildirimlerin kayıtları: hesabınız açık kaldıkça ve kapattıktan sonra 3 yıl. Neye ne zaman izin verdiğinizi gösterebilmek için.
+- Hesabınızı silerseniz: cevaplarınız, varsa yazdığınız kelimeler, bunlardan çıkarılanlar, hata bildirimleriniz, Message us mesajlarınız ve cevaplarımız ile giriş profiliniz (Google'dan gelen ad ve resim gibi) silinir; Mac'leriniz çıkarılır; adınız ve şehriniz silinir. Mac'lerinizin uygulama ve macOS sürümü de silinir.
+- Siz ya da buradaki işletmeniz hiç para kazanmadı ya da harcamadıysa, hesabınızı silince e-posta adresiniz, ülkeniz ve yaş onayınız da silinir. Hesaba bağlı başka kayıt yoksa hesabın kendisi de silinir. Size bir çubuk ayrıldıysa, bir çubuğa tıkladıysanız, davet kodu ya da işletme oluşturduysanız ya da bir ödeme başlattıysanız, yalnızca rastgele numaralar (hesabın ve Mac'lerinizin) ile tarihler (katılma, ayrılma, her Mac'in eklenmesi, son kullanımı ve çıkarılması), bağladıysanız ödeme hesabınızın da kimliğini içeren kapalı bir hesap kalır; çünkü o kayıtlar (hangi çubuk, ne zaman, hangi ülke; şehir 13 ay sonra silinir) ona bağlıdır.
+- Para kaydı varsa, bir havale yoldaysa ya da siz veya işletmeniz silmeden önceki 7 gün içinde bir kart ödemesi başlattıysanız şunlar o kayıtlarla 10 yıl saklanır ve başka hiçbir şey için kullanılmaz. Para çekme henüz açık değil, bu yüzden hesabınızı silmeden önce bakiye çekilemez. Hesabı sildiğinizde elinizde bulunan bakiye kayıtlarımızda kalır ve bundan sonra uygulamadan çekilemez. Saklananlar: e-posta adresiniz, ülkeniz, yaş onayınız, katıldığınız ve ayrıldığınız tarih, ödeme hesabınızın kimliği, her Mac'in rastgele kimliği ve onu eklediğiniz, son kullandığınız ve çıkardığınız tarih.
+- Üyesi olduğunuz işletmede açık hesabı olan başka kimse kalmıyorsa, işletme hiç para harcamadıysa ve yolda bir ödemesi yoksa, işletmenin adını, web sitesini, kampanyalarının adlarını ve taslaklarını da sileriz. İşletmenin rastgele numarası, ülkesi ve tarihleri kalır. İncelememiz için gönderdikleriniz de (çubuk görseli ve bağlantısı gibi) kalır, çünkü bu kayıtlar değiştirilmez. İşletmede başkaları varsa ya da işletme para harcadıysa bilgileri kalır.
+- Bir hesap silinince kaydımıza tek satır yazarız: hesabın rastgele numarası, ne zaman silindiği, sizin mi bizim mi sildiğimiz ve para kaydı için tutulup tutulmadığı. Ad ya da e-posta içermez; silmenin yapıldığını göstermek için bitiş tarihi olmadan saklarız.
 
 ## 8. Haklarınız (KVKK m.11)
 
@@ -1181,7 +1250,7 @@ Yanıtımızdan memnun kalmazsanız Kişisel Verileri Koruma Kurulu'na (kvkk.gov
 
 # Terms of Use
 
-Source: https://adchanger.net/terms/ (updated 2026-11-12)
+Source: https://adchanger.net/terms/ (updated 2026-12-18)
 
 These Terms of Use set out the conditions on which Earners and Advertisers may use AdChanger and MacAd.
 
@@ -1200,7 +1269,7 @@ In these Terms, the following words have the meanings given below:
 - “Account” means the account you hold with AdChanger, through which you use the app as an Earner, an Advertiser or both.
 - “Advertiser” means a business that runs advertisements through AdChanger, and the person acting for it.
 - “Campaign” means an Advertiser’s advertisement, together with its link, budget and settings, as submitted for display in the bar.
-- “Credit” means money an Advertiser has added to its Account through Whop or by bank transfer, from which Campaign budgets are set aside.
+- “Credit” means money an Advertiser has added to its Account through Whop or by bank transfer, from which Campaigns are paid.
 - “Earner” means a person who displays advertisements in the menu bar of their Mac through the app and earns from Verified minutes.
 - “Verified minute” means a minute of display that meets the counting rules in section 4.2 and has been accepted by our server.
 - “Whop” means the third-party service through which Advertisers make payments and Earners receive payouts.
@@ -1216,12 +1285,12 @@ In these Terms, the following words have the meanings given below:
 
 ### 4.1 The bar
 
-MacAd displays one advertisement at a time in your menu bar. You may pause, snooze or stop it at any time. Paid advertisements do not fill every minute. When no paid advertisement is available for you, or during a short break between periods of paid display, the bar displays a message from AdChanger instead. No earnings accrue for those minutes.
+MacAd displays one advertisement at a time in your menu bar. You may pause, snooze or stop it at any time. Paid advertisements do not fill every minute. When no paid advertisement is available for you, or while an advertisement rests so that others can be displayed, the bar displays a message from AdChanger instead. No earnings accrue for those minutes.
 
 ### 4.2 How a Verified minute is counted
 
-- A minute counts once the whole advertisement has been on screen for 60 seconds while your Mac is awake and in use.
-- If you are away from your Mac for 8 minutes, the count pauses. The count also pauses if the bar is covered or has no room in the menu bar.
+- A minute counts once the advertisement has been on screen for 60 seconds while your Mac is awake and in use.
+- If you are away from your Mac for 5 minutes, the count pauses. The count also pauses while a window hides a tenth or more of the bar, or while the bar has no room in the menu bar. If a window hides less than a tenth of it, the minute counts.
 - If your Mac locks, sleeps or shuts down, or you pause, snooze or stop the bar, the unfinished minute does not count.
 - Our server checks every minute and accepts each minute only once. The server’s count is the count on which payment is based.
 
@@ -1237,7 +1306,8 @@ Advertisers pay $5 per 1,000 Verified minutes, in US dollars. You receive 65% of
 
 ### 4.4 Payouts
 
-- Withdrawals are not open yet. Until they open, your earnings are recorded and kept in your balance, and we will tell you in the app when you can withdraw. Nothing you have earned is lost while withdrawals are closed.
+- Withdrawals are not open yet. Until they open, your earnings are recorded and kept in your balance, and we will tell you in the app when you can withdraw.
+- Withdrawals are not open yet, so a balance cannot be taken out before you delete your account. A balance you have when you delete it stays in our records and cannot be withdrawn in the app after that.
 - The earnings for each minute are held for 3 days so that we can check for invalid activity, after which they become available.
 - During the pilot, earnings from an Advertiser in its first 30 days with us may be held until those 30 days have passed, and your first payout is reviewed by us before it is sent.
 - You may withdraw available earnings of $5 or more, in US dollars, one withdrawal at a time.
@@ -1247,7 +1317,7 @@ Advertisers pay $5 per 1,000 Verified minutes, in US dollars. You receive 65% of
 
 ### 4.5 Affiliate codes
 
-An Earner aged 18 or over may create one affiliate code in the app and share it. The owner of a code sees only how many people use it and the total it has earned, never who they are. You may add another person’s affiliate code once. While the code is active, you receive 70% and its owner receives 5% of the price of your Verified minutes. If you remove the code, you continue to receive 70%, the 5% passes to AdChanger, and you may not add a code again. The price Advertisers pay is unaffected.
+An Earner aged 18 or over may create one affiliate code in the app and share it. The owner of a code sees only how many people use it and the total it has earned, never who they are. You may add another person’s affiliate code once, within 14 days of creating your Account and before your first paid Verified minute. While the code is active, you receive 70% and its owner receives 5% of the price of your Verified minutes. If you remove the code, you continue to receive 70%, the 5% passes to AdChanger, and you may not add a code again. The price Advertisers pay is unaffected.
 
 If you share a code, you must follow these rules:
 
@@ -1261,10 +1331,6 @@ If a code is used in breach of these rules, the 5% share earned through it may b
 ### 4.6 Not employment
 
 Showing advertisements with AdChanger is not a job. You choose whether, when and for how long the bar runs. You are not our employee or worker, and nothing in these Terms makes you one.
-
-### 4.7 Exchanging earnings for gift codes
-
-Where a brand offers it, Earners may exchange part of their available earnings for that brand’s gift code, which is worth more than the amount exchanged. The amount is deducted from your balance immediately. The gift code is issued by the brand, may be used only with that brand and is subject to the brand’s terms.
 
 ## 5. Invalid activity
 
@@ -1313,15 +1379,24 @@ Advertisements on sensitive subjects, such as dating, receive closer scrutiny du
 
 - You add funds through Whop before a Campaign runs. Whop processes your card, and we never see your card details. Each payment must be between $10 and $10,000. You are credited exactly the amount you pay, so $5 buys 1,000 Verified minutes. Payments are billed in US dollars and your bank may add a conversion fee.
 - For a payment of $500 or more you may instead pay by bank transfer to the account shown in the app, quoting the reference it gives. Once the requested amount arrives in full, you are credited exactly that amount; we bear our own cost of receiving it, and your bank may charge you for sending it. A request expires after 14 days. A payment that does not match its request is credited only after we have checked it with you; otherwise we send it back.
-- The funds become your Credit. A Campaign’s budget is set aside from your Credit in full before the Campaign starts.
+- If we have given you a starter code, your first purchase of $20 gets 5,000 Verified minutes, once for each business. Without a code, the price is the same for everyone. Ask us if you would like a code.
+- The funds become your Credit. A Campaign starts with the Credit available, up to its budget, and stops when that Credit runs out. It continues if you add funds.
 - The budget is spent one Verified minute at a time. When it is exhausted, the bar stops displaying the Campaign. You are never charged more than your budget.
 - You are not charged for unfinished minutes, for any period during which an Earner has paused, snoozed or stopped the bar, or while your Campaign is not running.
-- Your Campaign is shown to Earners in the countries you select whose answers match what you aim at. To learn who else responds, up to 10% of a Campaign’s minutes each day may be shown to Earners in those countries whose answers do not match (“exploring”). Exploring minutes are Verified minutes and are charged at the same price.
+- Your Campaign is shown to Earners in the countries you select whose answers match what you aim at. To learn who else responds, up to 10% of a Campaign’s minutes each day may be shown to Earners in those countries whose answers do not match (“exploring”), and Earners who have not answered yet may also be shown the Campaign when nothing that fits is left for them. These minutes are Verified minutes and are charged at the same price.
 - If, through our error, a minute is displayed beyond your budget, you are not charged for it.
 
 ### 6.5 Unused budget and refunds
 
-Unspent budget is returned to your Credit for use in future Campaigns. Unused Credit is not refundable in cash, with one exception: if we reject your advertisement and not a single minute of it has run, we will refund the corresponding payment. This does not affect any rights you have under applicable law.
+If you cancel. You can cancel a Campaign at any time. You pay only for the minutes that were shown. The rest goes back to your AdChanger Credit, and you can use it for your next ad. A small part can take up to a day.
+
+If you want the money on your card. Write to us. The payment company keeps its fee when a payment is refunded, so we take that fee off the amount we send back. We add nothing of our own. We tell you the fee and the exact amount first, and send it only after you say yes.
+
+Free credit. Credit we gave you for free is only for ads. It cannot be paid out.
+
+If we reject your ad. If we reject your ad before a single minute is shown, you get the full payment back.
+
+These rules are the same for everyone, whatever the amount. They do not take away any rights the law gives you.
 
 ### 6.6 Results and attribution
 
@@ -1334,10 +1409,6 @@ If your advertisement includes a discount code, you must honour it. If you use t
 ### 6.7 Data you send us
 
 If you report sales to us, through the AdChanger tag or from your own systems, you must be allowed to share that data with us under the law that applies to you, and you must tell your customers about it in your own privacy notice. We use it only to show you your results and to choose better advertisements, as our [Privacy Notice](https://adchanger.net/privacy/) explains. We never sell it or give it to other Advertisers.
-
-### 6.8 Gift-code offers
-
-You may offer Earners your own gift codes in exchange for part of their earnings. The amount an Earner exchanges is added to your Credit for future Campaigns. You must honour every gift code you provide to us.
 
 ## 7. Acceptable use
 
@@ -1367,7 +1438,7 @@ Nothing in these Terms limits our liability where the law does not permit it to 
 ## 11. Suspension and termination
 
 - You may stop the bar, or stop using AdChanger, at any time.
-- To delete your Account, use Settings, Delete my account, in the app, or write to yigit@adchanger.net from the email address associated with your Account. Please withdraw any available earnings first.
+- To delete your Account, use Settings, Delete my account, in the app. Withdrawals are not open yet, so a balance cannot be taken out before you delete your account. A balance you have when you delete it stays in our records and cannot be withdrawn in the app after that.
 - If you have Advertiser Credit remaining when you wish to close your Account, please contact us first.
 - We may suspend or close an Account that breaches these Terms, puts others at risk or is used for invalid activity. Where we are able to, we will tell you the reason.
 - Records of minutes, payments and earnings are retained after an Account is closed, as explained in our Privacy Notice.
