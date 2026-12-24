@@ -5,5 +5,14 @@
     <link>https://adchanger.net/appcast.xml</link>
     <description>AdChanger for Mac updates</description>
     <language>en</language>
+    <item>
+      <title>AdChanger 1.0.0</title>
+      <pubDate>Thu, 24 Dec 2026 08:21:55 GMT</pubDate>
+      <sparkle:version>20261223.2113</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;First public version. Free opening period.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/Tre-Up/adchanger-site/releases/download/v1.0.0/AdChanger-1.0.0.dmg" length="12193642" type="application/octet-stream" sparkle:edSignature="TiIacGS6FRSpXkk67iMAMsAtby7VgmhkFaQBWh+ywZksK/ewEsTb/QouLFhhnQ2nbvSeFtBBqx8D1A0Ploy8Bg==" />
+    </item>
   </channel>
 </rss>
