@@ -2,7 +2,8 @@
 
 > AdChanger is a Mac app that shows one small, still ad in the macOS menu bar, next to the clock. It is built to pay
 > the person who shows it for each verified minute. AdChanger is in its free opening period: nobody is charged and nobody is paid. Its first product is MacAd, the menu-bar ad.
-> AdChanger is a bootstrapped startup founded in September 2026 by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: public pilot (free download for macOS 12 or later from adchanger.net; notarized by Apple, see /how-to-open for the first launch).
+> Not to be confused: AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
+> AdChanger is a bootstrapped startup founded in September 2026 by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: public pilot (version 1.0.2, a free download for macOS 12 or later from adchanger.net, the file itself: https://github.com/Tre-Up/adchanger-site/releases/download/v1.0.2/AdChanger-1.0.2.dmg; notarized by Apple, see /how-to-open for the first launch).
 
 ## Key facts
 
@@ -17,11 +18,12 @@
 
 - [Home](https://adchanger.net/): what MacAd is, for people who advertise and people who show ads, with an ad you can try.
 - [Earn on your Mac](https://adchanger.net/earn-money-on-mac/): AdChanger is built to pay you for one small ad by your Mac’s clock. It is free while we open. In the paid period you get a share of what advertisers pay.
-- [Advertise](https://adchanger.net/advertise/): MacAd puts your brand next to the Mac’s clock. Free while we open with a discount code for our users, up to 2 ads per person and per Mac. Later $5 per 1,000 verified minutes.
+- [Advertise](https://adchanger.net/advertise/): MacAd puts your brand next to the Mac’s clock. Free while we open: you bring a discount code for our users. Later $5 per 1,000 verified minutes.
 - [Measure sales](https://adchanger.net/measure/): Add one line to your website to count visits and add-to-carts after a MacAd click, and confirm sales from your server. What the tag sends, and consent.
 - [Safety](https://adchanger.net/safety/): Who runs AdChanger, which Mac permissions it asks for and never asks for, what data it keeps, how money will move, and how to stop or remove it.
 - [FAQ](https://adchanger.net/faq/): Answers about AdChanger and MacAd: the free opening period, how pay will work, what a verified minute is, what the app never sees, ad rules and the download.
 - [How to open](https://adchanger.net/how-to-open/): Opening AdChanger on your Mac for the first time: where to put it, what macOS asks, what you can check yourself, and what to do if something else happens.
+- [Where to advertise a Mac app](https://adchanger.net/advertise-a-mac-app/): Free places to show people your Mac app, what a sponsorship can cost, and when Apple Ads works. We read each place’s own page on 25 December 2026.
 - [About](https://adchanger.net/about/): AdChanger is a Mac app built to share advertising money with the person whose screen shows the ad. Free while it opens. Who runs it and where it stands.
 - [Privacy](https://adchanger.net/privacy/): How AdChanger collects, uses, shares and protects personal data in its Mac app, MacAd and website, and how you can exercise your data protection rights.
 - [Aydınlatma Metni](https://adchanger.net/aydinlatma-metni/): AdChanger kişisel verilerinizi kimin, neden ve hangi hukuki sebeple işlediğini, kimlere aktardığını ve KVKK'daki haklarınızı sade bir dille anlatır.

@@ -2,7 +2,8 @@
 
 > AdChanger is a Mac app that shows one small, still ad in the macOS menu bar, next to the clock. It is built to pay
 > the person who shows it for each verified minute. AdChanger is in its free opening period: nobody is charged and nobody is paid. Its first product is MacAd, the menu-bar ad.
-> AdChanger is a bootstrapped startup founded in September 2026 by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: public pilot (free download for macOS 12 or later from adchanger.net; notarized by Apple, see /how-to-open for the first launch).
+> Not to be confused: AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
+> AdChanger is a bootstrapped startup founded in September 2026 by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: public pilot (version 1.0.2, a free download for macOS 12 or later from adchanger.net, the file itself: https://github.com/Tre-Up/adchanger-site/releases/download/v1.0.2/AdChanger-1.0.2.dmg; notarized by Apple, see /how-to-open for the first launch).
 
 ## Key facts
 
@@ -153,7 +154,7 @@ Yes. Control-click (or right-click) the bar to pause, snooze (for 1 hour, 3 hour
 
 # Advertise in the Mac menu bar
 
-Source: https://adchanger.net/advertise/ (updated 2026-12-23)
+Source: https://adchanger.net/advertise/ (updated 2026-12-25)
 
 MacAd puts your brand in the Mac menu bar, next to the clock. It is free while we open: your ad brings a discount code for our users instead. In the paid period you pay only for verified minutes: $5 per 1,000. A minute counts only after your ad has been on screen for 60 seconds while someone is using their Mac.
 
@@ -525,7 +526,7 @@ In the app you see totals only, never individual visitors. How AdChanger handles
 
 # Is AdChanger safe?
 
-Source: https://adchanger.net/safety/ (updated 2026-12-23)
+Source: https://adchanger.net/safety/ (updated 2026-12-25)
 
 Yes: AdChanger is built to see as little as possible. It asks for no Screen Recording or Accessibility permission, never sees your screen, keystrokes, microphone, camera, app contents or browsing history, and never sees card details or the bank details earners give Whop, which stay with Whop. (An advertiser's bank transfer is the one exception: Payoneer shows us the payer's name and account details.)
 
@@ -667,7 +668,7 @@ No. AdChanger does not sell data or share it with ad networks or data brokers. A
 
 # Frequently asked questions
 
-Source: https://adchanger.net/faq/ (updated 2026-12-23)
+Source: https://adchanger.net/faq/ (updated 2026-12-25)
 
 AdChanger is a Mac app that shows one small ad in the menu bar. AdChanger is in its free opening period: nobody is charged and nobody is paid. Being paid for the ads on your Mac is what AdChanger is, and it starts with the paid period. In the paid period advertisers pay $5 per 1,000 verified minutes, and you get a share of what they pay. We tell you your share at least 14 days before the paid period starts.
 
@@ -688,6 +689,10 @@ A verified minute is counted after the ad has been on screen for 60 seconds whil
 ### Who runs AdChanger?
 
 AdChanger is operated by its founder, Yiğit Ali Kurt. The contact address for everything is yigit@adchanger.net. More on the [About](https://adchanger.net/about/) page.
+
+### Is AdChanger the same as AdExchanger?
+
+No. AdChanger is a Mac app that shows one small ad in the menu bar. AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
 
 ### Which Macs does AdChanger work on?
 
@@ -859,9 +864,59 @@ Apple ran an automated check for known malware on this build and found none. It 
 
 ---
 
+# Where to advertise a Mac app
+
+Source: https://adchanger.net/advertise-a-mac-app/ (updated 2026-12-25)
+
+Start with the free places. Pay for a sponsorship only once your page turns visitors into users. One option below is ours, and we say which.
+
+## Start with the free places
+
+We read every page linked here on 25 December 2026. Rules and prices change, so open the page before you plan.
+
+- [Product Hunt](https://help.producthunt.com/en/articles/17734646-8-launch-faq-and-myths): launching is free. You post from your own account, not a company one, and you never ask for upvotes.
+- [Show HN](https://news.ycombinator.com/showhn.html) on Hacker News: for something you made yourself that people can try. A sign-up page does not count. You may not ask friends for upvotes or comments.
+- [AlternativeTo](https://alternativeto.net/faq/): a place to list your app. The free queue is very long, and the site does not promise to reach your app. You can pay for a faster review, but not for a yes. Private betas are not accepted.
+- [MacMenuBar](https://macmenubar.com/submit-your-menu-bar-app/): only for apps people use in the menu bar. It asks for at least three real screenshots. The page names no fee.
+
+## Sell through Setapp
+
+[Setapp](https://setapp.com/developers) sells Mac apps: many together for one membership fee, or one app on its own. The page names no joining fee. Setapp keeps part of what your app earns, and its team reviews every app first.
+
+## Pay for a sponsorship
+
+This buys attention, not users. Wait until you know how many visitors to your page download the app.
+
+- [Daring Fireball](https://daringfireball.net/feeds/sponsors/): one sponsor a week, for 12,500 US dollars. That is its price for 2027.
+- [MacStories](https://www.macstories.net/macstories-sponsorship-policy/): sponsorships are sold by the week. The page gives no price. Reviews are not for sale.
+
+## Our own: one small ad in the menu bar
+
+[AdChanger](https://adchanger.net/advertise/) is our app, so read this part with that in mind. It shows one small ad next to the clock, on Macs whose owners chose to see ads. It is new and runs on very few Macs so far. Try it as an extra, not as your main plan.
+
+AdChanger is in its free opening period: nobody is charged and nobody is paid. Your ad brings a discount code for our users instead. There can be up to 2 ads per person, 2 per Mac and 2 per website. In the paid period you pay only for verified minutes: $5 per 1,000.
+
+A person reviews every ad before it runs. How it works is on [Advertise](https://adchanger.net/advertise/), and counting your sales is on [Measure](https://adchanger.net/measure/).
+
+## Common questions
+
+### Can I use Apple Ads for a Mac app?
+
+Not with a Mac app alone. Apple says an account needs an iPhone or iPad app that is on the App Store now ([Apple’s help page](https://ads.apple.com/app-store/help/get-started/0052-solve-setup-and-access-issues), read on 25 December 2026).
+
+### What does it cost to advertise a Mac app?
+
+It can cost nothing but time: launching on Product Hunt is free. A week on Daring Fireball costs 12,500 US dollars in 2027. Many sites give no public price, so ask them.
+
+### Did anyone pay to be on this page?
+
+No. Nobody paid to be here. AdChanger is ours, and we earn nothing from the other links.
+
+---
+
 # About AdChanger
 
-Source: https://adchanger.net/about/ (updated 2026-12-23)
+Source: https://adchanger.net/about/ (updated 2026-12-25)
 
 AdChanger is a bootstrapped advertising startup founded in September 2026 by Yiğit Ali Kurt. Its native macOS app is in its first public pilot and creates a new menu-bar advertising surface, with the UK and the US as its first markets.
 
@@ -900,6 +955,10 @@ AdChanger is in its first public pilot. The native Mac app, campaign builder, se
 The UK and the US are the first markets. Future prices and payouts are in US dollars ($5 per 1,000 verified minutes). Anyone aged 18 or over with a Mac, in any country, can join, and advertisers can run ads anywhere in the world.
 
 To start, download AdChanger from the [home page](https://adchanger.net/). How earning works is on [Earn on your Mac](https://adchanger.net/earn-money-on-mac/), advertising on [Advertise](https://adchanger.net/advertise/), and safety on [Is AdChanger safe?](https://adchanger.net/safety/). Common questions are answered in the [FAQ](https://adchanger.net/faq/).
+
+## Not AdExchanger
+
+AdChanger is the Mac app on this website: one small ad in the menu bar. AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
 
 ## Contact
 
@@ -965,6 +1024,8 @@ For each category of personal data below, we set out the purpose for which we us
 ### 5.1 Account information
 
 Your email address and, if you sign in with Google or GitHub, the basic profile information that service provides, such as your name. We also record that you confirmed you are 18 or over, which version of our Terms and this notice you accepted and when, the date you joined and your country. Your country is derived from the network connection your Mac uses, and only when the checks below agree. To check it, the app tells our server which time zone your Mac’s clock is set to, and we compare that with the country of your connection. The app also says whether your connection runs through a VPN (yes or no, never which one), and we compare your internet address with public lists of VPN and hosting networks. If we cannot confirm your country, or we detect that your connection runs through a VPN, you see only advertisements that are open to every country. No check is perfect. If the countries we see change in a way that suggests somebody is trying to get around this check, your account is put on hold: it gets no advertisements until one of us has looked at it. A person, never the system, decides whether an account is closed to advertisements for good. You can write to us from the app. Our sign-in provider, Supabase, records the internet (IP) address and browser or app details of each sign-in to keep accounts safe, and may keep them in its sign-in logs. It also keeps ordinary request logs for a short time for security, which include the IP address of every request the app sends. We do not use them to choose advertisements and never give them to Advertisers.
+
+If you sign in with Google, Google sends us your name, your email address, the web address of your profile picture and the number it uses for your account. If the account belongs to a company or a school, Google also sends us its domain (for example, example.com). We keep these in our sign-in records. We use them only to sign you in and to run your account. We do not use them to choose advertisements, and we do not give them to Advertisers. We do not ask Google for your mail, files or contacts.
 
 Your member number, given in the order people joined, and whether you are one of the first 1,000 members (from the countries we launched in, based on the country already recorded for your account). Both are in your data download and are deleted with your account.
 
