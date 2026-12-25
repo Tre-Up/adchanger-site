@@ -614,9 +614,9 @@ Every ad is a still image with a secure https:// link: no animation, no sound an
 - Matching to the app in front has its own question and starts only after your yes to it; picking topics does not start it. (Outside the EEA, the UK and Switzerland, a Mac set up with a version from before 22 December 2026 keeps it as it was.) To turn it off, switch off "Match the bar to what I'm doing" in Settings.
 - What you buy after clicking an ad: it helps choose your ads only if you say yes, and you can change that in Settings.
 
-Closing the AdChanger window (the red button) does not remove the bar: like Wi-Fi, the icon stays in the menu bar while you are logged in. Quitting AdChanger (Command-Q) removes the bar until you open the app again. To turn the ads off while it runs, press Stop.
+Closing the AdChanger window (the red button) does not remove the bar: like Wi-Fi, the icon stays in the menu bar while you are logged in. Command-Q doesn't remove it either. To remove the bar until you open the app again, open Settings in the app and click Quit. To turn the ads off while it runs, press Stop.
 
-To remove AdChanger completely: press Stop, turn off Open at login (in the app's Settings or in System Settings, General, Login Items), quit AdChanger (Command-Q) so the app is no longer running, then move AdChanger from Applications to the Bin. Moving the app to the Bin leaves your sign-in and files on this Mac: to clear them, sign out first, then delete AdChanger's folder in ~/Library/Containers.
+To remove AdChanger completely: press Stop, turn off Open at login (in the app's Settings or in System Settings, General, Login Items), click Quit in the app's Settings so the app is no longer running, then move AdChanger from Applications to the Bin. Moving the app to the Bin leaves your sign-in and files on this Mac: to clear them, sign out first, then delete AdChanger's folder in ~/Library/Containers.
 
 To close your account, use Settings, Delete my account, in the app. Withdrawals are not open yet, so a balance cannot be taken out before you delete your account. A balance you have when you delete it stays in our records and cannot be withdrawn in the app after that.
 
@@ -657,7 +657,7 @@ Nothing is paid during the free period, which lasts until at least 31 January 20
 
 ### Can I remove AdChanger completely?
 
-Yes. Press Stop, turn off Open at login, quit AdChanger (Command-Q) so the app is no longer running, then move AdChanger from Applications to the Bin. Moving the app to the Bin leaves your sign-in and files on this Mac: to clear them, sign out first, then delete AdChanger's folder in ~/Library/Containers. To delete your account as well, use Settings, Delete my account, in the app.
+Yes. Press Stop, turn off Open at login, click Quit in the app's Settings so the app is no longer running, then move AdChanger from Applications to the Bin. Moving the app to the Bin leaves your sign-in and files on this Mac: to clear them, sign out first, then delete AdChanger's folder in ~/Library/Containers. To delete your account as well, use Settings, Delete my account, in the app.
 
 ### Does AdChanger sell my data?
 
