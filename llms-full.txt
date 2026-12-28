@@ -3,7 +3,7 @@
 > AdChanger is a Mac app that shows one small, still ad in the macOS menu bar, next to the clock. It is built to pay
 > the person who shows it for each verified minute. AdChanger is in its free opening period: nobody is charged and nobody is paid. Its first product is MacAd, the menu-bar ad.
 > Not to be confused: AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
-> AdChanger is a bootstrapped startup founded in September 2026 by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: public pilot (version 1.0.3, a free download for macOS 12 or later from adchanger.net, the file itself: https://github.com/Tre-Up/adchanger-site/releases/download/v1.0.3/AdChanger-1.0.3.dmg; notarized by Apple, see /how-to-open for the first launch).
+> AdChanger is a bootstrapped startup founded in September 2026 by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: public pilot (version 1.0.3, a free download for macOS 12 or later from adchanger.net, the file itself: https://adchanger.net/download/AdChanger-1.0.3.dmg; notarized by Apple, see /how-to-open for the first launch).
 
 ## Key facts
 
@@ -16,7 +16,7 @@
 
 # Your Mac’s menu bar is built to pay you
 
-Source: https://adchanger.net/earn-money-on-mac/ (updated 2026-12-23)
+Source: https://adchanger.net/earn-money-on-mac/ (updated 2026-12-28)
 
 Free while we open: nobody is charged and nobody is paid. In the paid period, advertisers pay by the minute and you get a share of what they pay. We tell you your share at least 14 days before the paid period starts.
 
@@ -124,6 +124,10 @@ Download AdChanger from the [home page](https://adchanger.net/), then follow [Ho
 
 Not during the free opening period. Being paid for the ads on your Mac is what AdChanger is, and it starts with the paid period. In the paid period advertisers pay $5 per 1,000 verified minutes, and you get a share of what they pay. We tell you your share at least 14 days before the paid period starts. It is a free download for macOS 12 or later.
 
+### Can I make money with my MacBook while I use it?
+
+Not with AdChanger today: nothing is earned during the free period. In the paid period you get a share of what advertisers pay for the minutes your Mac shows a paid ad. See it as a small extra, not an income; no amount is promised.
+
 ### How much can I earn per day or per month?
 
 Nothing while it is free. For the paid period we can’t say, and we won’t guess. An account will be paid for at most 8 hours of verified minutes a day, which is a limit, not a typical day.
@@ -152,7 +156,7 @@ Yes. Control-click (or right-click) the bar to pause, snooze (for 1 hour, 3 hour
 
 # Advertise in the Mac menu bar
 
-Source: https://adchanger.net/advertise/ (updated 2026-12-26)
+Source: https://adchanger.net/advertise/ (updated 2026-12-28)
 
 MacAd puts your brand in the Mac menu bar, next to the clock. It is free while we open: your ad brings a discount code for our users instead. In the paid period you pay only for verified minutes: $5 per 1,000. A minute counts only after your ad has been on screen for 60 seconds while someone is using their Mac.
 
@@ -259,6 +263,10 @@ Download AdChanger from the [home page](https://adchanger.net/), open Advertise 
 How the earner side works is on [Earn on your Mac](https://adchanger.net/earn-money-on-mac/); how the app handles people's data is on [Is AdChanger safe?](https://adchanger.net/safety/).
 
 ## Questions from advertisers
+
+### Can I put an ad in the Mac menu bar?
+
+Yes. MacAd, the product inside AdChanger, shows one still ad next to the clock on the Macs of people who run AdChanger. It is free until at least 31 January 2027, and your ad brings a discount code for our users.
 
 ### How much does a MacAd campaign cost?
 
@@ -666,7 +674,7 @@ No. AdChanger does not sell data or share it with ad networks or data brokers. A
 
 # Frequently asked questions
 
-Source: https://adchanger.net/faq/ (updated 2026-12-26)
+Source: https://adchanger.net/faq/ (updated 2026-12-28)
 
 AdChanger is a Mac app that shows one small ad in the menu bar. AdChanger is in its free opening period: nobody is charged and nobody is paid. Being paid for the ads on your Mac is what AdChanger is, and it starts with the paid period. In the paid period advertisers pay $5 per 1,000 verified minutes, and you get a share of what they pay. We tell you your share at least 14 days before the paid period starts.
 
@@ -860,7 +868,7 @@ Apple ran an automated check for known malware on this build and found none. It 
 
 # Where to advertise a Mac app
 
-Source: https://adchanger.net/advertise-a-mac-app/ (updated 2026-12-26)
+Source: https://adchanger.net/advertise-a-mac-app/ (updated 2026-12-28)
 
 Start with the free places. Pay for a sponsorship only once your page turns visitors into users. One option below is ours, and we say which.
 
@@ -893,6 +901,22 @@ AdChanger is in its free opening period: nobody is charged and nobody is paid. Y
 A person reviews every ad before it runs. How it works is on [Advertise](https://adchanger.net/advertise/), and counting your sales is on [Measure](https://adchanger.net/measure/).
 
 ## Common questions
+
+### Where can I advertise my app for free?
+
+Product Hunt and Show HN charge nothing, AlternativeTo has a free queue, and MacMenuBar’s page names no fee. Their rules are [above](#start-with-the-free-places). Our own menu bar ad is also free until at least 31 January 2027. We are new, so expect a small start.
+
+### How do I promote a Mac app?
+
+Put it where Mac users already look, such as the places above, with a page that lets them try it in a minute.
+
+### How do I get the first users for my Mac app?
+
+Talk to the people who already have the problem, one by one, before you buy any ad. Listings add a little on top.
+
+### Where can I list a Mac app outside the App Store?
+
+AlternativeTo lists apps of all kinds, and MacMenuBar lists apps people use in the menu bar. Setapp sells Mac apps too. Read each one’s rules first.
 
 ### Can I use Apple Ads for a Mac app?
 
@@ -962,7 +986,7 @@ yigit@adchanger.net is the one address for everything: help with the app, advert
 
 # Privacy Notice
 
-Source: https://adchanger.net/privacy/ (updated 2026-12-26)
+Source: https://adchanger.net/privacy/ (updated 2026-12-28)
 
 This Privacy Notice explains what personal data AdChanger collects, why it is collected, with whom it is shared, how long it is kept and the rights available to you.
 
@@ -1186,7 +1210,7 @@ We use a limited number of service providers to operate the Service. Each receiv
 - Anthropic: only if you connect Claude to AdChanger (section 5.11).
 - Google Workspace: our email, including messages you send to us.
 - Payoneer: receives Advertisers’ bank transfers. When an Advertiser pays by bank transfer, its bank sends the payer’s name, bank and account details to Payoneer, and we see them there. Payoneer decides for itself how it handles what it holds; its own privacy policy applies.
-- Resend: sends the waitlist confirmation email to the address that signed up, and a notice to us when someone joins (the address, the door they chose and the time).
+- Resend: sends our sign-in emails to the address you sign in with, sends the waitlist confirmation email to the address that signed up, and a notice to us when someone joins (the address, the door they chose and the time).
 - GitHub: hosting of our website and, if we make backup copies (section 10), running the job that makes them and storing them. The copies are encrypted before they are stored, and GitHub does not hold the key that opens them.
 
 The selection of the advertisements you see takes place in our own database and on your Mac. No third party receives your answers. Should we in future use an external tool to improve how advertisements are selected, it will receive only data that contains no names, email addresses, typed words, IP addresses or payment details.
@@ -1283,7 +1307,7 @@ Questions, requests and complaints about this notice may be sent to yigit@adchan
 
 # Kişisel Verilerin Korunması Aydınlatma Metni
 
-Source: https://adchanger.net/aydinlatma-metni/ (updated 2026-12-26)
+Source: https://adchanger.net/aydinlatma-metni/ (updated 2026-12-28)
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesine göre hazırlandı. AdChanger'ı kullandığınızda verilerinizi kimin, neden ve nasıl işlediğini, kimlere aktardığını ve haklarınızı anlatır.
 
@@ -1359,7 +1383,7 @@ Rıza vermeseniz de çubuğunuz çalışır ve reklam gösterir. Fark şudur: re
 ## 4. Kimlere aktarıyoruz
 
 - Supabase: veritabanı, giriş ve dosya saklama. Veritabanı Londra'da (Birleşik Krallık). Şirketin merkezi Singapur'da; destek ekibi ABD'den erişebilir.
-- Resend (ABD): bekleme listesine katıldığınızda size onay e-postasını, bize de bildirim e-postasını gönderir (adres, seçtiğiniz kapı ve zaman).
+- Resend (ABD): giriş yaptığınız adrese giriş e-postalarımızı gönderir; bekleme listesine katıldığınızda size onay e-postasını, bize de bildirim e-postasını gönderir (adres, seçtiğiniz kapı ve zaman).
 - Whop (ABD): reklamveren kart ödemeleri, kazanç ödemeleri ve ödeme öncesi kimlik doğrulaması. Ödeme hesabınızı açmak için ona e-posta adresinizi ve AdChanger hesap kimliğinizi göndeririz.
 - Payoneer (ABD; başka ülkelerde de işlem yapar): reklamverenlerin banka havalelerini alır. Reklamverenin bankası havaleyi yapanın adını, bankasını ve hesap bilgilerini Payoneer'e iletir; biz de Payoneer'de görürüz. Payoneer elindeki veriyi kendi başına yönetir; kendi gizlilik politikası geçerlidir.
 - Anthropic (ABD): yalnızca Claude'u AdChanger'a siz bağlarsanız.
@@ -1435,7 +1459,7 @@ Yanıtımızdan memnun kalmazsanız Kişisel Verileri Koruma Kurulu'na (kvkk.gov
 
 # Terms of Use
 
-Source: https://adchanger.net/terms/ (updated 2026-12-26)
+Source: https://adchanger.net/terms/ (updated 2026-12-28)
 
 These Terms of Use set out the conditions on which Earners and Advertisers may use AdChanger and MacAd.
 
