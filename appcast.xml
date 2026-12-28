@@ -6,6 +6,15 @@
     <description>AdChanger for Mac updates</description>
     <language>en</language>
     <item>
+      <title>AdChanger 1.0.4</title>
+      <pubDate>Mon, 28 Dec 2026 14:04:28 GMT</pubDate>
+      <sparkle:version>20261228.1358</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Signing in with Google opens in its own window and comes back by itself. The words are clearer, with one name: AdChanger, no longer MacAd. Break and Snooze times follow your Mac's 12 or 24-hour setting.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/Tre-Up/adchanger-site/releases/download/v1.0.4/AdChanger-1.0.4.dmg" length="13140554" type="application/octet-stream" sparkle:edSignature="J42rmDf7kWlpSfPMQskynE5TEX7D5RxlK1itC05W7NNTqiwBqPmA4NhT3jEqjIfYUutCBtrMZtt2r0dqU7WtCw==" />
+    </item>
+    <item>
       <title>AdChanger 1.0.3</title>
       <pubDate>Sat, 26 Dec 2026 19:45:55 GMT</pubDate>
       <sparkle:version>20261226.1940</sparkle:version>
