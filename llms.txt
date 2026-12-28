@@ -3,7 +3,7 @@
 > AdChanger is a Mac app that shows one small, still ad in the macOS menu bar, next to the clock. When paid ads
 > start, the person who shows it gets paid for each verified minute. AdChanger is free during launch: nobody is charged and nobody is paid.
 > Not to be confused: AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
-> AdChanger is an independent Mac app, founded in September 2026 and run by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: launched in December 2026 (version 1.0.3, a free download for macOS 12 or later from adchanger.net, the file itself: https://adchanger.net/download/AdChanger-1.0.3.dmg; notarized by Apple, see /how-to-open for the first launch).
+> AdChanger is an independent Mac app, founded in September 2026 and run by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: launched in December 2026 (version 1.0.4, a free download for macOS 12 or later from adchanger.net, the file itself: https://adchanger.net/download/AdChanger-1.0.4.dmg; notarized by Apple, see /how-to-open for the first launch).
 
 ## Key facts
 

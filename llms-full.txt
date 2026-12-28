@@ -3,7 +3,7 @@
 > AdChanger is a Mac app that shows one small, still ad in the macOS menu bar, next to the clock. When paid ads
 > start, the person who shows it gets paid for each verified minute. AdChanger is free during launch: nobody is charged and nobody is paid.
 > Not to be confused: AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
-> AdChanger is an independent Mac app, founded in September 2026 and run by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: launched in December 2026 (version 1.0.3, a free download for macOS 12 or later from adchanger.net, the file itself: https://adchanger.net/download/AdChanger-1.0.3.dmg; notarized by Apple, see /how-to-open for the first launch).
+> AdChanger is an independent Mac app, founded in September 2026 and run by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: launched in December 2026 (version 1.0.4, a free download for macOS 12 or later from adchanger.net, the file itself: https://adchanger.net/download/AdChanger-1.0.4.dmg; notarized by Apple, see /how-to-open for the first launch).
 
 ## Key facts
 
@@ -550,7 +550,7 @@ AdChanger is operated by its founder, Yiğit Ali Kurt, who is the data controlle
 
 The one contact address for everything, including privacy requests and complaints, is yigit@adchanger.net.
 
-AdChanger's database runs on Supabase, in London. Whop handles card payments, payouts and ID checks. This website is hosted on GitHub Pages, sets no cookies and runs no analytics.
+AdChanger's database runs on Supabase, in London. Whop handles card payments, payouts and ID checks. This website is hosted on GitHub Pages, sets no cookies and counts its visits only as daily totals.
 
 AdChanger is an independent Mac app, launched in December 2026. It is a free download from the [home page](https://adchanger.net/). It is notarized by Apple, so macOS opens it after asking once if you are sure; [How to open AdChanger](https://adchanger.net/how-to-open/) shows what you see.
 
@@ -792,7 +792,7 @@ Nothing that identifies you. Advertisers see totals only, and any group with onl
 
 ### Does the AdChanger website use cookies?
 
-No. adchanger.net sets no cookies and runs no analytics or tracking. Only the pages where you connect Claude to AdChanger keep your sign-in in your browser, and it works for an hour. Advertisers who add the AdChanger tag to their own sites may set one cookie there, with your consent or as their Shopify shop’s privacy settings allow, holding just the click ID for 7 days ([how it works](https://adchanger.net/measure/)).
+No. adchanger.net sets no cookies and does not track you. It only counts, as daily totals, how often its pages are opened and its download button is pressed. Only the pages where you connect Claude to AdChanger keep your sign-in in your browser, and it works for an hour. Advertisers who add the AdChanger tag to their own sites may set one cookie there, with your consent or as their Shopify shop’s privacy settings allow, holding just the click ID for 7 days ([how it works](https://adchanger.net/measure/)).
 
 ### Can under-18s use AdChanger?
 
@@ -1024,7 +1024,7 @@ The Service is designed to process as little personal data as possible. In summa
 - While your answers are in use, our server also scores each night which bars are likely to suit you, from how you respond to bars. What you buy after a click counts in your scores only if you say yes to a separate question (section 5.9).
 - Advertisers receive aggregated totals only. They never receive your name, your email address or a list of individuals.
 - We do not sell personal data, and we do not share it with advertising networks or data brokers.
-- Our website sets no cookies and runs no analytics. Advertisers who use the AdChanger tag on their own websites may, with your consent or as their Shopify shop’s privacy settings allow, set one cookie there that holds only a click identifier for 7 days (section 5.5).
+- Our website sets no cookies and does not track you. It only counts, as daily totals, how often its pages are opened and its download button is pressed (section 15). Advertisers who use the AdChanger tag on their own websites may, with your consent or as their Shopify shop’s privacy settings allow, set one cookie there that holds only a click identifier for 7 days (section 5.5).
 
 ## 4. Information we never collect
 
@@ -1295,7 +1295,9 @@ Further information is available on our [security and safety page](https://adcha
 
 ## 15. Cookies and similar technologies
 
-Our website sets no cookies and runs no analytics or tracking. It uses your browser’s local storage only on the pages at adchanger.net/connect, where you connect Claude. There it keeps your email address and a sign-in that works for an hour, and, while you sign in, a one-time code and the page to return to. This is only to sign you in. It is removed when you sign out there, or the next time you open one of those pages after it has run out. Those pages talk to our database and sign-in service, hosted by Supabase. As with any web host, GitHub receives your IP address and browser details when it delivers a page to you. The download button fetches the app file from where it is hosted, which receives the same details; the email links open your own email application, and nothing is sent until you choose to send it. During the free period each page also asks our database (hosted by Supabase) whether the free period’s dates have changed. The request sends nothing about you beyond what any web request carries, such as your IP address and browser details.
+Our website sets no cookies and does not track you. It uses your browser’s local storage only on the pages at adchanger.net/connect, where you connect Claude. There it keeps your email address and a sign-in that works for an hour, and, while you sign in, a one-time code and the page to return to. This is only to sign you in. It is removed when you sign out there, or the next time you open one of those pages after it has run out. Those pages talk to our database and sign-in service, hosted by Supabase. As with any web host, GitHub receives your IP address and browser details when it delivers a page to you. The download button fetches the app file from where it is hosted, which receives the same details; the email links open your own email application, and nothing is sent until you choose to send it. During the free period each page also asks our database (hosted by Supabase) whether the free period’s dates have changed. The request sends nothing about you beyond what any web request carries, such as your IP address and browser details.
+
+To see whether people find our website, we count how often its pages are opened and the button that downloads the app is pressed. For this your browser tells our server (hosted by Supabase) which page it is, the kind of device (Mac, iPhone or iPad, Android, Windows or other), the kind of place you came from (such as X, a search engine or another website) and whether a program is driving the browser. We keep only daily totals, for 13 months: no IP address, no browser details and nothing that says who you are. As with any request, Supabase receives your IP address and browser details and keeps ordinary request logs for a short time. To limit misuse, our server holds a one-way scrambled form of your IP address in its memory for a few minutes and never stores it. If you would rather not be counted, open adchanger.net/?nocount. Legal basis: our legitimate interest in knowing whether our website is found and works.
 
 The AdChanger tag that Advertisers may add to their own websites is described in section 5.5. It sets a cookie only on the Advertiser’s website, only after you consent there or, on a Shopify shop, as the shop’s privacy settings allow, and only for 7 days; it never sets a cookie on adchanger.net.
 
@@ -1353,6 +1355,7 @@ Ayrıntıların tamamı İngilizce [Gizlilik Bildirimi](https://adchanger.net/pr
 - Çökme ve donma bildirimleri: uygulama çöker ya da donarsa, Apple'ın MetricKit özetinden hangi parçanın çöktüğü, uygulama ve macOS sürümü, Mac'inizin Apple silikon ya da Intel olduğu bize gider. Hesap, Mac kimliği ya da yazdığınız bir şey yoktur. 12 ay saklanır; Ayarlar'da “Send crash reports” ile kapatabilirsiniz. Supabase, her web isteği gibi bu isteğin de IP adresini güvenlik için kısa süre kaydeder; bildirimin kendisinde IP adresi yoktur.
 - Başlangıç adımları: yeni gelenlerin nerede durduğunu görmek için uygulama, yeni bir Mac başlangıcın her adımına ilk ulaştığında (açıldı, giriş yapıldı, çubuk açıldı gibi) bunu sunucumuza bildirir. Bu, giriş yapmadan önce başlar. Yalnızca adımı ve uygulamanın sürümünü gönderir, kim olduğunuzu söyleyen bir şey göndermez. Mac’iniz hangi adımların sayıldığını hatırlar. Yalnızca günlük toplamları, 13 ay saklarız. Supabase, her istek gibi bu isteğin de IP adresini güvenlik için kısa süre kaydeder. Hukuki sebep: başlangıcın nerede aksadığını görmekteki meşru menfaatimiz (m.5/2-f).
 - Güncelleme denetimi: uygulama günde bir kez adchanger.net'ten (GitHub Pages) küçük, herkese açık bir dosya ister (Sparkle güncelleme aracı). İstek uygulamanın adını ve sürümünü taşır, başka bir şey eklemez; GitHub, her sayfada olduğu gibi IP adresinizi görür.
+- Web sitesi sayacı: sitemizi bulan olup olmadığını görmek için adchanger.net, sayfalarının kaç kez açıldığını ve uygulamayı indirme düğmesine kaç kez basıldığını sayar. Tarayıcınız bunun için sunucumuza (Supabase) hangi sayfa olduğunu, cihazınızın türünü (Mac, iPhone ya da iPad, Android, Windows, diğer), nereden geldiğinizin türünü (X, arama motoru ya da başka bir site gibi) ve tarayıcıyı bir programın yönetip yönetmediğini bildirir. Yalnızca günlük toplamları, 13 ay saklarız; IP adresini, tarayıcı bilgisini ya da kim olduğunuzu söyleyen bir şeyi saklamayız. Supabase, her istek gibi bu isteğin de IP adresini ve tarayıcı bilgisini güvenlik için kısa süre kaydeder. Kötüye kullanımı sınırlamak için IP adresinizin tek yönlü bozulmuş hali birkaç dakika sunucumuzun belleğinde durur, hiç saklanmaz. Sayılmak istemezseniz siteyi adchanger.net/?nocount adresinden açın. Hukuki sebep: sitemizin bulunup bulunmadığını ve işleyip işlemediğini bilmekteki meşru menfaatimiz (m.5/2-f).
 - Pano: indirim kodlu bir çubuktan reklamverenin sitesine geçtiğinizde uygulama o kodu panonuza kopyalar; panonuzun içeriğini hiç okumaz.
 - Öndeki uygulamaya göre reklam seçme: cevaplarınız kullanılırken ve “Match the bar to what I’m doing” açıkken, Mac’iniz o an önde olan uygulamaya bakar ve ona uyan reklamı öne alır. Bu seçim Mac’inizde yapılır. Uygulamanın adı, kimliği, pencere başlığı, ekranda gösterdiği şey ve yaptığınız işin türü bize gönderilmez. Uygulamanın 17 Aralık 2026’dan önceki sürümleri işin türünü hâlâ gönderir; sunucumuz bunu kullanmaz ve saklamaz.
 - Gösterilen reklam ipucu verebilir: Mac’inizin hangi reklamı ne zaman istediğini ve gösterdiğini biliriz. Yaptığınız işe uyan reklamın seçilme ihtimali daha yüksektir. Başka bir uygulamaya geçmenizden kısa süre sonra Mac’iniz yeni bir reklam da isteyebilir. Bu yüzden gösterilen reklam ve zamanı, o sırada ne yaptığınız hakkında ipucu verebilir. Bunu ne yaptığınızı çıkarmak için kullanmayız. Hassas konulardaki reklamlar hiçbir zaman bu yolla seçilmez.
@@ -1410,7 +1413,7 @@ Amaç: adresinizi onaylamanız için bir bağlantı göndermek, sonra indirme ha
 
 ## 6. Verileri nasıl topluyoruz
 
-Verileri elektronik ortamda, otomatik yollarla topluyoruz: Mac uygulamasından, giriş sağlayıcınızdan (bağlantı ve 6 haneli kod içeren bir e-posta, Google ya da GitHub), tıkladığınız reklamın sitesindeki AdChanger etiketinden ya da reklamverenin sunucusundan, Whop'tan, Payoneer'den, bekleme listesi formundan, uygulamadaki Message us sayfasından ve bize yazdığınız e-postalardan.
+Verileri elektronik ortamda, otomatik yollarla topluyoruz: Mac uygulamasından, giriş sağlayıcınızdan (bağlantı ve 6 haneli kod içeren bir e-posta, Google ya da GitHub), tıkladığınız reklamın sitesindeki AdChanger etiketinden ya da reklamverenin sunucusundan, Whop'tan, Payoneer'den, bekleme listesi formundan, uygulamadaki Message us sayfasından, web sitemizin sayacından ve bize yazdığınız e-postalardan.
 
 ## 7. Ne kadar saklıyoruz
 
