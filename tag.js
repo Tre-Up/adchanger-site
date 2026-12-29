@@ -1,6 +1,6 @@
 // biome-ignore-all lint/complexity/useOptionalChain: plain ES2017, so the tag also runs in older browsers
 /*! AdChanger site tag: https://adchanger.net/measure
- * Tells AdChanger what happened after someone clicked a MacAd bar (the link carries ?mac=<click id>).
+ * Tells AdChanger what happened after someone clicked an AdChanger bar (the link carries ?mac=<click id>).
  * Sends only: the click id, the event's kind and time, for a few steps a number of seconds or how far down the
  * page was scrolled, and for a sale its order id, value and currency. adchanger('conversion') on a thank-you page
  * reports a sign-up or other goal (no value).

@@ -3,7 +3,7 @@
 > AdChanger is a Mac app that shows one small, still ad in the macOS menu bar, next to the clock. When paid ads
 > start, the person who shows it gets paid for each verified minute. AdChanger is free during launch: nobody is charged and nobody is paid.
 > Not to be confused: AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
-> AdChanger is an independent Mac app, founded in September 2026 and run by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: launched in December 2026 (version 1.0.4, a free download for macOS 12 or later from adchanger.net, the file itself: https://adchanger.net/download/AdChanger-1.0.4.dmg; notarized by Apple, see /how-to-open for the first launch).
+> AdChanger is an independent Mac app, founded in September 2026 and run by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: launched in December 2026 (version 1.0.5, a free download for macOS 12 or later from adchanger.net, the file itself: https://adchanger.net/download/AdChanger-1.0.5.dmg; notarized by Apple, see /how-to-open for the first launch).
 
 ## Key facts
 
@@ -682,7 +682,7 @@ No. AdChanger does not sell data or share it with ad networks or data brokers. A
 
 # Frequently asked questions
 
-Source: https://adchanger.net/faq/ (updated 2026-12-28)
+Source: https://adchanger.net/faq/ (updated 2026-12-29)
 
 AdChanger is a Mac app that shows one small ad in the menu bar. AdChanger is free during launch: nobody is charged and nobody is paid. Getting paid for the ads on your Mac is the point of AdChanger. When paid ads start, advertisers pay $5 per 1,000 verified minutes and you get a share of it. We tell you your share at least 14 days before.
 
@@ -694,7 +694,7 @@ AdChanger is a Mac app that shows one small, quiet ad in your menu bar, next to 
 
 ### What does the ad look like?
 
-One small, still ad in the Mac menu bar, next to the clock, 180 points wide and marked as an ad. There are no pop-ups, no sound and no window to keep open. In the app, the bar may still be called MacAd in places.
+One small, still ad in the Mac menu bar, next to the clock, 180 points wide and marked as an ad. There are no pop-ups, no sound and no window to keep open.
 
 ### What is a verified minute?
 
@@ -990,7 +990,7 @@ yigit@adchanger.net is the one address for everything: help with the app, advert
 
 # Privacy Notice
 
-Source: https://adchanger.net/privacy/ (updated 2026-12-28)
+Source: https://adchanger.net/privacy/ (updated 2026-12-29)
 
 This Privacy Notice explains what personal data AdChanger collects, why it is collected, with whom it is shared, how long it is kept and the rights available to you.
 
@@ -1006,7 +1006,7 @@ For people in Türkiye, the main points of this notice are also in Turkish, in t
 
 ## 2. Scope
 
-This notice applies to the AdChanger Mac application (the “app”), including MacAd, the advertisement displayed in the Mac menu bar (the “bar”), and to our website, adchanger.net (together, the “Service”).
+This notice applies to the AdChanger Mac application (the “app”), including the advertisement displayed in the Mac menu bar (the “bar”), and to our website, adchanger.net (together, the “Service”).
 
 It applies to individuals who display advertisements through the app and earn from them (“Earners”) and to businesses, and the people acting for them, that run advertisements through the Service (“Advertisers”).
 
@@ -1183,9 +1183,13 @@ If you submit a bug report from the app, we receive what you write and any scree
 
 When you write to us in Message us, we keep your message, the topic if you pick one, the time, when we first opened it, when we dealt with it, our answers and when you opened them, linked to your account. The app shows “Seen” under your newest message that we have opened. The time we opened it is in your data download; we do not record which of us opened it. Our staff see them with your email address and the name of your business, if you have one here. They are in your data download. We delete each message 12 months after it was written, and all of them when you delete your account.
 
+We may also write to you first in Message us, about how you use AdChanger: for example, to ask whether something bothers you. We do not send advertising this way. To choose whom to write to, our staff see a list of members with their email address, the day they joined and the name of their business, if they have one here. Unless you wrote to us or reported a bug in the last 30 days, or something you sent still waits for our answer, we leave at least 7 days between two of our messages. You can tell us not to write first on the Message us page; we then only answer you, while something you sent waits or for 30 days after you last wrote or reported a bug. We keep that choice until you change it or delete your account, and it is in your data download. Legal basis: our legitimate interest in improving AdChanger and helping its members.
+
 If the app crashes or freezes, it sends us Apple’s technical note of which part of the app failed, with the app and macOS version and whether your Mac uses Apple silicon or Intel. The note carries no account, Mac identifier or anything you typed, we keep it for 12 months, and you can switch it off in Settings under “Send crash reports”. Once a day the app also asks adchanger.net, which GitHub hosts, whether a newer version exists. That request is a plain web request for a small public file: it carries the app’s name and version (the update tool, Sparkle, adds nothing else), and GitHub sees your IP address as it would for any page. The crash note goes to our server (Supabase), which, like any host, logs the sender’s IP address for a short time for security; the note itself holds no IP address.
 
 To see where newcomers stop, the app tells our server when a new Mac first reaches each step of getting started, such as opened, signed in or bar on. This starts before you sign in. It sends the step and the app’s version, and nothing that says who you are. Your Mac remembers which steps were counted. We keep only daily totals, for 13 months. As with any request, Supabase receives your IP address and keeps ordinary request logs for a short time. Legal basis: our legitimate interest in seeing where getting started goes wrong.
+
+After you confirm your age, the app asks where you heard about us. You can skip it. If you answer, your Mac sends only the choice you tapped, such as “You invited me”, or that you skipped. It sends no name, email address or account. When you answer, our server adds the country of the internet connection the answer came from. It keeps only daily totals by answer and country, for 13 months. We name a country beside an answer in our own reports only when at least 5 answers came from it in 30 days. While few people have joined, totals can still hint at who answered; we do not try to work that out. As with any request, Supabase receives your IP address and keeps ordinary request logs for a short time. Legal basis: our legitimate interest in knowing how people find us.
 
 Purpose: to resolve problems and respond to you. Legal basis: our legitimate interest in fixing problems and answering your enquiries.
 
@@ -1313,7 +1317,7 @@ Questions, requests and complaints about this notice may be sent to yigit@adchan
 
 # Kişisel Verilerin Korunması Aydınlatma Metni
 
-Source: https://adchanger.net/aydinlatma-metni/ (updated 2026-12-28)
+Source: https://adchanger.net/aydinlatma-metni/ (updated 2026-12-29)
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesine göre hazırlandı. AdChanger'ı kullandığınızda verilerinizi kimin, neden ve nasıl işlediğini, kimlere aktardığını ve haklarınızı anlatır.
 
@@ -1352,8 +1356,10 @@ Ayrıntıların tamamı İngilizce [Gizlilik Bildirimi](https://adchanger.net/pr
 - Aynı tabloda, yine yalnızca bu kişiler arasında, kendi reklamı olanlarla olmayanları karşılaştırırız. Kendi reklamınızın olup olmadığı cevaplarınızdan değil, hesabınızın ve kampanyalarınızın kayıtlarından gelir. Hayır derseniz, henüz seçmediyseniz ya da evetinizi geri alırsanız, ondan sonra yaptığımız sayımların hiçbirinde yer almazsınız.
 - Hata bildirimleri ve bize yazdığınız e-postalar.
 - Message us (bize yazın) mesajları: mesajınızı, seçtiyseniz konusunu, zamanını, onu ilk ne zaman açtığımızı, ne zaman ilgilendiğimizi, cevaplarımızı ve onları ne zaman açtığınızı hesabınıza bağlı olarak saklarız. Uygulama, açtığımız en yeni mesajınızın altında “Seen” (görüldü) yazar. Açtığımız zaman veri indirmenizde yer alır; hangimizin açtığını kaydetmeyiz. Çalışanlarımız bunları e-posta adresinizle ve varsa işletmenizin adıyla görür. Veri indirmenizde yer alırlar. Her mesajı yazıldıktan 12 ay sonra, hesabınızı silerseniz hepsini hemen sileriz.
+- Message us'ta size AdChanger'ı nasıl kullandığınız hakkında ilk biz de yazabiliriz: örneğin sizi rahatsız eden bir şey olup olmadığını sormak için. Bu yoldan reklam göndermeyiz. Kime yazacağımızı seçmek için çalışanlarımız üyelerin listesini e-posta adresi, katıldığı gün ve varsa buradaki işletmesinin adıyla görür. Son 30 günde bize yazmadıysanız ve hata bildirmediyseniz, gönderdiğiniz hiçbir şey de cevabımızı beklemiyorsa, iki mesajımız arasında en az 7 gün bırakırız. Message us sayfasından size ilk yazmamamızı söyleyebilirsiniz; o zaman yalnız cevap veririz: gönderdiğiniz bir şey beklerken ya da en son yazmanızdan veya hata bildirmenizden sonraki 30 gün içinde. Bu seçiminizi siz değiştirene ya da hesabınızı silene kadar saklarız; veri indirmenizde de yer alır. Hukuki sebep: AdChanger'ı geliştirmek ve üyelerine yardım etmekteki meşru menfaatimiz (m.5/2-f).
 - Çökme ve donma bildirimleri: uygulama çöker ya da donarsa, Apple'ın MetricKit özetinden hangi parçanın çöktüğü, uygulama ve macOS sürümü, Mac'inizin Apple silikon ya da Intel olduğu bize gider. Hesap, Mac kimliği ya da yazdığınız bir şey yoktur. 12 ay saklanır; Ayarlar'da “Send crash reports” ile kapatabilirsiniz. Supabase, her web isteği gibi bu isteğin de IP adresini güvenlik için kısa süre kaydeder; bildirimin kendisinde IP adresi yoktur.
 - Başlangıç adımları: yeni gelenlerin nerede durduğunu görmek için uygulama, yeni bir Mac başlangıcın her adımına ilk ulaştığında (açıldı, giriş yapıldı, çubuk açıldı gibi) bunu sunucumuza bildirir. Bu, giriş yapmadan önce başlar. Yalnızca adımı ve uygulamanın sürümünü gönderir, kim olduğunuzu söyleyen bir şey göndermez. Mac’iniz hangi adımların sayıldığını hatırlar. Yalnızca günlük toplamları, 13 ay saklarız. Supabase, her istek gibi bu isteğin de IP adresini güvenlik için kısa süre kaydeder. Hukuki sebep: başlangıcın nerede aksadığını görmekteki meşru menfaatimiz (m.5/2-f).
+- Bizi nereden duyduğunuz: yaşınızı onayladıktan sonra uygulama bunu sorar. Geçebilirsiniz. Cevap verirseniz Mac'iniz yalnız dokunduğunuz seçimi gönderir (“You invited me”, yani “beni siz davet ettiniz”, gibi) ya da geçtiğinizi. Ad, e-posta adresi ya da hesap göndermez. Cevap verdiğinizde sunucumuz cevabın geldiği internet bağlantısının ülkesini ekler. Yalnız cevap ve ülkeye göre günlük toplamları, 13 ay saklar. Kendi raporlarımızda bir cevabın yanında bir ülkenin adını ancak o ülkeden 30 günde en az 5 cevap geldiyse yazarız. Az kişi katılmışken toplamlar yine de kimin cevap verdiğini sezdirebilir; bunu bulmaya çalışmayız. Her istekte olduğu gibi Supabase IP adresinizi alır ve olağan istek kayıtlarını kısa süre tutar. Hukuki sebep: insanların bizi nasıl bulduğunu bilmekteki meşru menfaatimiz (m.5/2-f).
 - Güncelleme denetimi: uygulama günde bir kez adchanger.net'ten (GitHub Pages) küçük, herkese açık bir dosya ister (Sparkle güncelleme aracı). İstek uygulamanın adını ve sürümünü taşır, başka bir şey eklemez; GitHub, her sayfada olduğu gibi IP adresinizi görür.
 - Web sitesi sayacı: sitemizi bulan olup olmadığını görmek için adchanger.net, sayfalarının kaç kez açıldığını ve uygulamayı indirme düğmesine kaç kez basıldığını sayar. Tarayıcınız bunun için sunucumuza (Supabase) hangi sayfa olduğunu, cihazınızın türünü (Mac, iPhone ya da iPad, Android, Windows, diğer), nereden geldiğinizin türünü (X, arama motoru ya da başka bir site gibi) ve tarayıcıyı bir programın yönetip yönetmediğini bildirir. Yalnızca günlük toplamları, 13 ay saklarız; IP adresini, tarayıcı bilgisini ya da kim olduğunuzu söyleyen bir şeyi saklamayız. Supabase, her istek gibi bu isteğin de IP adresini ve tarayıcı bilgisini güvenlik için kısa süre kaydeder. Kötüye kullanımı sınırlamak için IP adresinizin tek yönlü bozulmuş hali birkaç dakika sunucumuzun belleğinde durur, hiç saklanmaz. Sayılmak istemezseniz siteyi adchanger.net/?nocount adresinden açın. Hukuki sebep: sitemizin bulunup bulunmadığını ve işleyip işlemediğini bilmekteki meşru menfaatimiz (m.5/2-f).
 - Pano: indirim kodlu bir çubuktan reklamverenin sitesine geçtiğinizde uygulama o kodu panonuza kopyalar; panonuzun içeriğini hiç okumaz.
@@ -1466,15 +1472,15 @@ Yanıtımızdan memnun kalmazsanız Kişisel Verileri Koruma Kurulu'na (kvkk.gov
 
 # Terms of Use
 
-Source: https://adchanger.net/terms/ (updated 2026-12-28)
+Source: https://adchanger.net/terms/ (updated 2026-12-29)
 
-These Terms of Use set out the conditions on which Earners and Advertisers may use AdChanger and MacAd.
+These Terms of Use set out the conditions on which Earners and Advertisers may use AdChanger.
 
 ## 1. Introduction and acceptance
 
 These Terms of Use (the “Terms”) form an agreement between you and Yiğit Ali Kurt, trading as AdChanger (“AdChanger”, “we”, “us” or “our”).
 
-AdChanger is a Mac application. MacAd is the product within it: a single advertisement displayed in the Mac menu bar (the “bar”). By using the app, you agree to these Terms. Our [Privacy Notice](https://adchanger.net/privacy/) explains how we handle your personal data.
+AdChanger is a Mac application. It displays a single advertisement in the Mac menu bar (the “bar”). By using the app, you agree to these Terms. Our [Privacy Notice](https://adchanger.net/privacy/) explains how we handle your personal data.
 
 The AdChanger app is in a pilot stage. It is available for download and is notarized by Apple. Certain features, including payouts, may be introduced, changed or suspended, or may not yet be enabled. We will keep these Terms up to date as this happens, and we encourage you to report anything that appears to be incorrect.
 
@@ -1513,7 +1519,7 @@ In these Terms, the following words have the meanings given below:
 
 ### 4.1 The bar
 
-MacAd displays one advertisement at a time in your menu bar. You may pause, snooze or stop it at any time. Advertisements do not fill every minute. When no advertisement is available for you, or while an advertisement rests so that others can be displayed, the bar displays a message from AdChanger instead.
+AdChanger displays one advertisement at a time in your menu bar. You may pause, snooze or stop it at any time. Advertisements do not fill every minute. When no advertisement is available for you, or while an advertisement rests so that others can be displayed, the bar displays a message from AdChanger instead.
 
 ### 4.2 How a Verified minute is counted
 
@@ -1651,7 +1657,7 @@ All users of AdChanger must comply with the following:
 
 ## 8. Intellectual property
 
-The AdChanger app, MacAd and the adchanger.net website belong to AdChanger. These Terms permit you to use them as described here and do not transfer any ownership to you.
+The AdChanger app and the adchanger.net website belong to AdChanger. These Terms permit you to use them as described here and do not transfer any ownership to you.
 
 Advertisers retain all rights in their advertisements. By submitting a Campaign, an Advertiser permits AdChanger to display the advertisement, and to use it as needed to review and run the Campaign, for the duration of that Campaign.
 
