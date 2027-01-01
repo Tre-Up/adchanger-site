@@ -1,7 +1,7 @@
 # AdChanger
 
-> AdChanger is a Mac app that shows one small, still ad in the macOS menu bar, next to the clock. When paid ads
-> start, the person who shows it gets paid for each verified minute. AdChanger is free during launch: nobody is charged and nobody is paid.
+> AdChanger is a free Mac app that shows discounts on Mac apps, one at a time, in the macOS menu bar, next to the
+> clock. Each offer is an ad from its maker and comes with a discount code. AdChanger is free during launch: nobody is charged and nobody is paid.
 > Not to be confused: AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
 > AdChanger is an independent Mac app, founded in September 2026 and run by Yiğit Ali Kurt; contact yigit@adchanger.net. Status: launched in December 2026 (version 1.0.5, a free download for macOS 12 or later from adchanger.net, the file itself: https://adchanger.net/download/AdChanger-1.0.5.dmg; notarized by Apple, see /how-to-open for the first launch).
 
@@ -9,38 +9,43 @@
 
 - Free during launch: It is free until at least 31 January 2027. It may be extended, never shortened, and we give at least 14 days’ notice before paid ads start. Up to 2 ads per person, 2 per Mac and 2 per website; showing others' ads helps yours get shown more; every ad is reviewed.
 - For advertisers: Advertisers pay nothing during launch. In return, every ad comes with a discount code for the people who see it, for example “50% off the first 3 months”. Any real benefit counts, and the code must work while the ad runs.
-- Earning: not yet. Getting paid for the ads on your Mac is the point of AdChanger. Minutes shown during launch are not paid, now or later. When paid ads start, advertisers pay $5 per 1,000 verified minutes and you get a share of it. We tell you your share at least 14 days before. Paid ads do not fill every minute, and no amount is promised.
+- Earning: not yet. When paid ads start, the person who shows an ad gets paid for each verified minute. Minutes shown during launch are not paid, now or later. When paid ads start, advertisers pay $5 per 1,000 verified minutes and you get a share of it. We tell you your share at least 14 days before. Paid ads do not fill every minute, and no amount is promised.
 - A verified minute: the ad on screen for 60 seconds while the Mac is awake and in use. A window hiding a tenth or more of the bar stops the count. The server checks every minute and accepts it once.
 - Privacy and safety: the app never sees the screen, keystrokes, microphone, camera, app contents or browsing history, and asks for no Screen Recording or Accessibility permission. The ad can be paused, snoozed or stopped at any time. Data is stored in London (Supabase).
 - Platform: macOS 12 or later. AdChanger is for people 18 or older. UK and US first, available worldwide.
 
-# Show one small ad. Get paid when paid ads start.
+# How it works: Mac app deals, right beside your clock.
 
-Source: https://adchanger.net/earn-money-on-mac/ (updated 2026-12-28)
+Source: https://adchanger.net/earn-money-on-mac/ (updated 2027-01-01)
 
-Today: discount codes from the ads. Later: a share of what advertisers pay. We tell you your share at least 14 days before paid ads start.
+Install AdChanger and sign in. Discounts on Mac apps then show beside your clock, one at a time. Click one and the code is yours. Each offer is an ad from its maker, and there are very few yet.
 
 ## How it works
 
+Each offer is an ad from its maker and comes with a discount code. AdChanger is new, so there are very few offers yet. We do not make any up to fill the space.
+
 AdChanger is free during launch: nobody is charged and nobody is paid. It is free until at least 31 January 2027. It may be extended, never shortened, and we give at least 14 days’ notice before paid ads start.
 
-Every ad comes with a discount code you can use. We are new, so there are not many ads yet. If you have a product of your own, showing other people’s ads helps yours get shown more.
+If you have a product of your own, showing other people’s offers helps yours get shown more.
 
-AdChanger puts one ad in your menu bar. There are no pop-ups, no sound and no window to keep open.
+AdChanger puts one offer at a time in your menu bar. There are no pop-ups, no sound and no window to keep open.
 
 - Step 1: Install AdChanger on a Mac running macOS 12 or later ([first launch](https://adchanger.net/how-to-open/)) and sign in with Google, GitHub, or an email with a link and a 6-digit code.
 - Step 2: Confirm you are 18 or over and accept the Terms. Then answer two questions: “What should your ads be about?”, with topics or “A bit of everything”, and “What do you do?”. You can change both in Settings.
-- Step 3: The bar appears in your menu bar, next to the clock, and shows one ad at a time.
-- Step 4: Each time an ad has been on screen for 60 seconds while your Mac is awake and in use, AdChanger’s server counts one verified minute.
-- Step 5: When paid ads start, your share of each paid minute goes to your balance.
+- Step 3: The bar appears in your menu bar, next to the clock, and shows one offer at a time.
+- Step 4: Click an offer and its window shows the code. The button opens the maker’s site and copies the code for you.
+
+## How the pay works
+
+Each time an ad has been on screen for 60 seconds while your Mac is awake and in use, AdChanger’s server counts one verified minute.
+
+When paid ads start, your share of each paid minute goes to your balance.
 
 If you are away from your Mac for 5 minutes, the clock waits. If the Mac locks, sleeps or shuts down, or you pause, snooze or stop the bar, the unfinished minute does not count.
 
 When no ad is available for you, or while an ad rests so others can show, the bar shows AdChanger’s own message instead.
 
-## How the pay works
-
-When paid ads start, the price is $5 per 1,000 verified minutes, in US dollars, and you get a share of it. You hear your share first. If you don’t like it, you can stop. Minutes shown during launch are not paid, now or later.
+When paid ads start, the price is $5 per 1,000 verified minutes, in US dollars, and you get a share of it. We tell you your share at least 14 days before paid ads start. If you don’t like it, you can stop. Minutes shown during launch are not paid, now or later.
 
 An ad is meant for the countries its advertiser chose, so what is on offer depends on where you are.
 
@@ -122,7 +127,7 @@ Download AdChanger from the [home page](https://adchanger.net/), then follow [Ho
 
 ### Can I get paid to show ads on my Mac?
 
-Not during launch. Getting paid for the ads on your Mac is the point of AdChanger. When paid ads start, advertisers pay $5 per 1,000 verified minutes and you get a share of it. We tell you your share at least 14 days before. It is a free download for macOS 12 or later.
+Not during launch. When paid ads start, advertisers pay $5 per 1,000 verified minutes and you get a share of it. We tell you your share at least 14 days before. It is a free download for macOS 12 or later.
 
 ### Can I make money with my MacBook while I use it?
 
@@ -154,11 +159,11 @@ Yes. Control-click (or right-click) the bar to pause, snooze (for 1 hour, 3 hour
 
 ---
 
-# Advertise in the Mac menu bar
+# Show your Mac app’s discount beside the clock
 
-Source: https://adchanger.net/advertise/ (updated 2026-12-28)
+Source: https://adchanger.net/advertise/ (updated 2027-01-01)
 
-AdChanger puts your brand in the Mac menu bar, next to the clock. It is free during launch: in return, you give a discount code to the people who see your ad. When paid ads start, you pay only for verified minutes: $5 per 1,000. A minute counts only after your ad has been on screen for 60 seconds while someone is using their Mac.
+AdChanger shows your offer in the Mac menu bar, next to the clock. It is free during launch: in return, you give a discount code to the people who see it. When paid ads start, you pay only for verified minutes: $5 per 1,000. A minute counts only after your offer has been on screen for 60 seconds while someone is using their Mac.
 
 ## The placement
 
@@ -260,7 +265,7 @@ AdChanger is an independent Mac app, launched in December 2026. It is a free dow
 
 Download AdChanger from the [home page](https://adchanger.net/), open Advertise and build your ad; [How to open AdChanger](https://adchanger.net/how-to-open/) covers the first launch. To talk first, email yigit@adchanger.net.
 
-How the earner side works is on [Earn on your Mac](https://adchanger.net/earn-money-on-mac/); how the app handles people's data is on [Is AdChanger safe?](https://adchanger.net/safety/).
+What Mac users see is on [How it works](https://adchanger.net/earn-money-on-mac/); how the app handles people's data is on [Is AdChanger safe?](https://adchanger.net/safety/).
 
 ## Questions from advertisers
 
@@ -599,7 +604,7 @@ The full list, with the legal reason for each item and how long it is kept, is i
 
 ## How money is handled
 
-AdChanger is free during launch: nobody is charged and nobody is paid. Getting paid for the ads on your Mac is the point of AdChanger. What follows is how money moves when paid ads start.
+AdChanger is free during launch: nobody is charged and nobody is paid. What follows is how money moves when paid ads start.
 
 - Whop takes advertisers' card payments and sends earners' payouts. AdChanger never sees or stores card details or the bank details earners give Whop. For an advertiser's bank transfer, Payoneer receives the money and shows us the payer's name and account details.
 - Advertisers pay before a campaign runs. A campaign starts with the credit they have, up to its budget, and stops when it runs out. It is spent one verified minute at a time, and they are never charged more than their budget. An advertiser can cancel at any time and pays only for the minutes shown. The rest returns to their credit, a small part up to a day later.
@@ -608,7 +613,7 @@ AdChanger is free during launch: nobody is charged and nobody is paid. Getting p
 - An earner's share of each minute waits 3 days so invalid activity can be checked, then becomes available to withdraw through Whop.
 - Minute, click, payment and earnings records are never edited once written, so the money always adds up.
 
-How a minute counts, and how you get paid, is on [Earn on your Mac](https://adchanger.net/earn-money-on-mac/) and in the [terms](https://adchanger.net/terms/).
+How a minute counts, and how you get paid, is on [How it works](https://adchanger.net/earn-money-on-mac/) and in the [terms](https://adchanger.net/terms/).
 
 ## Every ad is reviewed
 
@@ -682,19 +687,19 @@ No. AdChanger does not sell data or share it with ad networks or data brokers. A
 
 # Frequently asked questions
 
-Source: https://adchanger.net/faq/ (updated 2026-12-29)
+Source: https://adchanger.net/faq/ (updated 2027-01-01)
 
-AdChanger is a Mac app that shows one small ad in the menu bar. AdChanger is free during launch: nobody is charged and nobody is paid. Getting paid for the ads on your Mac is the point of AdChanger. When paid ads start, advertisers pay $5 per 1,000 verified minutes and you get a share of it. We tell you your share at least 14 days before.
+AdChanger is a free Mac app that shows discounts on Mac apps, one at a time, next to the clock. Each offer is an ad from its maker. AdChanger is free during launch: nobody is charged and nobody is paid.
 
 ## About AdChanger
 
 ### What is AdChanger?
 
-AdChanger is a Mac app that shows one small, quiet ad in your menu bar, next to the clock. You get paid when paid ads start. Businesses use the same app to make the ad and choose who sees it.
+AdChanger is a free Mac app that shows discounts on Mac apps, one at a time, in a small spot next to the clock. Each offer is an ad from its maker and comes with a code. App makers put their offers there with the same app.
 
 ### What does the ad look like?
 
-One small, still ad in the Mac menu bar, next to the clock, 180 points wide and marked as an ad. There are no pop-ups, no sound and no window to keep open.
+One small, still ad in the Mac menu bar, next to the clock, 180 points wide. Its window says “Ad”. There are no pop-ups, no sound and no window to keep open.
 
 ### What is a verified minute?
 
@@ -706,7 +711,7 @@ Yiğit Ali Kurt, who founded AdChanger and runs it. The contact address for ever
 
 ### Is AdChanger the same as AdExchanger?
 
-No. AdChanger is a Mac app that shows one small ad in the menu bar. AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
+No. AdChanger is a Mac app that shows discounts on Mac apps next to the clock. AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
 
 ### Which Macs does AdChanger work on?
 
@@ -715,62 +720,6 @@ AdChanger works on Macs with macOS 12 Monterey or later. It needs room in the me
 ### Who can use AdChanger, and where?
 
 Anyone aged 18 or over with a Mac, in any country, can join; an ad aimed at countries is meant for people there. We check this: through a VPN we can detect, only ads open to every country are shown, but no check is perfect. Advertisers can run ads anywhere in the world. The UK and the US are AdChanger’s first markets.
-
-## Earning
-
-### Can I get paid to show ads on my Mac?
-
-Not during launch. Getting paid for the ads on your Mac is the point of AdChanger. When paid ads start, advertisers pay $5 per 1,000 verified minutes and you get a share of it. We tell you your share at least 14 days before. It is a free download for macOS 12 or later.
-
-### How much can I earn with AdChanger?
-
-Nothing during launch, and those minutes are not paid later either. When paid ads start, advertisers pay $5 per 1,000 verified minutes and you get a share of it. We tell you your share at least 14 days before. We can’t say yet what a day or a month will bring, and no amount is promised.
-
-### Is there a daily limit on AdChanger earnings?
-
-Nothing is earned during launch. When paid ads start, an account is paid for at most 8 hours of verified minutes a day: a limit, not a typical day. Only one of your Macs earns at a time.
-
-### Does AdChanger pay when my Mac is idle or locked?
-
-No. If you are away for 5 minutes, the clock waits. If the Mac locks, sleeps or shuts down, the unfinished minute does not count.
-
-### Do I earn every minute the bar is showing?
-
-No. Nothing is earned during launch. When paid ads start, you earn only for minutes a paid ad is on screen, and paid ads do not fill every minute.
-
-### How do I hide, snooze or remove AdChanger from my menu bar?
-
-Control-click (or right-click) the bar to pause it, snooze it for 1 hour, 3 hours or until tomorrow, or stop it. No minutes count while it is paused, snoozed or stopped. To take the bar off your menu bar, open Settings in AdChanger and click Quit. It comes back when you open the app, or when your Mac starts, unless you switch AdChanger off in System Settings, General, Login Items. To remove the app, see “How do I uninstall AdChanger?” below.
-
-### How do I uninstall AdChanger?
-
-Three steps. In AdChanger, open Settings and click Quit. In System Settings, go to General, then Login Items, and switch AdChanger off. Then drag AdChanger from Applications to the Trash. To close your account too, click Delete my account under Settings, Account before you remove the app. Moving the app to the Trash leaves your sign-in and files on your Mac: to clear them, sign out first, then delete AdChanger's folder in ~/Library/Containers.
-
-## Payments and payouts
-
-### How will I get paid by AdChanger?
-
-When paid ads start, through Whop. Withdrawals are not open yet. Whop checks your ID once and holds your bank details; AdChanger never sees them. The hold, minimum and fees are in the [terms](https://adchanger.net/terms/).
-
-### Why are AdChanger earnings held for a few days?
-
-When paid ads start: each minute's earnings usually wait 3 days so invalid activity, such as scripts or fake accounts, can be checked before money is paid out. Money from a brand-new advertiser can take up to 30 days, and your first payout is checked by hand. After that they become available to withdraw.
-
-### Are there fees on AdChanger payouts?
-
-When paid ads start: the terms set out no charge for earning. When you send money from Whop to your bank, Whop's own terms and fees apply, and they come out of the amount you send: $2.50 to a US bank account. Payouts are in US dollars, and your bank may add a conversion fee.
-
-### Which payment methods does AdChanger support?
-
-Nothing is paid during launch. When paid ads start, Whop comes first, for advertiser payments and earner payouts; Stripe, Wise and PayPal later.
-
-### Do I pay tax on AdChanger earnings?
-
-You are responsible for any tax on what you earn through AdChanger. The rules depend on where you live.
-
-### Where does each minute's money go?
-
-When paid ads start: what the advertiser pays for a verified minute is shared between the person showing the ad and AdChanger. With an affiliate code, the code's owner gets a part too, out of AdChanger's share. We tell you your share at least 14 days before paid ads start.
 
 ## Privacy and safety
 
@@ -798,6 +747,28 @@ No. adchanger.net sets no cookies and does not track you. It only counts, as dai
 
 No. AdChanger is for people 18 and over, and Whop will check your ID before your first payout.
 
+## Download
+
+### How do I download AdChanger?
+
+Now. AdChanger is a free download from the [home page](https://adchanger.net/) for macOS 12 or later. It is notarized by Apple, so macOS opens it after asking once if you are sure; [How to open AdChanger](https://adchanger.net/how-to-open/) shows what you see.
+
+### Does macOS warn me when I open AdChanger?
+
+Only the question macOS asks about every app from the internet: whether you want to open it. AdChanger is notarized by Apple, so you click Open and that is all. [How to open AdChanger](https://adchanger.net/how-to-open/) shows it.
+
+### How long is it free?
+
+It is free until at least 31 January 2027. It may be extended, never shortened, and we give at least 14 days’ notice before paid ads start. Features may change, pause or not be switched on yet. The [terms](https://adchanger.net/terms/) are kept up to date.
+
+### How do I hide, snooze or remove AdChanger from my menu bar?
+
+Control-click (or right-click) the bar to pause it, snooze it for 1 hour, 3 hours or until tomorrow, or stop it. No minutes count while it is paused, snoozed or stopped. To take the bar off your menu bar, open Settings in AdChanger and click Quit. It comes back when you open the app, or when your Mac starts, unless you switch AdChanger off in System Settings, General, Login Items. To remove the app, see “How do I uninstall AdChanger?” below.
+
+### How do I uninstall AdChanger?
+
+Three steps. In AdChanger, open Settings and click Quit. In System Settings, go to General, then Login Items, and switch AdChanger off. Then drag AdChanger from Applications to the Trash. To close your account too, click Delete my account under Settings, Account before you remove the app. Moving the app to the Trash leaves your sign-in and files on your Mac: to clear them, sign out first, then delete AdChanger's folder in ~/Library/Containers.
+
 ## Advertising
 
 ### How much does it cost to advertise with AdChanger?
@@ -820,19 +791,53 @@ Verified minutes, then how many people saw the ad, noticed it, clicked it, reach
 
 No. A person reviews every ad, its link and its page before it runs. Gambling, adult content, prescription medicines, alcohol, tobacco and vapes, weapons, politics and speculative crypto investments are not accepted, nor is anything the law does not allow to be advertised where the ad would run.
 
-## Download
+## Earning
 
-### How do I download AdChanger?
+### Can I get paid to show ads on my Mac?
 
-Now. AdChanger is a free download from the [home page](https://adchanger.net/) for macOS 12 or later. It is notarized by Apple, so macOS opens it after asking once if you are sure; [How to open AdChanger](https://adchanger.net/how-to-open/) shows what you see.
+Not during launch. When paid ads start, advertisers pay $5 per 1,000 verified minutes and you get a share of it. We tell you your share at least 14 days before. It is a free download for macOS 12 or later.
 
-### Does macOS warn me when I open AdChanger?
+### How much can I earn with AdChanger?
 
-Only the question macOS asks about every app from the internet: whether you want to open it. AdChanger is notarized by Apple, so you click Open and that is all. [How to open AdChanger](https://adchanger.net/how-to-open/) shows it.
+Nothing during launch, and those minutes are not paid later either. When paid ads start, advertisers pay $5 per 1,000 verified minutes and you get a share of it. We tell you your share at least 14 days before. We can’t say yet what a day or a month will bring, and no amount is promised.
 
-### How long is it free?
+### Is there a daily limit on AdChanger earnings?
 
-It is free until at least 31 January 2027. It may be extended, never shortened, and we give at least 14 days’ notice before paid ads start. Features may change, pause or not be switched on yet. The [terms](https://adchanger.net/terms/) are kept up to date.
+Nothing is earned during launch. When paid ads start, an account is paid for at most 8 hours of verified minutes a day: a limit, not a typical day. Only one of your Macs earns at a time.
+
+### Does AdChanger pay when my Mac is idle or locked?
+
+No. If you are away for 5 minutes, the clock waits. If the Mac locks, sleeps or shuts down, the unfinished minute does not count.
+
+### Do I earn every minute the bar is showing?
+
+No. Nothing is earned during launch. When paid ads start, you earn only for minutes a paid ad is on screen, and paid ads do not fill every minute.
+
+## Payments and payouts
+
+### How will I get paid by AdChanger?
+
+When paid ads start, through Whop. Withdrawals are not open yet. Whop checks your ID once and holds your bank details; AdChanger never sees them. The hold, minimum and fees are in the [terms](https://adchanger.net/terms/).
+
+### Why are AdChanger earnings held for a few days?
+
+When paid ads start: each minute's earnings usually wait 3 days so invalid activity, such as scripts or fake accounts, can be checked before money is paid out. Money from a brand-new advertiser can take up to 30 days, and your first payout is checked by hand. After that they become available to withdraw.
+
+### Are there fees on AdChanger payouts?
+
+When paid ads start: the terms set out no charge for earning. When you send money from Whop to your bank, Whop's own terms and fees apply, and they come out of the amount you send: $2.50 to a US bank account. Payouts are in US dollars, and your bank may add a conversion fee.
+
+### Which payment methods does AdChanger support?
+
+Nothing is paid during launch. When paid ads start, Whop comes first, for advertiser payments and earner payouts; Stripe, Wise and PayPal later.
+
+### Do I pay tax on AdChanger earnings?
+
+You are responsible for any tax on what you earn through AdChanger. The rules depend on where you live.
+
+### Where does each minute's money go?
+
+When paid ads start: what the advertiser pays for a verified minute is shared between the person showing the ad and AdChanger. With an affiliate code, the code's owner gets a part too, out of AdChanger's share. We tell you your share at least 14 days before paid ads start.
 
 ---
 
@@ -938,21 +943,21 @@ No. Nobody paid to be here. AdChanger is ours, and we earn nothing from the othe
 
 # About AdChanger
 
-Source: https://adchanger.net/about/ (updated 2026-12-28)
+Source: https://adchanger.net/about/ (updated 2027-01-01)
 
-AdChanger is an independent Mac app, launched in December 2026. It shows one small ad in the Mac menu bar, next to the clock. Yiğit Ali Kurt founded it in September 2026 and runs it. Made in Istanbul.
+AdChanger is an independent Mac app, launched in December 2026. It shows discounts on Mac apps, one at a time, next to the clock. Yiğit Ali Kurt founded it in September 2026 and runs it. Made in Istanbul.
 
 ## What AdChanger is
 
-AdChanger is one Mac app with two sides. People with a Mac use it to show one small, still ad in their menu bar. When paid ads start, they earn from it. Businesses use the same app to build that ad and choose who sees it.
+AdChanger is one Mac app with two sides. People with a Mac see discounts in their menu bar, one at a time. Each offer is an ad from its maker. Businesses use the same app to build an ad and choose who sees it.
 
-That ad is AdChanger's first product and, so far, its only one.
+This app is AdChanger’s first product and, so far, its only one.
 
 ## Why it exists
 
-People's attention already pays for advertising. Every ad someone sees is paid for by a business, and that money goes to whoever sells the space, not to the person looking.
+You look at the clock anyway, so a discount on a Mac app can wait there. Each offer is an ad from its maker.
 
-AdChanger will share it. When paid ads start, advertisers pay $5 per 1,000 verified minutes and you get a share of it. We tell you your share at least 14 days before. AdChanger is free during launch: nobody is charged and nobody is paid. It is free until at least 31 January 2027. It may be extended, never shortened, and we give at least 14 days’ notice before paid ads start.
+When paid ads start, advertisers pay $5 per 1,000 verified minutes and you get a share of it. We tell you your share at least 14 days before. AdChanger is free during launch: nobody is charged and nobody is paid. It is free until at least 31 January 2027. It may be extended, never shortened, and we give at least 14 days’ notice before paid ads start.
 
 For businesses, the same rule will mean paying only for minutes an ad was really on screen in front of someone using their Mac, never for time after a Mac has sat idle for 5 minutes.
 
@@ -976,11 +981,11 @@ AdChanger launched in December 2026. The Mac app is a free download, and making 
 
 The UK and the US are the first markets. Future prices and payouts are in US dollars ($5 per 1,000 verified minutes). Anyone aged 18 or over with a Mac, in any country, can join, and advertisers can run ads anywhere in the world.
 
-To start, download AdChanger from the [home page](https://adchanger.net/). How earning works is on [Earn on your Mac](https://adchanger.net/earn-money-on-mac/), advertising on [Advertise](https://adchanger.net/advertise/), and safety on [Is AdChanger safe?](https://adchanger.net/safety/). Common questions are answered in the [FAQ](https://adchanger.net/faq/).
+To start, download AdChanger from the [home page](https://adchanger.net/). What happens on your Mac is on [How it works](https://adchanger.net/earn-money-on-mac/), advertising on [Advertise](https://adchanger.net/advertise/), and safety on [Is AdChanger safe?](https://adchanger.net/safety/). Common questions are answered in the [FAQ](https://adchanger.net/faq/).
 
 ## Not AdExchanger
 
-AdChanger is the Mac app on this website: one small ad in the menu bar. AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
+AdChanger is the Mac app on this website: Mac app discounts next to the clock. AdExchanger, with an “Ex”, is a publication about the advertising business. It is a different company, and we are not connected with it.
 
 ## Contact
 
